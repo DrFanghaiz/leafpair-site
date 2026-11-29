@@ -1,10 +1,10 @@
 LeafPair v0.3.0 Microsoft Edge 审核员测试步骤
 
-使用 Windows x64 上的 Microsoft Edge 和待审扩展。测试项目链接和临时 OpenAI API Key 见私密的审核备注。公开的 Host 下载与安装说明见上一级目录的 install.html。本目录的合成 main.tex 可用于复现测试项目。
+使用 Windows x64 上的 Microsoft Edge 和待审扩展。可编辑的 Overleaf 测试项目链接与 API 直连配置见私密的审核备注。公开的 Host 下载与安装说明见上一级目录的 install.html。本目录的合成 main.tex 可用于复现测试项目。
 
 1. 安装待审扩展。在 edge://extensions 找到 LeafPair，复制其 32 位扩展 ID。下载 LeafPair-v0.3.0-windows-x64.zip，解压到固定目录，运行 Install.cmd。安装锁定的 Host 依赖需要联网。按提示选 edge，填入待审扩展的 ID。
 2. 登录审核员自己的 Overleaf 账号，打开审核备注中的测试项目。也可新建一个空白项目并用公开示例替换 main.tex。重新编译一次。PDF 应显示标题 “LeafPair Edge review sample” 和正文 “This is a smal example.”。
-3. 在 LeafPair 面板点击「启动并配对」，在独立窗口确认本机地址。打开「设置 → 模型接入 → API 直连 → OpenAI」，填入审核专用的临时 Key 并确认变更，然后在聊天输入框中选择一个可用的 OpenAI 模型。
+3. 在 LeafPair 面板点击「启动并配对」，在独立窗口确认本机地址。打开「设置 → 模型接入 → API 直连」，选择审核备注里指定的提供方。如果使用 OpenAI 或 DeepSeek，请在自己的提供方账号中创建临时 API Key。其他提供方明确允许向外部审核员签发临时 Key 时，按私密审核备注操作。填入 Key 并保存，在聊天输入框中选择指定模型。
 4. 发送「只把 main.tex 中的 smal 改成 small，请先给我审阅建议。」等待修改建议。接受前，编辑器里仍应是 smal。审阅并接受该处改动后重新编译，编辑器和 PDF 应显示 “This is a small example.”。
 5. 可选的编译排错测试。将 main.tex 中的 \leafpairreviewerrorfalse 改成 \leafpairreviewerrortrue，重新编译。日志应在 \leafpairReviewMissingCommand 处报告未定义控制序列。选择「命令 → 编译并修复」，审阅并接受相关修复，按需重新编译，确认编译成功。
 

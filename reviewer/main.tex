@@ -1,0 +1,12 @@
+\documentclass{article}
+\newif\ifleafpairreviewerror
+\leafpairreviewerrorfalse
+
+\begin{document}
+\section*{LeafPair Edge review sample}
+This is a smal example.
+
+\ifleafpairreviewerror
+  \leafpairReviewMissingCommand
+\fi
+\end{document}

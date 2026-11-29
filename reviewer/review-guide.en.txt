@@ -1,0 +1,11 @@
+LeafPair v0.3.0 reviewer steps for Microsoft Edge
+
+Use Microsoft Edge on Windows x64 and the submission build. Use the Overleaf project link and temporary OpenAI API key supplied privately in Notes for certification. The public Host download and installation guide is at ../install.html. The synthetic main.tex in this folder can also be used to recreate the test project.
+
+1. Install the submission extension. Open edge://extensions and copy its 32-character ID. Download LeafPair-v0.3.0-windows-x64.zip, extract it to a fixed folder, then run Install.cmd. Internet access is required to install locked Host dependencies. Choose edge at the launcher prompt and enter the submission extension's ID.
+2. Sign in to your reviewer Overleaf account and open the test project from Notes for certification. You can also create a blank project and replace main.tex with the public sample. Recompile once. The PDF should show "LeafPair Edge review sample" and the text "This is a smal example."
+3. In the LeafPair panel, choose Start & Pair and confirm the local address in the separate window. Open Settings > Model Access > Direct API > OpenAI. Enter the temporary reviewer key, confirm the change, and select an available OpenAI model in the chat composer.
+4. Send "In main.tex, replace only 'smal' with 'small'. Propose the edit for review." Wait for the proposed edit. The editor should still contain "smal" before approval. Review and accept the single change, then recompile. The editor and PDF should show "This is a small example."
+5. Optional compile repair test. Change \leafpairreviewerrorfalse to \leafpairreviewerrortrue in main.tex and recompile. The log should report an undefined control sequence at \leafpairReviewMissingCommand. Choose Commands > Compile & Repair, review and accept the relevant fix, and recompile if needed. The build should now succeed.
+
+If automatic pairing is unavailable, run Start-LeafPair.cmd, open http://127.0.0.1:3210/settings, generate a one-time pairing code, then enter it through the extension's manual pairing option. Verify the browser ID and rerun Enable-AutoStart.cmd if the launcher is unregistered. If the service still fails to start, check logs/host.stderr.log in the installation folder.

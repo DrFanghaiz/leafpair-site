@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>LeafPair</title>
+  <path d="M6 7c0-1.1.9-2 2-2h5c4.4 0 7 3.6 7 8v5c0 1.1-.9 2-2 2h-5c-4.4 0-7-3.6-7-8V7Z" fill="#2f9e8f"/>
+  <path d="M26 25c0 1.1-.9 2-2 2h-5c-4.4 0-7-3.6-7-8v-4c0-1.1.9-2 2-2h5c4.4 0 7 3.6 7 8v4Z" fill="#1f5c4e"/>
+</svg>

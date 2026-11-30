@@ -9,7 +9,7 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip)
+[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)
 [![Install Guide](https://img.shields.io/badge/install%20guide-web-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%26%20Edge-52606d)
@@ -33,7 +33,7 @@
 ## 3-Step Quick Install (Direct Bundle · Chrome & Edge)
 
 Current release: **v0.3.0 (Windows x64)**  
-👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
+👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
 
 1. **Download and extract**  
    Extract the complete ZIP into a permanent folder such as `D:\Apps\LeafPair` (keep this folder in place for future use and upgrades).
@@ -98,7 +98,7 @@ Run in PowerShell from your download folder:
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 ```
 
-Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt)):
+Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=7c5e69ae0edf)):
 ```text
 c1cf72f232f94fb83bf5fdde29d2112149a6f3e97c2c13d928ab5ff6a8750470
 ```

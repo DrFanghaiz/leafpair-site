@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for LeafPair for Overleaf on Microsoft Edge and its Windows Host.">
+  <meta name="description" content="Privacy policy for LeafPair for Overleaf on Chrome and Microsoft Edge and its Windows Host.">
   <title>LeafPair 隐私政策 | Privacy Policy</title>
   <link rel="stylesheet" href="site.css">
 </head>
@@ -19,7 +19,7 @@
   <main>
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">LeafPair 隐私政策</h1>
-      <p class="version">适用于 Microsoft Edge 上的 LeafPair for Overleaf v0.3.0 和 Windows 本机服务（Host）。</p>
+      <p class="version">2026-11-30 更新 · 适用于 Chrome 和 Microsoft Edge 上的 LeafPair for Overleaf v0.3.0 及 Windows 本机服务（Host）。</p>
       <p>LeafPair 在 Overleaf 中提供 AI 辅助编辑、修改审阅和编译排错。扩展通过本机回环地址与配对的 Host 通信。<strong>发起模型请求时，论文内容及必要上下文可能发送给你选定的模型服务商。</strong></p>
 
       <h2>处理哪些数据</h2>
@@ -27,6 +27,7 @@
         <li>扩展在 Overleaf 项目页使用当前浏览器登录态。它使用账号和项目标识区分本地历史，并读取工作所需的文件名称、路径、支持的项目文本、选区、编译日志和错误。一个模型请求可包含多个项目文件。</li>
         <li>模型上下文可能包含你的消息、必要的会话记录、所选图片或附件及解析结果。开启项目记忆后，所选的同项目记录也可能进入后续请求。</li>
         <li>本机服务使用模型连接配置、用户提供的 API Key 或所选 CLI 的本机配置和认证，连接你指定的模型服务。浏览器与 Host 使用独立的配对访问令牌。</li>
+        <li>打开设置中的「技能同步」时，Host 只读扫描 <code>~/.claude/skills</code>、<code>~/.codex/skills</code> 和 <code>~/.agents/skills</code>，提取技能名称、描述等目录元数据。</li>
       </ul>
 
       <h2>数据在哪里处理和共享</h2>
@@ -34,6 +35,7 @@
         <li><strong>Overleaf。</strong>项目读取、已接受的修改和编译使用你在浏览器中已有的 Overleaf 会话，受 Overleaf 自身政策管理。</li>
         <li><strong>你配置的模型服务、网关或 CLI。</strong>Host 发起 AI 请求时提供完成请求所需的上下文。模型查询和连接测试也会访问所配置的端点。服务商的处理地点、保留时间、训练使用和计费以其条款与账户设置为准。配置回环模型时，模型连接指向本机。</li>
         <li><strong>联网工具。</strong>当调用网页搜索、抓取、技能发现或额外 MCP 工具时，查询、URL 和必要参数可发送给对应的服务或网站。所选运行器和你批准的工具可能访问本机文件、执行命令或使用网络。</li>
+        <li><strong>已启用的外部技能。</strong>仅在启用后调用相应技能或生成模型技能引导时，相关描述或正文才可能随请求发送给所选模型。</li>
         <li><strong>支持与下载。</strong>联系支持时我们使用你主动提供的信息处理请求。下载页的托管服务可能保留 IP 地址、请求时间等运行日志。请使用脱敏材料联系支持。</li>
       </ul>
       <p>LeafPair 目前以浏览器和本机 Host 保存账号相关配置、历史和草稿，项目没有自建云端历史同步或广告服务。我们仅为提供上述功能、安全运行、处理支持请求或履行法律义务使用相关数据。我们不出售用户数据，也不将其用于个性化广告。</p>
@@ -41,21 +43,24 @@
       <h2>本机存储与保留</h2>
       <ul>
         <li>浏览器配置中可保存偏好、配对令牌、历史、草稿、附件元数据、审阅检查点和可选项目记忆。项目记忆默认关闭。</li>
-        <li>Host 默认在 <code>%USERPROFILE%\.leafpair\settings.json</code> 保存接入设置和保存过的 API Key。该 JSON 文件没有应用层密钥加密。<code>pairing.json</code> 保存配对记录和令牌哈希。兼容运行目录 <code>%USERPROFILE%\.ageaf\</code> 和外部 CLI 目录可能保存工作副本、会话或诊断资料。</li>
-        <li>安装目录可保存本机启动登记和日志。运行任务的临时数据在 Host 内存或工作目录中处理。浏览器历史及保存到磁盘的文件一般持续保留，直到你删除它们。</li>
+        <li>Host 默认在 <code>%USERPROFILE%\.leafpair\settings.json</code> 保存接入设置、保存过的 API Key 和技能勾选状态（<code>skillSync</code>）。该 JSON 文件没有应用层密钥加密。<code>pairing.json</code> 保存配对记录和令牌哈希。兼容运行目录 <code>%USERPROFILE%\.ageaf\</code> 和外部 CLI 目录可能保存工作副本、会话或诊断资料。</li>
+        <li>安装目录可保存本机启动登记和日志。运行任务的临时数据在 Host 内存或工作目录中处理。</li>
+        <li>Pi 在 Host 内存中最多保留 12 个空闲会话。空闲达到 30 分钟后，在后续会话活动或定时检查时淘汰。</li>
+        <li>Host 开始监听后，在后台扫描并清理超过 7 天且未使用的 CLI <code>overleaf-project/</code> 副本。扩展历史独立保留，直到你删除历史或清理扩展存储。</li>
       </ul>
 
       <h2>你的选择</h2>
+      <p>外部技能默认关闭。你可以在设置的「技能同步」中随时停用已启用的技能。</p>
       <p>你可以更换模型服务、关闭项目记忆、删除或导出本机对话，以及停用按需启动。关闭项目记忆会影响后续使用，旧记录可单独删除。清理前请备份所需数据，并分别处理浏览器、Host、外部 CLI 和你导出的副本。模型服务商中已有的记录须通过该服务商管理。提交未公开论文或他人内容前，请先确认授权和服务商政策。</p>
-      <p>LeafPair 仅在提供上述用户功能及本政策所列目的所需的范围内，处理或共享通过 Microsoft Edge 扩展获得的数据。</p>
+      <p>LeafPair 仅在提供上述用户功能及本政策所列目的所需的范围内，处理或共享通过 Chrome 或 Microsoft Edge 扩展获得的数据。</p>
 
       <h2>联系和更新</h2>
-      <p>发布者为 <strong>DrFanghaiz</strong>。隐私问题、数据请求或本政策的更新请联系 <a href="mailto:2728419762@qq.com">2728419762@qq.com</a>。请勿发送 API Key、配对令牌、登录文件或未公开的论文。</p>
+      <p>发布者为 <strong>DrFanghaiz</strong>。隐私问题、数据请求或本政策的更新请联系 <a href="mailto:2728419762@qq.com">2728419762@qq.com</a>。安装或使用问题可在 <a href="https://github.com/DrFanghaiz/leafpair-site/issues">GitHub Issues</a> 反馈。请勿发送 API Key、配对令牌、登录文件或未公开的论文。</p>
     </section>
 
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">LeafPair Privacy Policy</h2>
-      <p class="version">Applies to LeafPair for Overleaf v0.3.0 on Microsoft Edge and its local Windows Host.</p>
+      <p class="version">Updated November 30, 2026 · Applies to LeafPair for Overleaf v0.3.0 on Chrome and Microsoft Edge and its local Windows Host.</p>
       <p>LeafPair provides AI-assisted editing, edit review, and compilation troubleshooting in Overleaf. The extension communicates with the paired Host over your computer’s loopback address. <strong>When you request AI assistance, manuscript content and relevant context may be sent to the model provider you select.</strong></p>
 
       <h3>Data processed</h3>
@@ -63,6 +68,7 @@
         <li>On Overleaf project pages, the extension uses your existing browser session. It uses account and project identifiers to organize local history and accesses file names, paths, supported project text, selections, and compilation logs and errors as needed. A model request can include multiple project files.</li>
         <li>Model context may include your messages, relevant conversation history, and the files, images, or extracted attachment text you select. When project memory is on, selected records from the same project may also be included in later requests.</li>
         <li>The Host uses the model settings, API keys, or local CLI configuration and authentication you supply for model connections. The extension uses a separate pairing token for its requests to the Host.</li>
+        <li>When you open Skills Sync in settings, the Host scans <code>~/.claude/skills</code>, <code>~/.codex/skills</code>, and <code>~/.agents/skills</code> in read-only mode to extract skill catalog metadata such as names and descriptions.</li>
       </ul>
 
       <h3>Where data is processed and shared</h3>
@@ -70,6 +76,7 @@
         <li><strong>Overleaf.</strong> Project reads, accepted edits, and compilation use your existing Overleaf browser session, which is governed by Overleaf’s policies.</li>
         <li><strong>Your configured model provider, gateway, or CLI.</strong> The Host sends relevant context when you make an AI request. Model lookups and connection tests also contact the configured endpoint. Processing location, retention, training use, and billing depend on the provider’s terms and your account settings. A loopback model connection points to your own computer.</li>
         <li><strong>Network tools.</strong> If you use web search, page retrieval, skill discovery, or additional MCP tools, the query, URL, or required parameters may go to the associated service or website. The selected runner and approved tools may access local files, execute commands, or use the network.</li>
+        <li><strong>Enabled external skills.</strong> Relevant descriptions or instructions may be sent to your selected model with a request only after a skill is enabled and invoked or used to build model guidance.</li>
         <li><strong>Support and downloads.</strong> We use information you voluntarily send to respond to support requests. The download hosting provider may retain operational logs such as IP addresses and request times. Send only redacted material to support.</li>
       </ul>
       <p>LeafPair keeps account-related settings, history, and drafts in your browser and on the local Host. LeafPair operates without a developer-hosted cloud history or advertising service. We use this data to provide the described features, maintain security, respond to support requests, and meet legal obligations. We do not sell user data or use it for personalized advertising.</p>
@@ -77,16 +84,19 @@
       <h3>Local storage and retention</h3>
       <ul>
         <li>Your browser profile may store preferences, pairing tokens, history, drafts, attachment metadata, edit checkpoints, and optional project memory. Project memory is off by default.</li>
-        <li>The Host stores connection settings and saved API keys by default in <code>%USERPROFILE%\.leafpair\settings.json</code>. The JSON file has no application-level key encryption. <code>pairing.json</code> stores pairing records and token hashes. The compatibility directory <code>%USERPROFILE%\.ageaf\</code> and your external CLI directories may retain working copies, session files, or diagnostics.</li>
-        <li>The install directory may contain launcher registrations and logs. Temporary job data is processed in Host memory or working directories. Browser history and files saved to disk typically remain until you delete them.</li>
+        <li>The Host stores connection settings, saved API keys, and which skills are enabled (<code>skillSync</code>) by default in <code>%USERPROFILE%\.leafpair\settings.json</code>. The JSON file has no application-level key encryption. <code>pairing.json</code> stores pairing records and token hashes. The compatibility directory <code>%USERPROFILE%\.ageaf\</code> and your external CLI directories may retain working copies, session files, or diagnostics.</li>
+        <li>The install directory may contain launcher registrations and logs. Temporary job data is processed in Host memory or working directories.</li>
+        <li>Pi keeps up to 12 idle sessions in Host memory. Once idle for 30 minutes, sessions are evicted on subsequent session activity or a scheduled check.</li>
+        <li>After the Host starts listening, a background scan removes unused CLI <code>overleaf-project/</code> copies older than 7 days. Browser extension history is retained independently until you delete it or clear extension storage.</li>
       </ul>
 
       <h3>Your choices</h3>
+      <p>External skills are off by default. You can turn them off at any time under Skills Sync in settings.</p>
       <p>You can change providers, turn off project memory, delete or export local conversations, and disable on-demand startup. Turning off project memory affects future use. Existing records can be removed separately. Back up anything you want to keep and manage the browser, Host, external CLI, and exported copies separately. Contact your chosen provider about the copies it received. Check your authorization and the provider’s policies before sending unpublished or third-party work.</p>
-      <p>LeafPair uses or shares data accessed through its Microsoft Edge extension only as needed for the features and purposes described in this policy.</p>
+      <p>LeafPair uses or shares data accessed through its Chrome or Microsoft Edge extension only as needed for the features and purposes described in this policy.</p>
 
       <h3>Contact and updates</h3>
-      <p>LeafPair is published by <strong>DrFanghaiz</strong>. For privacy questions, data requests, or updates to this policy, contact <a href="mailto:2728419762@qq.com">2728419762@qq.com</a>. Please keep API keys, pairing tokens, sign-in files, and unpublished manuscripts out of support messages.</p>
+      <p>LeafPair is published by <strong>DrFanghaiz</strong>. For privacy questions, data requests, or updates to this policy, contact <a href="mailto:2728419762@qq.com">2728419762@qq.com</a>. For installation or usage questions, use <a href="https://github.com/DrFanghaiz/leafpair-site/issues">GitHub Issues</a>. Please keep API keys, pairing tokens, sign-in files, and unpublished manuscripts out of support messages.</p>
     </section>
   </main>
 </body>

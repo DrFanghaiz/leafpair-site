@@ -100,7 +100,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 
 Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt)):
 ```text
-c97d7c4e17c6dafbb56bf6739cdddd9d8e65f692169e018cd42b6f3dcb46752f
+c1cf72f232f94fb83bf5fdde29d2112149a6f3e97c2c13d928ab5ff6a8750470
 ```
 
 ### Upgrading & Common Fixes

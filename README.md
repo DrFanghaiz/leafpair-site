@@ -9,7 +9,7 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![最新版本 v0.3.0](https://img.shields.io/badge/下载最新版-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)
+[![最新版本 v0.3.0](https://img.shields.io/badge/下载最新版-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=4be9c1d7ea60)
 [![在线安装指南](https://img.shields.io/badge/安装指南-网页版-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html)
 ![Windows x64](https://img.shields.io/badge/平台-Windows%20x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome%20%26%20Edge-52606d)
@@ -33,7 +33,7 @@
 ## 三步快速安装（免商店 · 支持 Chrome 与 Edge）
 
 当前版本：**v0.3.0（Windows x64）**  
-👉 **[直接下载 `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)**（含浏览器扩展、本机 Host、Windows 按需启动组件与便携版 Node.js）
+👉 **[直接下载 `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=4be9c1d7ea60)**（含浏览器扩展、本机 Host、Windows 按需启动组件与便携版 Node.js）
 
 1. **下载并解压**  
    将完整 ZIP 解压到一个长期保留的固定目录，例如 `D:\Apps\LeafPair`（后续不要随意移动或删除该目录）。
@@ -98,9 +98,9 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 ```
 
-`v0.3.0` 期望哈希值（也可核对 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=7c5e69ae0edf)）：
+`v0.3.0` 期望哈希值（也可核对 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=a77f4f7ff525)）：
 ```text
-c1cf72f232f94fb83bf5fdde29d2112149a6f3e97c2c13d928ab5ff6a8750470
+4be9c1d7ea60176188f85d22bec29ff524e0d3862153861b5cd02857535e0404
 ```
 
 ### 升级与常见排障

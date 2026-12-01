@@ -9,7 +9,7 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)
+[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=9dba7169ee88)
 [![Install Guide](https://img.shields.io/badge/install%20guide-web-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%26%20Edge-52606d)
@@ -33,20 +33,19 @@
 ## 3-Step Quick Install (Direct Bundle · Chrome & Edge)
 
 Current release: **v0.3.0 (Windows x64)**  
-👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=c1cf72f232f9)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
+👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=9dba7169ee88)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
 
-1. **Download and extract**  
-   Extract the complete ZIP into a permanent folder such as `D:\Apps\LeafPair` (keep this folder in place for future use and upgrades).
-2. **Run `Install.cmd` to install and register**  
-   Double-click `Install.cmd` and wait for locked runtime dependencies to install. Press `Y` when prompted to register the launcher, press `Enter` twice to accept the prefilled browser choice (`all`) and fixed Extension ID (`epkplmogifncaiagibkmndmhcaechbca`), then enter `Y` to confirm on-demand startup for both Chrome and Edge.  
-   *(Note: The launcher binary in this release is not Authenticode-signed. If Windows SmartScreen prompts you, click **More info → Run anyway** after verifying the SHA-256 checksum below.)*
-3. **Load the extension and pair**  
-   - Open `edge://extensions` in Edge or `chrome://extensions` in Chrome;
-   - Turn on **Developer mode**;
-   - Click **Load unpacked** and select the **`extension`** folder inside your extracted LeafPair directory;
-   - Open an Overleaf project on `www.overleaf.com` or `cn.overleaf.com`, click **Start & Pair** in the LeafPair sidebar, and confirm the loopback address in the popup window.
+1. **Extract and install.** Extract the full ZIP to a permanent folder such as `D:\Apps\LeafPair` and double-click `Install.cmd`. The script installs locked dependencies online and automatically registers the bundled extension for Chrome and Edge. You do not need to enter an extension ID.
+2. **Load the extension.** Open `chrome://extensions` or `edge://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside the extracted bundle.
+3. **Open Overleaf.** Open or refresh an Overleaf project, select **Start & Pair** in the LeafPair sidebar, and check the local address before confirming.
+
+The Windows launcher in this release is Authenticode unsigned. Verify the download source and checksum and follow your organization’s Windows policies.
 
 Once paired, open **Settings → Model Access** to enable your local **Codex CLI / Claude CLI** or connect directly to **OpenAI, Anthropic, DeepSeek, Gemini, xAI, a custom compatible endpoint, or local Ollama**.
+
+### Uninstall LeafPair
+
+With the service running and paired, choose **Uninstall LeafPair** in the extension’s **Local Service** settings and confirm removal in the browser. You can also run `Uninstall.cmd` from the installation folder to stop the service and remove its Chrome and Edge startup registration, then remove the extension from your browser. Both methods keep local settings, API keys, and pairing data unless you choose to clear them. You can delete the installation folder when you are done.
 
 ---
 
@@ -98,9 +97,10 @@ Run in PowerShell from your download folder:
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 ```
 
-Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=7c5e69ae0edf)):
+Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=c62fb4528c6f)):
 ```text
-c1cf72f232f94fb83bf5fdde29d2112149a6f3e97c2c13d928ab5ff6a8750470
+9dba7169ee88c7b8797fbc014b2e97e3637d83da2942a8c27637c43fa3fbc14a  LeafPair-v0.3.0-windows-x64.zip
+319323afab03ff4a7733e7300741e412d880fb7f62ff5d1632b48855410fafba  LeafPair-v0.3.0-windows-x64-extension.zip
 ```
 
 ### Upgrading & Common Fixes
@@ -108,7 +108,7 @@ c1cf72f232f94fb83bf5fdde29d2112149a6f3e97c2c13d928ab5ff6a8750470
 <details>
 <summary>Click to expand: In-place upgrades, manual pairing, and logs</summary>
 
-- **Upgrade in place**: Wait for active tasks to finish, run `Stop-LeafPair.cmd`, back up your folder, extract the new ZIP over the **same directory**, rerun `Install.cmd`, then click **Reload** on the extension in Chrome/Edge and refresh Overleaf.
+- **Upgrade in place.** Wait for jobs to finish, back up the installation folder, then extract the new bundle over it and run `Install.cmd`. If Windows blocks file replacement, run the old `Stop-LeafPair.cmd` first. When installation is complete, **Reload** the extension in Chrome or Edge and refresh Overleaf.
 - **Manage auto-start**: Run `Enable-AutoStart.cmd` to re-register browsers, or `Disable-AutoStart.cmd` to remove the launcher registration.
 - **Manual startup & pairing**: Run `Start-LeafPair.cmd` to start the Host in a console window, open `http://127.0.0.1:3210/settings` to generate a 5-minute pairing code, and enter it in the Overleaf sidebar.
 - **Inspect logs**: Check `logs/host.stdout.log` and `logs/host.stderr.log` inside your installation folder if the Host fails to start.

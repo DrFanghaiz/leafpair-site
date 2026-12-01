@@ -20,31 +20,34 @@
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">下载并安装 LeafPair</h1>
       <p class="version">v0.3.0 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=258b5b63d730">下载 Windows 完整包</a></p>
-      <p>已安装本机 Host？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64-extension.zip?build=5214093f1be0">仅下载扩展 ZIP</a>。</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=9dba7169ee88">下载 Windows 完整包</a></p>
+      <p>已安装本机 Host？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64-extension.zip?build=319323afab03">仅下载扩展 ZIP</a>。</p>
       <p>本页提供免商店安装。完整包包含浏览器扩展、本机服务、Windows 启动组件和 Node.js/npm。首次安装从 npm 下载锁定的运行依赖。扩展免费，模型或 CLI 服务的费用由你选用的提供方决定。</p>
 
       <h2>三步安装</h2>
       <ol>
-        <li><strong>下载并解压。</strong>下载上方的完整 ZIP，将全部文件解压到固定目录，例如 <code>D:\Apps\LeafPair</code>。</li>
-        <li><strong>安装并登记。</strong>双击 <code>Install.cmd</code>，等待依赖安装完成。按 <kbd>Y</kbd> 进入启动登记，两次按回车接受默认浏览器 <code>all</code> 和固定扩展 ID <code>epkplmogifncaiagibkmndmhcaechbca</code>，再按提示输入 <kbd>Y</kbd> 确认。此操作会为 Chrome 和 Edge 同时登记按需启动。</li>
-        <li><strong>加载扩展并配对。</strong>在 Chrome 打开 <code>chrome://extensions</code>，或在 Edge 打开 <code>edge://extensions</code>。开启<strong>开发者模式</strong>，选择<strong>加载已解压的扩展程序</strong>，然后选中解压目录里的 <code>extension</code> 文件夹。打开或刷新 Overleaf 项目，在 LeafPair 侧栏点击<strong>启动并配对</strong>，核对确认窗中的本机地址后确认。</li>
+        <li><strong>解压并安装。</strong>将完整 ZIP 解压到固定目录，例如 <code>D:\Apps\LeafPair</code>，双击其中的 <code>Install.cmd</code>。脚本会联网安装锁定的依赖，并自动为 Chrome 和 Edge 登记随包扩展，无需填写扩展 ID。</li>
+        <li><strong>加载扩展。</strong>打开 <code>chrome://extensions</code> 或 <code>edge://extensions</code>，开启<strong>开发者模式</strong>，选择<strong>加载已解压的扩展程序</strong>，然后选择解压目录中的 <code>extension</code> 文件夹。</li>
+        <li><strong>打开 Overleaf。</strong>打开或刷新项目，在 LeafPair 侧栏点击<strong>启动并配对</strong>，核对确认窗中的本机地址后确认。</li>
       </ol>
       <p>配对后，可在<strong>设置 → 模型接入</strong>添加模型服务或启用已配置的 CLI。</p>
 
+      <h2>卸载 LeafPair</h2>
+      <p>服务运行且已配对时，在扩展的<strong>本地服务</strong>设置中选择<strong>卸载 LeafPair</strong>，并在浏览器中确认移除扩展。也可运行安装目录中的 <code>Uninstall.cmd</code> 停止服务并取消 Chrome 和 Edge 的启动登记，再从浏览器移除扩展。两种方式默认保留本机配置、API Key 和配对信息，只有主动选择清除时才删除。完成后可删除安装目录。</p>
+
       <h2>校验下载</h2>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=c5f690a4313f">下载两份 ZIP 的 SHA-256 校验值</a>。在 ZIP 所在目录打开 PowerShell。</p>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=c62fb4528c6f">下载两份 ZIP 的 SHA-256 校验值</a>。在 ZIP 所在目录打开 PowerShell。</p>
       <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.0-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Windows 完整包：<code>258b5b63d7300aefe36a3e5d934425ac0c883ff756495cc807251c83d590b87a</code></li>
-        <li>扩展 ZIP：<code>5214093f1be0925c58846c570bd54d413d3ef12d61467304fc04032143328002</code></li>
+        <li>Windows 完整包：<code>9dba7169ee88c7b8797fbc014b2e97e3637d83da2942a8c27637c43fa3fbc14a</code></li>
+        <li>扩展 ZIP：<code>319323afab03ff4a7733e7300741e412d880fb7f62ff5d1632b48855410fafba</code></li>
       </ul>
       <p>此版本的 Windows 启动器未做 Authenticode 签名。运行前请核对来源和哈希，并遵循所在机构的 Windows 管理策略。</p>
 
       <h2>排障与升级</h2>
       <ul>
         <li>如果启动登记失败，核对浏览器和扩展 ID，运行 <code>Enable-AutoStart.cmd</code> 再刷新项目。也可以用 <code>Start-LeafPair.cmd</code> 前台启动，再在 <code>http://127.0.0.1:3210/settings</code> 生成五分钟有效的配对码。返回项目侧栏的手动配对入口，填入地址和配对码。</li>
-        <li>若提示端口占用，请确认持有该端口的进程。要升级同一份 LeafPair 安装，等任务结束后先运行旧安装的 <code>Stop-LeafPair.cmd</code>，备份安装目录，保留固定路径后再解压和运行新版 <code>Install.cmd</code>。</li>
+        <li>若提示端口占用，请确认持有该端口的进程。原目录升级时，等任务结束并备份安装目录，再覆盖解压和运行新版 <code>Install.cmd</code>。如文件被占用，先运行旧版的 <code>Stop-LeafPair.cmd</code>。</li>
         <li>从旧版路径生成的扩展 ID 迁移到固定 ID 时，需重新登记和配对。原有的浏览器本地历史与草稿仍关联旧扩展 ID。</li>
         <li>Host 无法启动时，用 <code>Start-LeafPair.cmd</code> 查看前台错误，或检查安装目录中的 <code>logs/host.stdout.log</code> 与 <code>logs/host.stderr.log</code>。用 <code>Disable-AutoStart.cmd</code> 可撤销相应浏览器的启动登记。</li>
       </ul>
@@ -54,31 +57,34 @@
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">Download and install LeafPair</h2>
       <p class="version">v0.3.0 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=258b5b63d730">Download the complete Windows bundle</a></p>
-      <p>Already have the local Host? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64-extension.zip?build=5214093f1be0">Download the extension-only ZIP</a>.</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=9dba7169ee88">Download the complete Windows bundle</a></p>
+      <p>Already have the local Host? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64-extension.zip?build=319323afab03">Download the extension-only ZIP</a>.</p>
       <p>This page covers direct installation. The bundle includes the browser extension, local Host, Windows launcher, and Node.js/npm. The installer downloads locked runtime dependencies from npm on first use. The extension is free. Any model or CLI service charges depend on the provider you use.</p>
 
       <h3>Install in three steps</h3>
       <ol>
-        <li><strong>Download and extract.</strong> Download the full ZIP above and extract all files to a permanent folder such as <code>D:\Apps\LeafPair</code>.</li>
-        <li><strong>Install and register.</strong> Double-click <code>Install.cmd</code> and wait for dependency installation. Press <kbd>Y</kbd> to register the launcher. Press <kbd>Enter</kbd> twice to accept the default browser choice <code>all</code> and the fixed extension ID <code>epkplmogifncaiagibkmndmhcaechbca</code>. Enter <kbd>Y</kbd> at the final confirmation to register on-demand startup for both Chrome and Edge.</li>
-        <li><strong>Load the extension and pair.</strong> Open <code>chrome://extensions</code> in Chrome or <code>edge://extensions</code> in Edge. Turn on <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select the <code>extension</code> folder inside the extracted bundle. Open or refresh an Overleaf project, select <strong>Start &amp; Pair</strong> in the LeafPair sidebar, and check the local address before confirming.</li>
+        <li><strong>Extract and install.</strong> Extract the full ZIP to a permanent folder such as <code>D:\Apps\LeafPair</code> and double-click <code>Install.cmd</code>. The script installs locked dependencies online and automatically registers the bundled extension for Chrome and Edge. You do not need to enter an extension ID.</li>
+        <li><strong>Load the extension.</strong> Open <code>chrome://extensions</code> or <code>edge://extensions</code>, turn on <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select the <code>extension</code> folder inside the extracted bundle.</li>
+        <li><strong>Open Overleaf.</strong> Open or refresh an Overleaf project, select <strong>Start &amp; Pair</strong> in the LeafPair sidebar, and check the local address before confirming.</li>
       </ol>
       <p>After pairing, open <strong>Settings → Model Access</strong> to add a model connection or enable a configured CLI.</p>
 
+      <h3>Uninstall LeafPair</h3>
+      <p>With the service running and paired, choose <strong>Uninstall LeafPair</strong> in the extension’s <strong>Local Service</strong> settings and confirm removal in the browser. You can also run <code>Uninstall.cmd</code> from the installation folder to stop the service and remove its Chrome and Edge startup registration, then remove the extension from your browser. Both methods keep local settings, API keys, and pairing data unless you choose to clear them. You can delete the installation folder when you are done.</p>
+
       <h3>Verify the download</h3>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=c5f690a4313f">Download the SHA-256 checksums for both ZIPs</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=c62fb4528c6f">Download the SHA-256 checksums for both ZIPs</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
       <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.0-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Complete Windows bundle: <code>258b5b63d7300aefe36a3e5d934425ac0c883ff756495cc807251c83d590b87a</code></li>
-        <li>Extension-only ZIP: <code>5214093f1be0925c58846c570bd54d413d3ef12d61467304fc04032143328002</code></li>
+        <li>Complete Windows bundle: <code>9dba7169ee88c7b8797fbc014b2e97e3637d83da2942a8c27637c43fa3fbc14a</code></li>
+        <li>Extension-only ZIP: <code>319323afab03ff4a7733e7300741e412d880fb7f62ff5d1632b48855410fafba</code></li>
       </ul>
       <p>The Windows launcher in this release is Authenticode unsigned. Verify the download source and checksum and follow your organization’s Windows policies.</p>
 
       <h3>Troubleshooting and upgrades</h3>
       <ul>
         <li>If launcher registration fails, check the browser and its extension ID, run <code>Enable-AutoStart.cmd</code>, and refresh the project. To pair manually, run <code>Start-LeafPair.cmd</code>. Open <code>http://127.0.0.1:3210/settings</code> to generate a five-minute pairing code, then enter the address and code in the project sidebar’s manual pairing flow.</li>
-        <li>If the port is in use, identify the process holding it. When upgrading this LeafPair installation, wait for jobs to finish, run <code>Stop-LeafPair.cmd</code> from the old installation, back up its folder, and install the new version into that same folder.</li>
+        <li>If the port is in use, identify the process holding it. To upgrade in place, wait for jobs to finish, back up the installation folder, then extract the new bundle over it and run <code>Install.cmd</code>. If Windows blocks file replacement, run the old <code>Stop-LeafPair.cmd</code> first.</li>
         <li>When moving from an earlier folder-based extension ID to the fixed ID, register and pair again. Existing browser history and drafts stay associated with the old extension ID.</li>
         <li>If the Host fails to start, run <code>Start-LeafPair.cmd</code> to see errors or check <code>logs/host.stdout.log</code> and <code>logs/host.stderr.log</code>. Use <code>Disable-AutoStart.cmd</code> to remove the launcher registration for the selected browser.</li>
       </ul>

@@ -1,0 +1,15 @@
+{
+  "version": "0.3.0",
+  "build": "27a8b84f93da08ca",
+  "publishedAt": "2026-12-01T11:50:29.381Z",
+  "platform": "win32-x64",
+  "transport": "http",
+  "nodeVersion": "24.15.0",
+  "packageLockSha256": "78464a5a6b784681aca010d3942ffc075afc26b8a2fa0ddf51f4ad4ee83cd00f",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip",
+  "zipSha256": "fa3e2c26725089fa3b18e4b9f2e20850b339bc9d65b898962a69ab2e7f1e4ec6",
+  "notes": {
+    "zh": "新增 Codex 只读项目文件 MCP，可直接列出、读取和搜索 Overleaf 多文件项目。Windows 便携 Host 和随包解压扩展支持一键热更新。",
+    "en": "Codex can now list, read, and search Overleaf project files with read-only MCP tools. The portable Windows Host and bundled unpacked extension now support one-click updates."
+  }
+}

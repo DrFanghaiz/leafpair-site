@@ -9,7 +9,7 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=fa3e2c267250)
+[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=1601c6817813)
 [![Install Guide](https://img.shields.io/badge/install%20guide-web-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%26%20Edge-52606d)
@@ -33,7 +33,7 @@
 ## 3-Step Quick Install (Direct Bundle · Chrome & Edge)
 
 Current release: **v0.3.0 (Windows x64)**  
-👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=fa3e2c267250)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
+👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=1601c6817813)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
 
 1. **Extract and install.** Extract the full ZIP to a permanent folder such as `D:\Apps\LeafPair` and double-click `Install.cmd`. The script installs locked dependencies online and automatically registers the bundled extension for Chrome and Edge. You do not need to enter an extension ID.
 2. **Load the extension.** Open `chrome://extensions` or `edge://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside the extracted bundle.
@@ -97,10 +97,10 @@ Run in PowerShell from your download folder:
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 ```
 
-Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=3aea013b45fe)):
+Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=ad08bcdc7271)):
 ```text
-fa3e2c26725089fa3b18e4b9f2e20850b339bc9d65b898962a69ab2e7f1e4ec6  LeafPair-v0.3.0-windows-x64.zip
-b27569bdbaececc5bd142dbb466b916b9211854ead54a007dd59edac7eb5b486  LeafPair-v0.3.0-windows-x64-extension.zip
+1601c6817813b5a3694d033922e72e23ed5303af199fb969886db077841fb395  LeafPair-v0.3.0-windows-x64.zip
+8f76562a826626a249a02c88e7d1122f5c7d6218cf45bb4365ee75cf9f1cae01  LeafPair-v0.3.0-windows-x64-extension.zip
 ```
 
 ### Upgrading & Common Fixes

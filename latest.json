@@ -1,15 +1,15 @@
 {
   "version": "0.3.0",
-  "build": "9760ec040991d4a4",
-  "publishedAt": "2026-12-02T07:35:24.402Z",
+  "build": "e2574df45343452c",
+  "publishedAt": "2026-12-02T08:30:02.222Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "78464a5a6b784681aca010d3942ffc075afc26b8a2fa0ddf51f4ad4ee83cd00f",
   "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip",
-  "zipSha256": "f2a94c50a745419042d3a87481a547727a5a4408d74a8b1ef94717699c8a82c3",
+  "zipSha256": "9be129f45b3149cd4322d2b17b2d4f6efa8a2414ed1b442a19c823d31f31fcfa",
   "notes": {
-    "zh": "修复编辑器重连和 Codex 工具审批。后台读取项目文件时保留当前标签和折叠状态，书目核验支持 TUN Fake-IP 网络。出错时可从侧栏或工具栏预览并复制脱敏诊断报告。",
-    "en": "Fixed editor reconnection and Codex tool approvals. Background file reads preserve the active tab and folder state. Bibliography checks now work on TUN networks that use fake IPs. You can preview and copy a redacted diagnostic report from the sidebar or toolbar."
+    "zh": "修复部分 Windows 电脑双击安装脚本时报命令错误的问题。安装时可选择中文或英文，查看代理环境提示，并在下载依赖时每 5 秒查看耗时和网络活动。",
+    "en": "Fixed a command error when opening the installer on some Windows PCs. Choose Chinese or English at startup. During dependency installation, the installer reports proxy settings from the environment and shows elapsed time and activity every five seconds."
   }
 }

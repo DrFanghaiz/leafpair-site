@@ -9,7 +9,7 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=1601c6817813)
+[![Download v0.3.0](https://img.shields.io/badge/download-v0.3.0-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=f2a94c50a745)
 [![Install Guide](https://img.shields.io/badge/install%20guide-web-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%26%20Edge-52606d)
@@ -30,10 +30,12 @@
 > **This repository is the official download hub, installation guide, and public issue tracker for LeafPair.**  
 > LeafPair is free to use and follows a **BYOK (Bring Your Own Key / Local CLI)** model: there is no middleman relay server, and any API or CLI usage costs depend solely on the provider you choose.
 
+Fixed editor reconnection and Codex tool approvals. Background file reads preserve the active tab and folder state. Bibliography checks now work on TUN networks that use fake IPs. You can preview and copy a redacted diagnostic report from the sidebar or toolbar.
+
 ## 3-Step Quick Install (Direct Bundle · Chrome & Edge)
 
 Current release: **v0.3.0 (Windows x64)**  
-👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=1601c6817813)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
+👉 **[Download `LeafPair-v0.3.0-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip?build=f2a94c50a745)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
 
 1. **Extract and install.** Extract the full ZIP to a permanent folder such as `D:\Apps\LeafPair` and double-click `Install.cmd`. The script installs locked dependencies online and automatically registers the bundled extension for Chrome and Edge. You do not need to enter an extension ID.
 2. **Load the extension.** Open `chrome://extensions` or `edge://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside the extracted bundle.
@@ -97,10 +99,10 @@ Run in PowerShell from your download folder:
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.0-windows-x64.zip'
 ```
 
-Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=ad08bcdc7271)):
+Expected SHA-256 for `v0.3.0` (also available in [LeafPair-v0.3.0-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.sha256.txt?build=e2cae2207c58)):
 ```text
-1601c6817813b5a3694d033922e72e23ed5303af199fb969886db077841fb395  LeafPair-v0.3.0-windows-x64.zip
-8f76562a826626a249a02c88e7d1122f5c7d6218cf45bb4365ee75cf9f1cae01  LeafPair-v0.3.0-windows-x64-extension.zip
+f2a94c50a745419042d3a87481a547727a5a4408d74a8b1ef94717699c8a82c3  LeafPair-v0.3.0-windows-x64.zip
+7e7c09c20eceb939026040f073f09ce102a44853e4f03bb60e6419276c3dbcf2  LeafPair-v0.3.0-windows-x64-extension.zip
 ```
 
 ### Upgrading & Common Fixes

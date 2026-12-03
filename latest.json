@@ -1,15 +1,16 @@
 {
-  "version": "0.3.0",
-  "build": "e2574df45343452c",
-  "publishedAt": "2026-12-02T08:30:02.222Z",
+  "version": "0.3.1",
+  "build": "68db05ea40fe7d11",
+  "builtAt": "2026-12-03T02:39:35.872Z",
+  "publishedAt": "2026-12-03T02:39:39.196Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
-  "packageLockSha256": "78464a5a6b784681aca010d3942ffc075afc26b8a2fa0ddf51f4ad4ee83cd00f",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.0/LeafPair-v0.3.0-windows-x64.zip",
-  "zipSha256": "9be129f45b3149cd4322d2b17b2d4f6efa8a2414ed1b442a19c823d31f31fcfa",
+  "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.1/LeafPair-v0.3.1-windows-x64.zip",
+  "zipSha256": "2819fbfa5dff16715cfd8c920fc031e887462df0ef5f6e6eaaec11df08436c47",
   "notes": {
-    "zh": "修复部分 Windows 电脑双击安装脚本时报命令错误的问题。安装时可选择中文或英文，查看代理环境提示，并在下载依赖时每 5 秒查看耗时和网络活动。",
-    "en": "Fixed a command error when opening the installer on some Windows PCs. Choose Chinese or English at startup. During dependency installation, the installer reports proxy settings from the environment and shows elapsed time and activity every five seconds."
+    "zh": "统一石墨灰深色界面，新增首次使用指南和离线改写体验。工具栏可直接检查更新及卸载服务。修复全屏差异关闭、旧包升级判断和重启状态提示。",
+    "en": "Graphite dark mode, a first-run guide, and an offline editing exercise. Check for updates and uninstall the local service from the toolbar. Fixed full-screen diff closing, update ordering, and restart feedback."
   }
 }

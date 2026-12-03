@@ -9,7 +9,7 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.1](https://img.shields.io/badge/download-v0.3.1-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.1/LeafPair-v0.3.1-windows-x64.zip?build=2819fbfa5dff)
+[![Download v0.3.2](https://img.shields.io/badge/download-v0.3.2-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090)
 [![Install Guide](https://img.shields.io/badge/install%20guide-web-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome%20%26%20Edge-52606d)
@@ -34,8 +34,8 @@ Fixed a command error when opening the installer on some Windows PCs. Choose Chi
 
 ## 3-Step Quick Install (Direct Bundle · Chrome & Edge)
 
-Current release: **v0.3.1 (Windows x64)**\
-👉 **[Download `LeafPair-v0.3.1-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.1/LeafPair-v0.3.1-windows-x64.zip?build=2819fbfa5dff)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
+Current release: **v0.3.2 (Windows x64)**\
+👉 **[Download `LeafPair-v0.3.2-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090)** (includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js)
 
 1. **Extract and install.** Extract the full ZIP to a permanent folder such as `D:\Apps\LeafPair` and double-click `Install.cmd`. Enter `1` for 中文 or `2` for English, then press Enter. The script installs locked dependencies online and automatically registers the bundled extension for Chrome and Edge. You do not need to enter an extension ID.
 2. **Load the extension.** Open `chrome://extensions` or `edge://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the `extension` folder inside the extracted bundle.
@@ -96,13 +96,13 @@ With the service running and paired, choose **Uninstall LeafPair** in the extens
 Run in PowerShell from your download folder:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.1-windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.2-windows-x64.zip'
 ```
 
-Expected SHA-256 for `v0.3.1` (also available in [LeafPair-v0.3.1-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.1/LeafPair-v0.3.1-windows-x64.sha256.txt?build=823d4c9bd807)):
+Expected SHA-256 for `v0.3.2` (also available in [LeafPair-v0.3.2-windows-x64.sha256.txt](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.sha256.txt?build=3d990e88d3ae)):
 ```text
-2819fbfa5dff16715cfd8c920fc031e887462df0ef5f6e6eaaec11df08436c47  LeafPair-v0.3.1-windows-x64.zip
-98e1fd8ebccaa0abbff76d739d356c06f304ad72bf0d144c7157f09b6297cc61  LeafPair-v0.3.1-windows-x64-extension.zip
+80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a  LeafPair-v0.3.2-windows-x64.zip
+4a7144bce858a9f1900988d4a46c5d5907c8b41b1c0f64ce569bcc45e8248fe3  LeafPair-v0.3.2-windows-x64-extension.zip
 ```
 
 ### Upgrading & Common Fixes

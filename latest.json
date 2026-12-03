@@ -1,16 +1,16 @@
 {
-  "version": "0.3.1",
-  "build": "68db05ea40fe7d11",
-  "builtAt": "2026-12-03T02:39:35.872Z",
-  "publishedAt": "2026-12-03T02:39:39.196Z",
+  "version": "0.3.2",
+  "build": "8f30aa4a7a87fc02",
+  "builtAt": "2026-12-03T05:55:08.183Z",
+  "publishedAt": "2026-12-03T05:55:11.742Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.1/LeafPair-v0.3.1-windows-x64.zip",
-  "zipSha256": "2819fbfa5dff16715cfd8c920fc031e887462df0ef5f6e6eaaec11df08436c47",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip",
+  "zipSha256": "80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a",
   "notes": {
-    "zh": "统一石墨灰深色界面，新增首次使用指南和离线改写体验。工具栏可直接检查更新及卸载服务。修复全屏差异关闭、旧包升级判断和重启状态提示。",
-    "en": "Graphite dark mode, a first-run guide, and an offline editing exercise. Check for updates and uninstall the local service from the toolbar. Fixed full-screen diff closing, update ordering, and restart feedback."
+    "zh": "修复 Windows 系统代理下的更新下载，并隐藏目标构建已运行后残留的旧失败提示。",
+    "en": "Use the Windows system proxy for update downloads and hide a prior failure when its target build is already running."
   }
 }

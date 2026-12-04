@@ -1,16 +1,16 @@
 {
-  "version": "0.3.2",
-  "build": "8f30aa4a7a87fc02",
-  "builtAt": "2026-12-03T05:55:08.183Z",
-  "publishedAt": "2026-12-03T05:55:11.742Z",
+  "version": "0.3.3",
+  "build": "f42ab310d64ebb65",
+  "builtAt": "2026-12-04T02:37:43.428Z",
+  "publishedAt": "2026-12-04T02:48:07Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip",
-  "zipSha256": "80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.zip",
+  "zipSha256": "1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb",
   "notes": {
-    "zh": "修复 Windows 系统代理下的更新下载，并隐藏目标构建已运行后残留的旧失败提示。",
-    "en": "Use the Windows system proxy for update downloads and hide a prior failure when its target build is already running."
+    "zh": "改进输入框、附件与排队发送，合并模型与推理档位选择。档位保存期间点一次发送，成功后按最终档位发送，失败保留草稿。",
+    "en": "Improves the composer, attachments, and queued sends, with one model and reasoning picker. A send waits for the final reasoning setting and preserves the draft if saving fails."
   }
 }

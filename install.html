@@ -19,10 +19,11 @@
   <main>
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">下载并安装 LeafPair</h1>
-      <p class="version">v0.3.2 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p>修复部分 Windows 电脑双击安装脚本时报命令错误的问题。安装时可选择中文或英文，查看代理环境提示，并在下载依赖时每 5 秒查看耗时和网络活动。</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090">下载 Windows 完整包</a> · <a href="https://jihulab.com/-/project/392481/uploads/9744a03ec1369c0128ce5612985f6f61/LeafPair-v0.3.2-windows-x64.zip" aria-label="从极狐下载 Windows 完整包">极狐镜像</a></p>
-      <p>已安装本机 Host？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64-extension.zip?build=4a7144bce858">仅下载扩展 ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/438145d47aed328496db59a31a62df03/LeafPair-v0.3.2-windows-x64-extension.zip" aria-label="从极狐下载扩展 ZIP">极狐镜像</a>。</p>
+      <p class="version">v0.3.3 · Windows x64 · Chrome / Microsoft Edge</p>
+      <p>改进输入框、附件和排队发送，合并模型与推理档位选择。保存新档位时点一次发送即可，保存失败会保留草稿。</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.zip?build=1330ce50feb2">下载 Windows 完整包</a></p>
+      <p>已安装本机 Host？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64-extension.zip?build=681cfc77fc5f">仅下载扩展 ZIP</a>。</p>
+      <p><a href="https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.2">极狐镜像旧版 v0.3.2</a></p>
       <p>本页提供免商店安装。完整包包含浏览器扩展、本机服务、Windows 启动组件和 Node.js/npm。首次安装从 npm 下载锁定的运行依赖。扩展免费，模型或 CLI 服务的费用由你选用的提供方决定。</p>
 
       <h2>三步安装</h2>
@@ -37,11 +38,11 @@
       <p>服务运行且已配对时，在扩展的<strong>本地服务</strong>设置中选择<strong>卸载 LeafPair</strong>，并在浏览器中确认移除扩展。也可运行安装目录中的 <code>Uninstall.cmd</code> 停止服务并取消 Chrome 和 Edge 的启动登记，再从浏览器移除扩展。两种方式默认保留本机配置、API Key 和配对信息，只有主动选择清除时才删除。完成后可删除安装目录。</p>
 
       <h2>校验下载</h2>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.sha256.txt?build=3d990e88d3ae">下载两份 ZIP 的 SHA-256 校验值</a> · <a href="https://jihulab.com/-/project/392481/uploads/fb7b5e4e44af28ca8aacd598298987d0/LeafPair-v0.3.2-windows-x64.sha256.txt" aria-label="从极狐下载 SHA-256 校验值">极狐镜像</a>。在 ZIP 所在目录打开 PowerShell。</p>
-      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.2-windows-x64*.zip'</code></pre>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.sha256.txt?build=9e72fec59ba1">下载两份 ZIP 的 SHA-256 校验值</a>。在 ZIP 所在目录打开 PowerShell。</p>
+      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.3-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Windows 完整包：<code>80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a</code></li>
-        <li>扩展 ZIP：<code>4a7144bce858a9f1900988d4a46c5d5907c8b41b1c0f64ce569bcc45e8248fe3</code></li>
+        <li>Windows 完整包：<code>1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb</code></li>
+        <li>扩展 ZIP：<code>681cfc77fc5fae9fbb0d7c468e7618106ede807c1475e80682cf16349400e3a4</code></li>
       </ul>
       <p>此版本的 Windows 启动器未做 Authenticode 签名。运行前请核对来源和哈希，并遵循所在机构的 Windows 管理策略。</p>
 
@@ -57,10 +58,11 @@
 
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">Download and install LeafPair</h2>
-      <p class="version">v0.3.2 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p>Fixed a command error when opening the installer on some Windows PCs. Choose Chinese or English at startup. During dependency installation, the installer reports proxy settings from the environment and shows elapsed time and activity every five seconds.</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090">Download the complete Windows bundle</a> · <a href="https://jihulab.com/-/project/392481/uploads/9744a03ec1369c0128ce5612985f6f61/LeafPair-v0.3.2-windows-x64.zip" aria-label="Download the complete Windows bundle from JihuLab">JihuLab mirror</a></p>
-      <p>Already have the local Host? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64-extension.zip?build=4a7144bce858">Download the extension-only ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/438145d47aed328496db59a31a62df03/LeafPair-v0.3.2-windows-x64-extension.zip" aria-label="Download the extension-only ZIP from JihuLab">JihuLab mirror</a>.</p>
+      <p class="version">v0.3.3 · Windows x64 · Chrome / Microsoft Edge</p>
+      <p>Improves the composer, attachments, and queued sends, with one model and reasoning picker. LeafPair waits for the final reasoning setting and keeps the draft if saving fails.</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.zip?build=1330ce50feb2">Download the complete Windows bundle</a></p>
+      <p>Already have the local Host? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64-extension.zip?build=681cfc77fc5f">Download the extension-only ZIP</a>.</p>
+      <p><a href="https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.2">Previous version v0.3.2 on JihuLab</a></p>
       <p>This page covers direct installation. The bundle includes the browser extension, local Host, Windows launcher, and Node.js/npm. The installer downloads locked runtime dependencies from npm on first use. The extension is free. Any model or CLI service charges depend on the provider you use.</p>
 
       <h3>Install in three steps</h3>
@@ -75,11 +77,11 @@
       <p>With the service running and paired, choose <strong>Uninstall LeafPair</strong> in the extension’s <strong>Local Service</strong> settings and confirm removal in the browser. You can also run <code>Uninstall.cmd</code> from the installation folder to stop the service and remove its Chrome and Edge startup registration, then remove the extension from your browser. Both methods keep local settings, API keys, and pairing data unless you choose to clear them. You can delete the installation folder when you are done.</p>
 
       <h3>Verify the download</h3>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.sha256.txt?build=3d990e88d3ae">Download the SHA-256 checksums for both ZIPs</a> · <a href="https://jihulab.com/-/project/392481/uploads/fb7b5e4e44af28ca8aacd598298987d0/LeafPair-v0.3.2-windows-x64.sha256.txt" aria-label="Download the SHA-256 checksums from JihuLab">JihuLab mirror</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
-      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.2-windows-x64*.zip'</code></pre>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.sha256.txt?build=9e72fec59ba1">Download the SHA-256 checksums for both ZIPs</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
+      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.3-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Complete Windows bundle: <code>80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a</code></li>
-        <li>Extension-only ZIP: <code>4a7144bce858a9f1900988d4a46c5d5907c8b41b1c0f64ce569bcc45e8248fe3</code></li>
+        <li>Complete Windows bundle: <code>1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb</code></li>
+        <li>Extension-only ZIP: <code>681cfc77fc5fae9fbb0d7c468e7618106ede807c1475e80682cf16349400e3a4</code></li>
       </ul>
       <p>The Windows launcher in this release is Authenticode unsigned. Verify the download source and checksum and follow your organization’s Windows policies.</p>
 

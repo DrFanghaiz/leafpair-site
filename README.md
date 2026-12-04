@@ -9,7 +9,7 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![最新版本 v0.3.2](https://img.shields.io/badge/下载最新版-v0.3.2-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090)
+[![最新版本 v0.3.3](https://img.shields.io/badge/下载最新版-v0.3.3-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.zip?build=1330ce50feb2)
 [![在线安装指南](https://img.shields.io/badge/安装指南-网页版-0f766e)](https://drfanghaiz.github.io/leafpair-site/install.html)
 ![Windows x64](https://img.shields.io/badge/平台-Windows%20x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome%20%26%20Edge-52606d)
@@ -34,8 +34,8 @@
 
 ## 三步快速安装（免商店 · 支持 Chrome 与 Edge）
 
-当前版本：**v0.3.2（Windows x64）**\
-👉 **[直接下载 `LeafPair-v0.3.2-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.zip?build=80d48c8dd090)**（含浏览器扩展、本机 Host、Windows 按需启动组件与便携版 Node.js）
+当前版本：**v0.3.3（Windows x64）**\
+👉 **[直接下载 `LeafPair-v0.3.3-windows-x64.zip`](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.zip?build=1330ce50feb2)**（含浏览器扩展、本机 Host、Windows 按需启动组件与便携版 Node.js）
 
 1. **解压并安装。** 将完整 ZIP 解压到固定目录，例如 `D:\Apps\LeafPair`，双击 `Install.cmd`。输入 `1` 选择中文或 `2` 选择 English，按回车开始安装。脚本会联网安装锁定的依赖，并自动为 Chrome 和 Edge 登记随包扩展，无需填写扩展 ID。
 2. **加载扩展。** 打开 `chrome://extensions` 或 `edge://extensions`，开启**开发者模式**，点击**加载已解压的扩展程序**，选择解压目录中的 `extension` 文件夹。
@@ -96,13 +96,13 @@
 在下载目录打开 PowerShell 运行：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.2-windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LeafPair-v0.3.3-windows-x64.zip'
 ```
 
-`v0.3.2` 期望哈希值（也可核对 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.2/LeafPair-v0.3.2-windows-x64.sha256.txt?build=3d990e88d3ae)）：
+`v0.3.3` 期望哈希值（也可核对 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.3/LeafPair-v0.3.3-windows-x64.sha256.txt?build=9e72fec59ba1)）：
 ```text
-80d48c8dd090b4143d8d39f9af55796895a83afbb7492da0340d2b24ba28fe9a  LeafPair-v0.3.2-windows-x64.zip
-4a7144bce858a9f1900988d4a46c5d5907c8b41b1c0f64ce569bcc45e8248fe3  LeafPair-v0.3.2-windows-x64-extension.zip
+1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb  LeafPair-v0.3.3-windows-x64.zip
+681cfc77fc5fae9fbb0d7c468e7618106ede807c1475e80682cf16349400e3a4  LeafPair-v0.3.3-windows-x64-extension.zip
 ```
 
 ### 升级与常见排障

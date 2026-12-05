@@ -19,10 +19,10 @@
   <main>
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">下载并安装 LeafPair</h1>
-      <p class="version">v0.3.5 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p>一键更新现在可查看下载到重载的进度，工具栏分别显示扩展和本机服务版本。深色底色对齐 Overleaf，新增全屏离线指南，确认窗优先展示更新内容和操作影响。 Windows 首次安装默认使用 npm 官方源，下载未完成时可自动切换镜像重试。 更新进程意外退出时，可在核验已安装文件后恢复本机服务。</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64.zip?build=22446e6c097c">下载 Windows 完整包</a> · <a href="https://jihulab.com/-/project/392481/uploads/974c9bdf5c32c6fa087438d4c33f3ef0/LeafPair-v0.3.5-windows-x64.zip" aria-label="从极狐下载 Windows 完整包">极狐镜像</a></p>
-      <p>已安装本机 Host？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64-extension.zip?build=fa285de4391c">仅下载扩展 ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/1c568aa696b73bad0803b14e79ce5707/LeafPair-v0.3.5-windows-x64-extension.zip" aria-label="从极狐下载扩展 ZIP">极狐镜像</a>。</p>
+      <p class="version">v0.3.6 · Windows x64 · Chrome / Microsoft Edge</p>
+      <p>已打开的 Overleaf 项目在扩展重载后自动恢复侧栏，保留正文与选区。依赖未变时跳过重装，慢安装等完成后再报告结果。从 v0.3.5 升级请使用完整包做一次原目录覆盖，然后重载原扩展。</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4">下载 Windows 完整包</a> · <a href="https://jihulab.com/-/project/392481/uploads/9867a4287fab467ef379d1fd36fc4011/LeafPair-v0.3.6-windows-x64.zip" aria-label="从极狐下载 Windows 完整包">极狐镜像</a></p>
+      <p>已安装 v0.3.6 本机服务？<a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64-extension.zip?build=d415ae577056">仅下载扩展 ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/c880468fe2d561f1f792ad4f8ae7f3d4/LeafPair-v0.3.6-windows-x64-extension.zip" aria-label="从极狐下载扩展 ZIP">极狐镜像</a>。</p>
       <p>本页提供免商店安装。完整包包含浏览器扩展、本机服务、Windows 启动组件和 Node.js/npm。首次安装从 npm 下载锁定的运行依赖。扩展免费，模型或 CLI 服务的费用由你选用的提供方决定。</p>
 
       <h2>三步安装</h2>
@@ -33,22 +33,25 @@
       </ol>
       <p>配对后，可在<strong>设置 → 模型接入</strong>添加模型服务或启用已配置的 CLI。</p>
 
+      <h2>从 v0.3.5 升级</h2>
+      <p>等当前任务结束，在原安装目录运行 <code>Stop-LeafPair.cmd</code>。用 <strong>完整包</strong>覆盖解压到同一目录，再运行 <code>Install.cmd</code>。在扩展管理页重载已有的 LeafPair。已打开的 Overleaf 项目无需刷新。最后确认工具栏里的扩展和本机服务都显示 v0.3.6。</p>
+
       <h2>卸载 LeafPair</h2>
-      <p>服务运行且已配对时，在扩展的<strong>本地服务</strong>设置中选择<strong>卸载 LeafPair</strong>，并在浏览器中确认移除扩展。也可运行安装目录中的 <code>Uninstall.cmd</code> 停止服务并取消 Chrome 和 Edge 的启动登记，再从浏览器移除扩展。两种方式默认保留本机配置、API Key 和配对信息，只有主动选择清除时才删除。完成后可删除安装目录。</p>
+      <p>在工具栏选择<strong>卸载服务</strong>，或运行安装目录里的 <code>Uninstall.cmd</code>。本机设置和配对默认保留。如需完全卸载，再从浏览器移除 LeafPair。</p>
 
       <h2>校验下载</h2>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64.sha256.txt?build=64953609e3be">下载两份 ZIP 的 SHA-256 校验值</a> · <a href="https://jihulab.com/-/project/392481/uploads/0a49339abce9204b67c945e044d73b96/LeafPair-v0.3.5-windows-x64.sha256.txt" aria-label="从极狐下载 SHA-256 校验值">极狐镜像</a>。在 ZIP 所在目录打开 PowerShell。</p>
-      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.5-windows-x64*.zip'</code></pre>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.sha256.txt?build=5a35a07bca97">下载两份 ZIP 的 SHA-256 校验值</a> · <a href="https://jihulab.com/-/project/392481/uploads/527baaeca898981d5a10c632e9aca57a/LeafPair-v0.3.6-windows-x64.sha256.txt" aria-label="从极狐下载 SHA-256 校验值">极狐镜像</a>。在 ZIP 所在目录打开 PowerShell。</p>
+      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.6-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Windows 完整包：<code>1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb</code></li>
-        <li>扩展 ZIP：<code>681cfc77fc5fae9fbb0d7c468e7618106ede807c1475e80682cf16349400e3a4</code></li>
+        <li>Windows 完整包：<code>1a9f305040d4eb527a7234095e439773860d64865a61656b2451b842c05c9752</code></li>
+        <li>扩展 ZIP：<code>d415ae57705687fc5b58f37336bc85c7e1850f091379c52106a743bab68d139c</code></li>
       </ul>
       <p>此版本的 Windows 启动器未做 Authenticode 签名。运行前请核对来源和哈希，并遵循所在机构的 Windows 管理策略。</p>
 
       <h2>排障与升级</h2>
       <ul>
         <li>如果启动登记失败，核对浏览器和扩展 ID，运行 <code>Enable-AutoStart.cmd</code> 再刷新项目。也可以用 <code>Start-LeafPair.cmd</code> 前台启动，再在 <code>http://127.0.0.1:3210/settings</code> 生成五分钟有效的配对码。返回项目侧栏的手动配对入口，填入地址和配对码。</li>
-        <li>若提示端口占用，请确认持有该端口的进程。原目录升级时，等任务结束并备份安装目录，再覆盖解压和运行新版 <code>Install.cmd</code>。如文件被占用，先运行旧版的 <code>Stop-LeafPair.cmd</code>。</li>
+        <li>若提示端口占用，请确认持有该端口的进程。</li>
         <li>从旧版路径生成的扩展 ID 迁移到固定 ID 时，需重新登记和配对。原有的浏览器本地历史与草稿仍关联旧扩展 ID。</li>
         <li>Host 无法启动时，用 <code>Start-LeafPair.cmd</code> 查看前台错误，或检查安装目录中的 <code>logs/host.stdout.log</code> 与 <code>logs/host.stderr.log</code>。用 <code>Disable-AutoStart.cmd</code> 可撤销相应浏览器的启动登记。</li>
       </ul>
@@ -57,10 +60,10 @@
 
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">Download and install LeafPair</h2>
-      <p class="version">v0.3.5 · Windows x64 · Chrome / Microsoft Edge</p>
-      <p>One-click updates show progress through reload, and the toolbar lists extension and service versions separately. Dark mode matches Overleaf. The full-screen offline guide and redesigned confirmation windows help you get started. Windows setup retries through a mirror if the default npm download stalls. Local service startup now recovers after an interrupted update when the installed files pass verification.</p>
-      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64.zip?build=22446e6c097c">Download the complete Windows bundle</a> · <a href="https://jihulab.com/-/project/392481/uploads/974c9bdf5c32c6fa087438d4c33f3ef0/LeafPair-v0.3.5-windows-x64.zip" aria-label="Download the complete Windows bundle from JihuLab">JihuLab mirror</a></p>
-      <p>Already have the local Host? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64-extension.zip?build=fa285de4391c">Download the extension-only ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/1c568aa696b73bad0803b14e79ce5707/LeafPair-v0.3.5-windows-x64-extension.zip" aria-label="Download the extension-only ZIP from JihuLab">JihuLab mirror</a>.</p>
+      <p class="version">v0.3.6 · Windows x64 · Chrome / Microsoft Edge</p>
+      <p>Open Overleaf projects regain the sidebar after an extension reload while keeping edits and selections. Updates skip unchanged dependencies and wait for slow installs to finish. From v0.3.5, use the full ZIP for one upgrade in place, then reload the existing extension.</p>
+      <p><a class="download" href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4">Download the complete Windows bundle</a> · <a href="https://jihulab.com/-/project/392481/uploads/9867a4287fab467ef379d1fd36fc4011/LeafPair-v0.3.6-windows-x64.zip" aria-label="Download the complete Windows bundle from JihuLab">JihuLab mirror</a></p>
+      <p>Already running the v0.3.6 local service? <a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64-extension.zip?build=d415ae577056">Download the extension-only ZIP</a> · <a href="https://jihulab.com/-/project/392481/uploads/c880468fe2d561f1f792ad4f8ae7f3d4/LeafPair-v0.3.6-windows-x64-extension.zip" aria-label="Download the extension-only ZIP from JihuLab">JihuLab mirror</a>.</p>
       <p>This page covers direct installation. The bundle includes the browser extension, local Host, Windows launcher, and Node.js/npm. The installer downloads locked runtime dependencies from npm on first use. The extension is free. Any model or CLI service charges depend on the provider you use.</p>
 
       <h3>Install in three steps</h3>
@@ -71,22 +74,25 @@
       </ol>
       <p>After pairing, open <strong>Settings → Model Access</strong> to add a model connection or enable a configured CLI.</p>
 
+      <h3>Upgrade from v0.3.5</h3>
+      <p>Wait for active tasks to finish, then run <code>Stop-LeafPair.cmd</code> in the original installation folder. Extract the <strong>full ZIP</strong> over that same folder and run <code>Install.cmd</code>. On the extensions page, reload the existing LeafPair entry. Open Overleaf tabs regain the sidebar without a page refresh. Check that both versions in the toolbar show v0.3.6.</p>
+
       <h3>Uninstall LeafPair</h3>
-      <p>With the service running and paired, choose <strong>Uninstall LeafPair</strong> in the extension’s <strong>Local Service</strong> settings and confirm removal in the browser. You can also run <code>Uninstall.cmd</code> from the installation folder to stop the service and remove its Chrome and Edge startup registration, then remove the extension from your browser. Both methods keep local settings, API keys, and pairing data unless you choose to clear them. You can delete the installation folder when you are done.</p>
+      <p>Choose <strong>Uninstall service</strong> in the toolbar or run <code>Uninstall.cmd</code> from the installation folder. Settings and pairing are kept by default. To uninstall LeafPair completely, remove the extension from the browser as well.</p>
 
       <h3>Verify the download</h3>
-      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64.sha256.txt?build=64953609e3be">Download the SHA-256 checksums for both ZIPs</a> · <a href="https://jihulab.com/-/project/392481/uploads/0a49339abce9204b67c945e044d73b96/LeafPair-v0.3.5-windows-x64.sha256.txt" aria-label="Download the SHA-256 checksums from JihuLab">JihuLab mirror</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
-      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.5-windows-x64*.zip'</code></pre>
+      <p><a href="https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.sha256.txt?build=5a35a07bca97">Download the SHA-256 checksums for both ZIPs</a> · <a href="https://jihulab.com/-/project/392481/uploads/527baaeca898981d5a10c632e9aca57a/LeafPair-v0.3.6-windows-x64.sha256.txt" aria-label="Download the SHA-256 checksums from JihuLab">JihuLab mirror</a>. Open PowerShell in the folder containing the ZIP and run the command below.</p>
+      <pre><code>Get-FileHash -Algorithm SHA256 -Path '.\LeafPair-v0.3.6-windows-x64*.zip'</code></pre>
       <ul>
-        <li>Complete Windows bundle: <code>1330ce50feb2b8480de1c0f898de3a6e4689122511b5774e83cc0038e65174bb</code></li>
-        <li>Extension-only ZIP: <code>681cfc77fc5fae9fbb0d7c468e7618106ede807c1475e80682cf16349400e3a4</code></li>
+        <li>Complete Windows bundle: <code>1a9f305040d4eb527a7234095e439773860d64865a61656b2451b842c05c9752</code></li>
+        <li>Extension-only ZIP: <code>d415ae57705687fc5b58f37336bc85c7e1850f091379c52106a743bab68d139c</code></li>
       </ul>
       <p>The Windows launcher in this release is Authenticode unsigned. Verify the download source and checksum and follow your organization’s Windows policies.</p>
 
       <h3>Troubleshooting and upgrades</h3>
       <ul>
         <li>If launcher registration fails, check the browser and its extension ID, run <code>Enable-AutoStart.cmd</code>, and refresh the project. To pair manually, run <code>Start-LeafPair.cmd</code>. Open <code>http://127.0.0.1:3210/settings</code> to generate a five-minute pairing code, then enter the address and code in the project sidebar’s manual pairing flow.</li>
-        <li>If the port is in use, identify the process holding it. To upgrade in place, wait for jobs to finish, back up the installation folder, then extract the new bundle over it and run <code>Install.cmd</code>. If Windows blocks file replacement, run the old <code>Stop-LeafPair.cmd</code> first.</li>
+        <li>If the port is in use, identify the process holding it.</li>
         <li>When moving from an earlier folder-based extension ID to the fixed ID, register and pair again. Existing browser history and drafts stay associated with the old extension ID.</li>
         <li>If the Host fails to start, run <code>Start-LeafPair.cmd</code> to see errors or check <code>logs/host.stdout.log</code> and <code>logs/host.stderr.log</code>. Use <code>Disable-AutoStart.cmd</code> to remove the launcher registration for the selected browser.</li>
       </ul>

@@ -1,16 +1,16 @@
 {
-  "version": "0.3.5",
-  "build": "206c3600d250376d",
-  "builtAt": "2026-12-05T04:42:52.399Z",
-  "publishedAt": "2026-12-05T05:34:19Z",
+  "version": "0.3.6",
+  "build": "ed851deb9431c64d",
+  "builtAt": "2026-12-05T14:07:17.301Z",
+  "publishedAt": "2026-12-05T14:30:03Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.5/LeafPair-v0.3.5-windows-x64.zip",
-  "zipSha256": "22446e6c097c4af42027dc2e7349666fe36b8b6c4ef2f66896b08302b6996c7a",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip",
+  "zipSha256": "1a9f305040d4eb527a7234095e439773860d64865a61656b2451b842c05c9752",
   "notes": {
-    "zh": "一键更新现在可查看下载到重载的进度，工具栏分别显示扩展和本机服务版本。深色底色对齐 Overleaf，新增全屏离线指南，确认窗优先展示更新内容和操作影响。 Windows 首次安装默认使用 npm 官方源，下载未完成时可自动切换镜像重试。 更新进程意外退出时，可在核验已安装文件后恢复本机服务。",
-    "en": "One-click updates show progress through reload, and the toolbar lists extension and service versions separately. Dark mode matches Overleaf. The full-screen offline guide and redesigned confirmation windows help you get started. Windows setup retries through a mirror if the default npm download stalls. Local service startup now recovers after an interrupted update when the installed files pass verification."
+    "zh": "已打开的 Overleaf 项目在扩展重载后自动恢复侧栏，保留正文与选区。依赖未变时跳过重装，慢安装等完成后再报告结果。从 v0.3.5 升级请使用完整包做一次原目录覆盖，然后重载原扩展。",
+    "en": "Open Overleaf projects regain the sidebar after an extension reload while keeping edits and selections. Updates skip unchanged dependencies and wait for slow installs to finish. From v0.3.5, use the full ZIP for one upgrade in place, then reload the existing extension."
   }
 }

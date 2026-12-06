@@ -1,16 +1,16 @@
 {
-  "version": "0.3.6",
-  "build": "ed851deb9431c64d",
-  "builtAt": "2026-12-05T14:07:17.301Z",
-  "publishedAt": "2026-12-05T14:30:03Z",
+  "version": "0.3.8",
+  "build": "5b65e011f6b1e5bc",
+  "builtAt": "2026-12-06T15:53:27.587Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip",
-  "zipSha256": "1a9f305040d4eb527a7234095e439773860d64865a61656b2451b842c05c9752",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.8/LeafPair-v0.3.8-windows-x64.zip",
+  "zipSha256": "b86b9920cabf718867b6a083a55a3ab917c3fc371115e80ba555247f5b997462",
   "notes": {
-    "zh": "已打开的 Overleaf 项目在扩展重载后自动恢复侧栏，保留正文与选区。依赖未变时跳过重装，慢安装等完成后再报告结果。从 v0.3.5 升级请使用完整包做一次原目录覆盖，然后重载原扩展。",
-    "en": "Open Overleaf projects regain the sidebar after an extension reload while keeping edits and selections. Updates skip unchanged dependencies and wait for slow installs to finish. From v0.3.5, use the full ZIP for one upgrade in place, then reload the existing extension."
-  }
+    "zh": "- 使用 ChatGPT 登录的 Codex 会在输入框的模型旁显示剩余额度。点开可查看账号返回的各周期和重置时间，窄栏时自动隐藏。\n- 不同 Overleaf 项目的 Codex 请求可以并行运行。可按项目独立停止，等待过久时会显示提示。\n- 改善旧对话续聊和停止后继续发送。停止时会保留已经收到的回复。\n- 输入栏的添加与技能改用图标，修复模型名称底部的字形裁切。",
+    "en": "- When Codex is signed in with ChatGPT, the composer shows remaining quota next to the model. Open it for the quota windows and reset times reported by your account. The indicator hides in narrow panes.\n- Codex requests can run in parallel across Overleaf projects. Each project can be stopped independently, and long waits have a visible status.\n- Improved continuation of existing conversations and recovery after stopping a request. Responses already received stay in the conversation.\n- The attachment and skills controls use icons, and model names have room for descenders."
+  },
+  "publishedAt": "2026-12-06T16:04:25Z"
 }

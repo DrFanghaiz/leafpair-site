@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.6](https://img.shields.io/badge/下载最新版-v0.3.6-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.6-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.6)
+[![下载 v0.3.8](https://img.shields.io/badge/下载最新版-v0.3.8-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.8/LeafPair-v0.3.8-windows-x64.zip?build=b86b9920cabf)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.8-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.8)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -66,8 +66,8 @@
 
 ## 三步快速开始
 
-**当前版本：`v0.3.6` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 完整包（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/9867a4287fab467ef379d1fd36fc4011/LeafPair-v0.3.6-windows-x64.zip)** · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前版本：`v0.3.8` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 完整包（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.8/LeafPair-v0.3.8-windows-x64.zip?build=b86b9920cabf)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/42ad98ccffe949a9a952d8e6a6a9297f/LeafPair-v0.3.8-windows-x64.zip)** · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.8) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 完整包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店安装，无需预先安装 Node.js；首次运行脚本需联网拉取锁定的运行依赖）。
 
@@ -165,7 +165,7 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.8) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 

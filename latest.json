@@ -1,16 +1,16 @@
 {
-  "version": "0.3.8",
-  "build": "5b65e011f6b1e5bc",
-  "builtAt": "2026-12-06T15:53:27.587Z",
+  "version": "0.3.9",
+  "build": "01c600adde9a14f2",
+  "builtAt": "2026-12-06T16:22:32.254Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.8/LeafPair-v0.3.8-windows-x64.zip",
-  "zipSha256": "b86b9920cabf718867b6a083a55a3ab917c3fc371115e80ba555247f5b997462",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.9/LeafPair-v0.3.9-windows-x64.zip",
+  "zipSha256": "ee11b2f8ef9cb4e5f848bc081b02e4ad8a20a4ccc837d84a4a2ec2040a37acd7",
   "notes": {
-    "zh": "- 使用 ChatGPT 登录的 Codex 会在输入框的模型旁显示剩余额度。点开可查看账号返回的各周期和重置时间，窄栏时自动隐藏。\n- 不同 Overleaf 项目的 Codex 请求可以并行运行。可按项目独立停止，等待过久时会显示提示。\n- 改善旧对话续聊和停止后继续发送。停止时会保留已经收到的回复。\n- 输入栏的添加与技能改用图标，修复模型名称底部的字形裁切。",
-    "en": "- When Codex is signed in with ChatGPT, the composer shows remaining quota next to the model. Open it for the quota windows and reset times reported by your account. The indicator hides in narrow panes.\n- Codex requests can run in parallel across Overleaf projects. Each project can be stopped independently, and long waits have a visible status.\n- Improved continuation of existing conversations and recovery after stopping a request. Responses already received stay in the conversation.\n- The attachment and skills controls use icons, and model names have room for descenders."
+    "zh": "- [新增] 点击当前对话标题即可切换本项目的对话，也可以从菜单打开完整历史。\n- [改进] 更新说明按版本分组。工具栏用书本图标打开使用指南，底部集中显示维护入口和当前扩展版本。\n- [修复] 窄栏活动摘要会完整换行。文件审阅浮条随编辑器宽度排版，极窄时可以从侧栏逐条审阅。",
+    "en": "- [Added] Click the conversation title to switch chats in the current project or open the full history.\n- [Improved] Release notes are grouped by version. The toolbar has a guide icon and a single row with maintenance controls and the extension version.\n- [Fixed] Activity summaries wrap in narrow panels. The file review bar adapts to the editor width, with per-change review in the sidebar at the narrowest widths."
   },
-  "publishedAt": "2026-12-06T16:04:25Z"
+  "publishedAt": "2026-12-06T16:28:10Z"
 }

@@ -1,32 +1,181 @@
-# LeafPair for Overleaf
+<div align="center">
 
-[English](./README.en.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/leafpair-dark.svg">
+  <img src="./assets/icons/leafpair.svg" alt="LeafPair" width="72">
+</picture>
 
-LeafPair 在 Overleaf 里帮你改 LaTeX、查编译错误。建议会标出改了哪些行，你点接受后才写入文件。
+<h1>LeafPair for Overleaf</h1>
 
-**Windows x64 · Chrome / Edge**  
-[下载 v0.3.6 完整包](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip) · [极狐镜像](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.6) · [更新说明与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6)
+<p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-## 安装
+[![下载 v0.3.6](https://img.shields.io/badge/下载最新版-v0.3.6-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.6-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.6)
+![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
+![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
+![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
 
-1. 把完整包解压到一个固定目录，例如 `D:\Apps\LeafPair`，双击 `Install.cmd`。首次安装需要联网。
-2. 打开 `chrome://extensions` 或 `edge://extensions`，开启「开发者模式」，选择「加载已解压的扩展程序」，然后选中安装目录里的 `extension` 文件夹。
-3. 打开 Overleaf 项目。如果项目已经打开，首次安装后刷新一次。在 LeafPair 侧栏点「启动并配对」，再到「设置 → 模型接入」选择已登录的 Codex CLI、Claude CLI，或添加自己的模型服务。
+**简体中文** · [English](./README.en.md) · [核心能力](#核心能力) · [模型接入](#支持的引擎与模型) · [学术技能](#内置学术技能输入--调用) · [快速开始](#三步快速开始) · [更新指南](#更新指南) · [常见问题](#常见问题) · [问题反馈](https://github.com/DrFanghaiz/leafpair-site/issues)
 
-Windows 启动器尚未签名。运行前请核对下载来源和校验值。[完整安装指南与排障](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+<br>
 
-## 从 v0.3.5 升级
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/hero-dark.png">
+  <img src="./assets/readme/zh/hero-light.png" alt="Overleaf 中的 CodeMirror 行内修改对比与 LeafPair 审阅侧栏" width="1080">
+</picture>
 
-等当前任务结束，在旧安装目录运行 `Stop-LeafPair.cmd`。把 **v0.3.6 完整包**覆盖解压到同一目录，再运行 `Install.cmd`。打开浏览器扩展管理页，在原有 LeafPair 条目上点「重新加载」。
+</div>
 
-原配对、历史和草稿会随原有扩展条目保留。已打开的 Overleaf 项目无需刷新，侧栏会自行恢复。打开工具栏，确认扩展和本机服务都显示 `v0.3.6`。
+> [!NOTE]
+> LeafPair 扩展完全免费，采用 **BYOK（自带密钥 / 本地 CLI）** 模式，同时支持国际版 `www.overleaf.com` 与国内版 `cn.overleaf.com`，不绑定任何专有中转平台。
 
-## 在项目里怎么用
+## 核心能力
 
-直接描述你想改的地方。可以先选中一段文字，或在输入框用 `@` 引用文件、用 `/` 找命令。编译出错时可以试「编译并修复」，先看建议，再决定要不要接受。
+- **行内审阅，绝不盲改**：直接在 Overleaf 的 CodeMirror 6 编辑器内原位高亮增删，支持按文件或按修改块接受、拒绝与撤销；每条建议绑定源文档快照，自动拦截过期或冲突修改。
+- **选中即改，上下文精准**：可在编辑器中直接选中段落、用 `@` 引用 `.tex` / `.bib` 项目文件；对话历史与草稿按 Overleaf 账号与项目独立隔离。
+- **一键编译排错与引用核验**：通过**编译并修复**自动读取当次 Overleaf 编译日志，定位未定义控制序列、环境不匹配等报错并生成可审阅补丁；支持对照 `.bib` 核查引用键。
+- **原生融入 Overleaf**：深浅色主题对齐 Overleaf 界面，中英双语实时切换；内置**离线沉浸式使用指南**，未配置模型也能先体验完整审阅流程，并支持在工具栏一键检查更新。
 
-![示例项目里的修改对比与 LeafPair 侧栏](./assets/readme/zh/hero-light.png)
+## 支持的引擎与模型
 
-本机服务只监听 `127.0.0.1`，API 密钥保存在本机。使用远程模型时，模型请求可能把项目内容发送给你配置的服务商。[隐私政策](https://drfanghaiz.github.io/leafpair-site/privacy.html#zh) · [反馈问题](https://github.com/DrFanghaiz/leafpair-site/issues)
+| 接入方式 | 支持范围 | 特点 |
+| --- | --- | --- |
+| **本地 CLI** | `Codex CLI`、`Claude CLI` | 自动发现并复用本机已有登录态，无需额外导出 API Key |
+| **云端 API 直连** | `OpenAI`、`Anthropic`、`DeepSeek`、`Google Gemini`、`xAI` 及自定义兼容接口 | 直连服务商端点；支持跨引擎检索模型与原地滑轨调节推理强度 |
+| **本地离线推理** | `Ollama`（回环地址 `127.0.0.1:11434`） | 论文内容与推理全程留在本机，零外部网络传输 |
 
-LeafPair 基于 [OniReimu/Ageaf](https://github.com/OniReimu/Ageaf)（MIT）。第三方许可见安装包内的 `THIRD_PARTY_NOTICES.md`。
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/control-and-models-dark.png">
+  <img src="./assets/readme/zh/control-and-models-light.png" alt="LeafPair 工具栏控制中心与模型接入设置（深浅色自适应）" width="960">
+</picture>
+
+</div>
+
+## 内置学术技能（输入 `/` 调用）
+
+| 命令 | 用途 |
+| --- | --- |
+| `/ml-paper-writing` | AI/ML 顶会（NeurIPS、ICML、ICLR、ACL、AAAI、COLM）论文结构、论证与投稿自查 |
+| `/humanizer` | 中英文学术润色，消除模板腔与冗余过渡词，完整保留公式、`\cite` 与 `\ref` |
+| `/citation-management` | 引文元数据提取、DOI 转 BibTeX、参考文献格式校验与预印本升级正式发表版 |
+| `/paper-reviewer` | 按顶会审稿标准生成基于原文证据的结构化模拟审稿意见 |
+| `/venue-compliance` | 检查当前 LaTeX 稿件是否符合目标会议或期刊的版式与投稿规范 |
+| `/mermaid` | 在对话中直接渲染流程图、时序图与系统架构图 |
+
+## 三步快速开始
+
+**当前版本：`v0.3.6` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 完整包（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/9867a4287fab467ef379d1fd36fc4011/LeafPair-v0.3.6-windows-x64.zip)** · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+
+> 完整包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店安装，无需预先安装 Node.js；首次运行脚本需联网拉取锁定的运行依赖）。
+
+### 第 1 步：解压到固定目录并运行 `Install.cmd`
+
+将下载好的完整 ZIP **完整解压**到一个长期保留的目录（例如 `D:\Apps\LeafPair`，不要留在临时目录或在压缩包内直接双击），双击目录中的 **`Install.cmd`**。按提示输入 `1`（中文）或 `2`（English）回车，等待脚本自动安装依赖并为 Chrome / Edge 完成登记。
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/install-step1-dark.png">
+  <img src="./assets/readme/zh/install-step1-light.png" alt="第 1 步：解压完整包到固定目录并双击运行 Install.cmd" width="880">
+</picture>
+
+</div>
+
+### 第 2 步：在 Edge / Chrome 中加载 `extension` 文件夹
+
+- **Edge**：地址栏输入 `edge://extensions` → 左下角开启**开发人员模式** → 点击**加载解压缩的扩展**。
+- **Chrome**：地址栏输入 `chrome://extensions` → 右上角开启**开发者模式** → 点击**加载未打包的扩展程序**。
+
+在弹出的目录选择框中，**务必选中解压目录里的 `extension` 子文件夹**（不要选外层目录）。
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/install-step2-dark.png">
+  <img src="./assets/readme/zh/install-step2-light.png" alt="第 2 步：在浏览器开启开发者模式并加载 extension 子文件夹" width="880">
+</picture>
+
+</div>
+
+### 第 3 步：打开 Overleaf 一键配对并接入模型
+
+打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在弹出的独立确认窗点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude CLI，或添加 API Key / Ollama 即可开始使用。
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/install-step3-dark.png">
+  <img src="./assets/readme/zh/install-step3-light.png" alt="第 3 步：在 Overleaf 侧栏点击启动并配对，并在确认窗点击批准" width="880">
+</picture>
+
+</div>
+
+## 更新指南
+
+### 方式一：工具栏一键更新（推荐）
+
+日常版本升级无需重新下载压缩包：点击浏览器工具栏的 **LeafPair 图标** → 点击**检查更新**；发现新版本后，在弹出的独立确认窗核对更新内容并点击**确认更新**。LeafPair 会自动完成下载校验、重启本机服务并重载扩展，原有的配对、模型设置、对话历史与草稿均会保留。
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/update-guide-dark.png">
+  <img src="./assets/readme/zh/update-guide-light.png" alt="在工具栏弹窗点击检查更新并在独立确认窗点击确认更新" width="880">
+</picture>
+
+</div>
+
+### 方式二：手动原目录覆盖更新
+
+若遇到网络受限、离线更新或涉及扩展权限变更的版本（详见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases) 说明），按以下三步原地更新即可：
+
+1. 等待当前对话任务结束，在**原安装目录**双击运行 `Stop-LeafPair.cmd`。
+2. 下载最新完整 ZIP 并**覆盖解压到同一安装目录**，重新运行 `Install.cmd`。
+3. 打开 `edge://extensions` 或 `chrome://extensions`，对**原有的 LeafPair 条目**点击**重新加载**（无需删除重装，以保留原有配对、历史记录与草稿），最后打开工具栏确认扩展与本机服务版本一致。
+
+## 本地优先与隐私边界
+
+| 环节 | 边界说明 |
+| --- | --- |
+| **浏览器 ↔ 本机** | 仅监听本机回环地址 `127.0.0.1`，通过扩展配对凭证通信；API Key 仅保存在本机用户配置中。 |
+| **本机 ↔ 模型端** | 使用远程 API 或 CLI 时，仅将当前请求所需的内容与日志发往你配置的服务商；使用本机 Ollama 则全程留在本机。 |
+| **正文修改控制** | 所有 LaTeX 修改均以快照级 diff 呈现，未经你点击接受不会写入 Overleaf 文档。 |
+
+[隐私政策](https://drfanghaiz.github.io/leafpair-site/privacy.html#zh) · [提交建议或 Bug](https://github.com/DrFanghaiz/leafpair-site/issues)
+
+## 常见问题
+
+<details>
+<summary>LeafPair 免费吗？需要注册账号吗？</summary>
+
+扩展完全免费，也无需注册 LeafPair 账号。采用 BYOK 模式，你可以直接复用本机已登录的 Codex CLI / Claude CLI，或使用自己的模型服务商 API Key / 本机 Ollama，模型费用完全由你所选用的服务方决定。
+
+</details>
+
+<details>
+<summary>支持 macOS、Linux 或国内版 Overleaf 吗？</summary>
+
+支持国际版 `www.overleaf.com` 与国内版 `cn.overleaf.com`。当前官方发行包面向 **Windows x64**（Chrome 与 Microsoft Edge），暂未提供 macOS / Linux 安装包。
+
+</details>
+
+<details>
+<summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
+
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+
+</details>
+
+<details>
+<summary>如何卸载或查看排障文档？</summary>
+
+在工具栏点击**卸载服务**，或运行安装目录下的 `Uninstall.cmd` 即可停止本机服务并撤销自启动登记（默认保留配置、API Key 与配对记录），最后在浏览器扩展页移除 LeafPair 即可。手动配对与日志排查见[完整安装与排障指南](https://drfanghaiz.github.io/leafpair-site/install.html#zh)。
+
+</details>
+
+---
+
+<sub>LeafPair 基于 <a href="https://github.com/OniReimu/Ageaf">OniReimu/Ageaf</a>（MIT License）演进开发；第三方开源许可声明随附于安装包内 <code>THIRD_PARTY_NOTICES.md</code>。</sub>

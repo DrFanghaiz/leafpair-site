@@ -1,32 +1,181 @@
-# LeafPair for Overleaf
+<div align="center">
 
-[简体中文](./README.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/leafpair-dark.svg">
+  <img src="./assets/icons/leafpair.svg" alt="LeafPair" width="72">
+</picture>
 
-LeafPair helps you edit LaTeX and fix compile errors in Overleaf. You can review each suggested change before it goes into your file.
+<h1>LeafPair for Overleaf</h1>
 
-**Windows x64 · Chrome / Edge**  
-[Download the full v0.3.6 bundle](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip) · [JihuLab mirror](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.6) · [Release notes and checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6)
+<p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-## Install
+[![Download v0.3.6](https://img.shields.io/badge/download-v0.3.6-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.6-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.6)
+![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
+![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
+![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
 
-1. Extract the full ZIP to a folder you plan to keep, such as `D:\Apps\LeafPair`, and run `Install.cmd`. The first install needs an internet connection.
-2. Open `chrome://extensions` or `edge://extensions`, turn on **Developer mode**, and choose **Load unpacked**. Select the `extension` folder from the extracted bundle.
-3. Open an Overleaf project. If it was already open during setup, refresh it once. Choose **Start & Pair** in the LeafPair sidebar, then go to **Settings → Model Access** to use your existing Codex or Claude CLI sign-in or add a model provider.
+[简体中文](./README.md) · **English** · [Capabilities](#capabilities) · [Models](#supported-engines--models) · [Academic Skills](#built-in-academic-skills-type-) · [Quick Start](#quick-start) · [Updating](#updating-leafpair) · [FAQ](#faq) · [Issues](https://github.com/DrFanghaiz/leafpair-site/issues)
 
-The Windows launcher is unsigned. Check the download source and checksum before running it. [Full installation guide and troubleshooting](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+<br>
 
-## Upgrade from v0.3.5
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.png">
+  <img src="./assets/readme/hero-light.png" alt="CodeMirror inline diff review and LeafPair sidebar inside Overleaf" width="1080">
+</picture>
 
-Wait for active tasks to finish and run `Stop-LeafPair.cmd` from your old installation folder. Extract the **full v0.3.6 ZIP** over that same folder, then run `Install.cmd`. On the browser extensions page, choose **Reload** on your existing LeafPair entry.
+</div>
 
-Keeping the same entry preserves pairing, chat history, and drafts. LeafPair returns to your open Overleaf project without a page refresh. Open the toolbar popup to check that the extension and local service both say `v0.3.6`.
+> [!NOTE]
+> LeafPair is free and **BYOK (bring your own key or local CLI)** — supporting both `www.overleaf.com` and `cn.overleaf.com` with no proprietary proxy or vendor lock-in.
 
-## Use it in a project
+## Capabilities
 
-Describe the change you want. You can select a passage first, type `@` to reference a file, or type `/` to find commands. If LaTeX fails to build, try **Compile & Repair** and review the suggestions before accepting them.
+- **Review-First Inline Diffs**: Inspect line-level additions and deletions directly inside Overleaf's CodeMirror 6 editor or review per file and per hunk in the sidebar. Every patch is bound to a document snapshot to block stale or conflicting writes, with full accept, reject, and undo control.
+- **Context-Aware Editing**: Select any passage in the editor, reference `.tex` or `.bib` files with `@`, and keep conversation histories and drafts isolated per Overleaf account and project.
+- **One-Click Compile & Repair + Citation Guard**: Run **Compile & Repair** to read the latest Overleaf build log, locate undefined control sequences or broken LaTeX environments, and apply reviewed fixes; verify citation keys directly against your `.bib` files.
+- **Native Overleaf Fit**: Overleaf-matched dark and light themes, instant English / Simplified Chinese switching, a built-in **offline interactive walkthrough** (try the review flow even before configuring a model), and one-click update checks from the toolbar popup.
 
-![Suggested edits in a sample project, with the LeafPair sidebar](./assets/readme/hero-light.png)
+## Supported Engines & Models
 
-The local service only listens on `127.0.0.1`, and API keys are stored on your computer. When you use a remote model, your request may send project content to the provider you configured. [Privacy policy](https://drfanghaiz.github.io/leafpair-site/privacy.html#en) · [Report a problem](https://github.com/DrFanghaiz/leafpair-site/issues)
+| Access Mode | Supported Runtimes | Highlights |
+| --- | --- | --- |
+| **Local CLI** | `Codex CLI`, `Claude CLI` | Auto-discovers and reuses your existing local CLI sign-in — no extra API key export needed |
+| **Direct Cloud API** | `OpenAI`, `Anthropic`, `DeepSeek`, `Google Gemini`, `xAI`, or any compatible endpoint | Connects directly to your chosen provider with cross-engine model search and an inline reasoning slider |
+| **Local Offline** | `Ollama` (loopback `127.0.0.1:11434`) | Keeps manuscript content and inference 100% on your local machine |
 
-LeafPair is based on [OniReimu/Ageaf](https://github.com/OniReimu/Ageaf) (MIT). Third-party notices are in `THIRD_PARTY_NOTICES.md` in the release bundle.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/control-and-models-dark.png">
+  <img src="./assets/readme/control-and-models-light.png" alt="LeafPair toolbar control center and model access settings in dark and light themes" width="960">
+</picture>
+
+</div>
+
+## Built-in Academic Skills (Type `/`)
+
+| Command | Purpose |
+| --- | --- |
+| `/ml-paper-writing` | Structure, argument checks, and submission checklists for AI/ML venues (NeurIPS, ICML, ICLR, ACL, AAAI, COLM) |
+| `/humanizer` | Polish academic prose to remove robotic phrasing while preserving equations, `\cite`, and `\ref` |
+| `/citation-management` | Extract metadata, convert DOIs to BibTeX, validate references, and upgrade preprints to published entries |
+| `/paper-reviewer` | Generate structured, evidence-grounded peer reviews aligned with top-tier venue standards |
+| `/venue-compliance` | Audit LaTeX manuscripts against target conference or journal formatting guidelines |
+| `/mermaid` | Render flowcharts, sequence diagrams, and system architecture diagrams directly in chat |
+
+## Quick Start
+
+**Current Release: `v0.3.6` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Full Bundle (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.6/LeafPair-v0.3.6-windows-x64.zip?build=1a9f305040d4)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/9867a4287fab467ef379d1fd36fc4011/LeafPair-v0.3.6-windows-x64.zip)** · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+
+> The full bundle includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install or pre-installed Node.js required; first-time setup downloads locked dependencies online).
+
+### Step 1: Extract to a Permanent Folder & Run `Install.cmd`
+
+Extract the entire ZIP archive to a folder you plan to keep (such as `D:\Apps\LeafPair` — do not double-click inside the ZIP preview), then double-click **`Install.cmd`**. Enter `1` for 中文 or `2` for English and press Enter to install dependencies and register Chrome & Edge automatically.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/install-step1-dark.png">
+  <img src="./assets/readme/install-step1-light.png" alt="Step 1: Extract the full bundle to a fixed folder and run Install.cmd" width="880">
+</picture>
+
+</div>
+
+### Step 2: Load the `extension` Folder in Edge or Chrome
+
+- **Edge**: Open `edge://extensions` → toggle **Developer mode** (bottom-left) → click **Load unpacked**.
+- **Chrome**: Open `chrome://extensions` → toggle **Developer mode** (top-right) → click **Load unpacked**.
+
+In the folder picker, **select the inner `extension` subfolder** inside your extracted directory (not the outer `LeafPair` folder).
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/install-step2-dark.png">
+  <img src="./assets/readme/install-step2-light.png" alt="Step 2: Enable Developer mode in Chrome or Edge and load the extension subfolder" width="880">
+</picture>
+
+</div>
+
+### Step 3: Open Overleaf, Pair & Connect Your Model
+
+Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and click **Connect** in the confirmation window. Then go to **Settings → Model Access** to enable your local Codex / Claude CLI or add an API key / Ollama.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/install-step3-dark.png">
+  <img src="./assets/readme/install-step3-light.png" alt="Step 3: Click Start & Pair in the Overleaf sidebar and approve in the confirmation window" width="880">
+</picture>
+
+</div>
+
+## Updating LeafPair
+
+### Option 1: One-Click Update from the Toolbar (Recommended)
+
+For routine releases, no manual download is needed: click the **LeafPair icon** in your browser toolbar → click **Check Updates**. When an update is available, review the changes in the confirmation window and click **Update**. LeafPair verifies the package checksum, updates and restarts the local Host, and reloads the extension automatically — preserving your pairing, settings, chat history, and drafts.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/update-guide-dark.png">
+  <img src="./assets/readme/update-guide-light.png" alt="Click Check Updates in the toolbar popup and approve in the confirmation window" width="880">
+</picture>
+
+</div>
+
+### Option 2: Manual In-Place Update
+
+For offline environments, proxy issues, or releases that add browser permissions (noted in [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)), update in place without losing local data:
+
+1. Wait for active tasks to finish, then run `Stop-LeafPair.cmd` inside your **existing installation folder**.
+2. Download the latest full Windows ZIP, extract it **over the same folder**, and rerun `Install.cmd`.
+3. Open `edge://extensions` or `chrome://extensions` and click **Reload** on your **existing LeafPair entry** (do not remove it, so your pairing, chat history, and drafts stay intact), then check the toolbar popup to confirm both versions match.
+
+## Local-First & Privacy
+
+| Boundary | Behavior |
+| --- | --- |
+| **Browser ↔ Local Host** | Listens exclusively on loopback `127.0.0.1` with paired credentials; API keys stay in your local Windows user config. |
+| **Local Host ↔ Model** | Remote APIs/CLIs receive only the context and logs needed for your prompt; loopback Ollama stays 100% local. |
+| **Document Edits** | Every LaTeX patch appears as a snapshot-guarded diff and is never written to Overleaf until you explicitly accept it. |
+
+[Privacy Policy](https://drfanghaiz.github.io/leafpair-site/privacy.html#en) · [Report an Issue](https://github.com/DrFanghaiz/leafpair-site/issues)
+
+## FAQ
+
+<details>
+<summary>Is LeafPair free? Do I need to create an account?</summary>
+
+Yes, the extension is free and requires no LeafPair account. It follows a BYOK model — use your existing local Codex CLI / Claude CLI sign-in, your own provider API keys, or local Ollama. Any model usage charges depend solely on the provider you choose.
+
+</details>
+
+<details>
+<summary>Does it support macOS, Linux, or Overleaf China?</summary>
+
+Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles currently target **Windows x64** (Chrome and Microsoft Edge); macOS and Linux installers are not yet provided.
+
+</details>
+
+<details>
+<summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
+
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows launcher is currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.6). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+
+</details>
+
+<details>
+<summary>How do I uninstall or troubleshoot setup issues?</summary>
+
+Choose **Uninstall service** in the toolbar popup or run `Uninstall.cmd` from your installation folder to stop the Host and remove auto-start registration (settings, API keys, and pairings are preserved by default), then remove LeafPair from your browser extensions page. For manual pairing and log diagnostics, see the [full setup & troubleshooting guide](https://drfanghaiz.github.io/leafpair-site/install.html#en).
+
+</details>
+
+---
+
+<sub>LeafPair is built upon <a href="https://github.com/OniReimu/Ageaf">OniReimu/Ageaf</a> (MIT License). Third-party license notices are included in <code>THIRD_PARTY_NOTICES.md</code> inside the release bundle.</sub>

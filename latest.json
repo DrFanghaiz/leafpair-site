@@ -1,16 +1,16 @@
 {
-  "version": "0.3.10",
-  "build": "539b672565cafcda",
-  "builtAt": "2026-12-07T08:32:27.003Z",
+  "version": "0.3.11",
+  "build": "5cbbb6a4ed30f652",
+  "builtAt": "2026-12-07T16:13:57.985Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip",
-  "zipSha256": "55f743206b0677ac67d8cd610609da78cafab841defbfc97d7a1cc169b2663ef",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip",
+  "zipSha256": "5b811728ceed4a154837682eb11a73e6b368c52d22bfd4068a9d037f39590ccc",
   "notes": {
-    "zh": "- [改进] 优化文件改动汇总、全屏差异和编辑器定位，并完善回合搜索及设置的键盘操作。\n- [修复] 行内接受使用当前编辑器。写入后如果渲染位置已变化，会只读核对一次。\n- [修复] 从首次引导进入 Overleaf 后，重开 LeafPair 会回到控制面板。自动配对确认窗会显示本机服务地址。\n- [修复] 等内嵌设置表单就绪后再同步主题和语言，避免打开设置时偶发的跨源通信报错。",
-    "en": "- [Improved] Refined the file change summary, full-screen diff and editor navigation, plus keyboard handling in turn search and settings.\n- [Fixed] Inline Accept uses the current editor. If the rendered lines shift after a write, LeafPair verifies the result with a read-only check.\n- [Fixed] Reopening LeafPair after going to Overleaf from onboarding now shows the control panel. The automatic pairing prompt shows the local service address.\n- [Fixed] Embedded settings wait until the form is ready before syncing the theme and language, preventing intermittent cross-origin errors."
+    "zh": "- [新增] 十个内置技能提供中英文简介，可用中文检索，覆盖学术写作、润色、LaTeX 排版和返修。\n- [改进] Codex 按本轮任务补充指令，减少重复传入未变化的项目上下文和技能目录。\n- [改进] Codex 可提出精确的局部修改，沿用逐条审阅和接受写入流程。\n- [新增] Codex 可读取和搜索 Overleaf 编译后的 PDF，定位实际页码和文档中印出的边栏行号。\n- [新增] 可将当前预览中已渲染的 PDF 页作为图片附到消息里，用于检查排版、图表和公式。",
+    "en": "- [Added] Ten built-in skills have English and Chinese descriptions and support Chinese search. They cover academic writing, polishing, LaTeX layout, and revisions.\n- [Improved] Codex receives instructions tailored to the current task and reuses verified, unchanged project context and skill listings.\n- [Improved] Codex can propose precise local edits through the existing change review and acceptance workflow.\n- [Added] Codex can read and search compiled Overleaf PDFs using physical page numbers and printed margin line numbers where available.\n- [Added] Attach rendered PDF pages from the current preview to a message to check layout, figures, and equations."
   },
-  "publishedAt": "2026-12-07T08:51:25Z"
+  "publishedAt": "2026-12-07T16:27:43Z"
 }

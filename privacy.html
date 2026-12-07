@@ -19,13 +19,14 @@
   <main>
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">LeafPair 隐私政策</h1>
-      <p class="version">2026-11-30 更新 · 适用于 Chrome 和 Microsoft Edge 上的 LeafPair for Overleaf v0.3.0 及 Windows 本机服务（Host）。</p>
+      <p class="version">2026-12-08 更新 · 适用于 Chrome 和 Microsoft Edge 上的 LeafPair for Overleaf v0.3.11 及 Windows 本机服务（Host）。</p>
       <p>LeafPair 在 Overleaf 中提供 AI 辅助编辑、修改审阅和编译排错。扩展通过本机回环地址与配对的 Host 通信。<strong>发起模型请求时，论文内容及必要上下文可能发送给你选定的模型服务商。</strong></p>
 
       <h2>处理哪些数据</h2>
       <ul>
         <li>扩展在 Overleaf 项目页使用当前浏览器登录态。它使用账号和项目标识区分本地历史，并读取工作所需的文件名称、路径、支持的项目文本、选区、编译日志和错误。一个模型请求可包含多个项目文件。</li>
         <li>模型上下文可能包含你的消息、必要的会话记录、所选图片或附件及解析结果。开启项目记忆后，所选的同项目记录也可能进入后续请求。</li>
+        <li>在 Codex 对话中，LeafPair 可将当前 Overleaf 编译 PDF 缓存到本机。调用 PDF 工具时，查到的文本、页码和可核验的边栏行号可进入模型上下文。你选择附带的可见 PDF 页图会随消息发送。</li>
         <li>本机服务使用模型连接配置、用户提供的 API Key 或所选 CLI 的本机配置和认证，连接你指定的模型服务。浏览器与 Host 使用独立的配对访问令牌。</li>
         <li>打开设置中的「技能同步」时，Host 只读扫描 <code>~/.claude/skills</code>、<code>~/.codex/skills</code> 和 <code>~/.agents/skills</code>，提取技能名称、描述等目录元数据。</li>
       </ul>
@@ -44,6 +45,7 @@
       <ul>
         <li>浏览器配置中可保存偏好、配对令牌、历史、草稿、附件元数据、审阅检查点和可选项目记忆。项目记忆默认关闭。</li>
         <li>Host 默认在 <code>%USERPROFILE%\.leafpair\settings.json</code> 保存接入设置、保存过的 API Key 和技能勾选状态（<code>skillSync</code>）。该 JSON 文件没有应用层密钥加密。<code>pairing.json</code> 保存配对记录和令牌哈希。兼容运行目录 <code>%USERPROFILE%\.ageaf\</code> 和外部 CLI 目录可能保存工作副本、会话或诊断资料。</li>
+        <li><code>%USERPROFILE%\.ageaf\compiled-pdf\</code> 按配对客户端、Overleaf 账号和项目分隔，保留最新版编译 PDF。单份最多 32 MiB，缓存总量最多 64 MiB，7 天后过期并由 Host 清理。扩展历史对所附 PDF 页图只保留名称等元数据。</li>
         <li>安装目录可保存本机启动登记和日志。运行任务的临时数据在 Host 内存或工作目录中处理。</li>
         <li>Pi 在 Host 内存中最多保留 12 个空闲会话。空闲达到 30 分钟后，在后续会话活动或定时检查时淘汰。</li>
         <li>Host 开始监听后，在后台扫描并清理超过 7 天且未使用的 CLI <code>overleaf-project/</code> 副本。扩展历史独立保留，直到你删除历史或清理扩展存储。</li>
@@ -60,13 +62,14 @@
 
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">LeafPair Privacy Policy</h2>
-      <p class="version">Updated November 30, 2026 · Applies to LeafPair for Overleaf v0.3.0 on Chrome and Microsoft Edge and its local Windows Host.</p>
+      <p class="version">Updated December 8, 2026 · Applies to LeafPair for Overleaf v0.3.11 on Chrome and Microsoft Edge and its local Windows Host.</p>
       <p>LeafPair provides AI-assisted editing, edit review, and compilation troubleshooting in Overleaf. The extension communicates with the paired Host over your computer’s loopback address. <strong>When you request AI assistance, manuscript content and relevant context may be sent to the model provider you select.</strong></p>
 
       <h3>Data processed</h3>
       <ul>
         <li>On Overleaf project pages, the extension uses your existing browser session. It uses account and project identifiers to organize local history and accesses file names, paths, supported project text, selections, and compilation logs and errors as needed. A model request can include multiple project files.</li>
         <li>Model context may include your messages, relevant conversation history, and the files, images, or extracted attachment text you select. When project memory is on, selected records from the same project may also be included in later requests.</li>
+        <li>In Codex chats, LeafPair may cache the current compiled Overleaf PDF on your computer. PDF tools may provide retrieved text, page numbers, and verifiable printed margin line numbers to the model. Visible PDF page images you choose to attach are sent with the message.</li>
         <li>The Host uses the model settings, API keys, or local CLI configuration and authentication you supply for model connections. The extension uses a separate pairing token for its requests to the Host.</li>
         <li>When you open Skills Sync in settings, the Host scans <code>~/.claude/skills</code>, <code>~/.codex/skills</code>, and <code>~/.agents/skills</code> in read-only mode to extract skill catalog metadata such as names and descriptions.</li>
       </ul>
@@ -85,6 +88,7 @@
       <ul>
         <li>Your browser profile may store preferences, pairing tokens, history, drafts, attachment metadata, edit checkpoints, and optional project memory. Project memory is off by default.</li>
         <li>The Host stores connection settings, saved API keys, and which skills are enabled (<code>skillSync</code>) by default in <code>%USERPROFILE%\.leafpair\settings.json</code>. The JSON file has no application-level key encryption. <code>pairing.json</code> stores pairing records and token hashes. The compatibility directory <code>%USERPROFILE%\.ageaf\</code> and your external CLI directories may retain working copies, session files, or diagnostics.</li>
+        <li><code>%USERPROFILE%\.ageaf\compiled-pdf\</code> keeps the latest compiled PDF separately for each paired client, Overleaf account, and project. The cache is limited to 32 MiB per PDF and 64 MiB total. Entries expire after seven days and are cleaned up by the Host. Extension history keeps only metadata, such as filenames, for attached PDF page images.</li>
         <li>The install directory may contain launcher registrations and logs. Temporary job data is processed in Host memory or working directories.</li>
         <li>Pi keeps up to 12 idle sessions in Host memory. Once idle for 30 minutes, sessions are evicted on subsequent session activity or a scheduled check.</li>
         <li>After the Host starts listening, a background scan removes unused CLI <code>overleaf-project/</code> copies older than 7 days. Browser extension history is retained independently until you delete it or clear extension storage.</li>

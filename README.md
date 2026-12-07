@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.10](https://img.shields.io/badge/下载最新版-v0.3.10-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip?build=55f743206b06)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.10-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.10)
+[![下载 v0.3.11](https://img.shields.io/badge/下载最新版-v0.3.11-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip?build=5b811728ceed)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.11-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.11)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -34,6 +34,7 @@
 - **行内审阅，绝不盲改**：直接在 Overleaf 的 CodeMirror 6 编辑器内原位高亮增删，支持按文件或按修改块接受、拒绝与撤销；每条建议绑定源文档快照，自动拦截过期或冲突修改。
 - **选中即改，上下文精准**：可在编辑器中直接选中段落、用 `@` 引用 `.tex` / `.bib` 项目文件；对话历史与草稿按 Overleaf 账号与项目独立隔离。
 - **一键编译排错与引用核验**：通过**编译并修复**自动读取当次 Overleaf 编译日志，定位未定义控制序列、环境不匹配等报错并生成可审阅补丁；支持对照 `.bib` 核查引用键。
+- 用 Codex **读取和搜索编译 PDF**，可按实际页码定位，并引用文档中印出的边栏行号。也可把 Overleaf 预览中已渲染的页面附到消息中，用于检查排版、图表和公式。
 - **原生融入 Overleaf**：深浅色主题对齐 Overleaf 界面，中英双语实时切换；内置**离线沉浸式使用指南**，未配置模型也能先体验完整审阅流程，并支持在工具栏一键检查更新。
 
 ## 支持的引擎与模型
@@ -63,11 +64,15 @@
 | `/paper-reviewer` | 按顶会审稿标准生成基于原文证据的结构化模拟审稿意见 |
 | `/venue-compliance` | 检查当前 LaTeX 稿件是否符合目标会议或期刊的版式与投稿规范 |
 | `/mermaid` | 在对话中直接渲染流程图、时序图与系统架构图 |
+| `/academic-polish` | 润色、精简或将中文草稿转写为学术英文，保留原意与 LaTeX 命令 |
+| `/latex-layout` | 检查超宽表格和公式、浮动体、符号及交叉引用 |
+| `/rebuttal` | 梳理审稿意见，核对实际修改并起草逐条回复 |
+| `/revision-audit` | 核对回复信与修订稿中可证实的改动和位置 |
 
 ## 三步快速开始
 
-**当前版本：`v0.3.10` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 完整包（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip?build=55f743206b06)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/2455f369f39db1320276f1843d85d795/LeafPair-v0.3.10-windows-x64.zip)** · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.10) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前版本：`v0.3.11` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 完整包（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip?build=5b811728ceed)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/4d0921586064415bf1dde934f09b8d4c/LeafPair-v0.3.11-windows-x64.zip)** · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.11) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 完整包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店安装，无需预先安装 Node.js；首次运行脚本需联网拉取锁定的运行依赖）。
 
@@ -165,7 +170,7 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.10) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.11) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 

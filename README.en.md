@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.10](https://img.shields.io/badge/download-v0.3.10-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip?build=55f743206b06)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.10-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.10)
+[![Download v0.3.11](https://img.shields.io/badge/download-v0.3.11-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip?build=5b811728ceed)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.11-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.11)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -34,6 +34,7 @@
 - **Review-First Inline Diffs**: Inspect line-level additions and deletions directly inside Overleaf's CodeMirror 6 editor or review per file and per hunk in the sidebar. Every patch is bound to a document snapshot to block stale or conflicting writes, with full accept, reject, and undo control.
 - **Context-Aware Editing**: Select any passage in the editor, reference `.tex` or `.bib` files with `@`, and keep conversation histories and drafts isolated per Overleaf account and project.
 - **One-Click Compile & Repair + Citation Guard**: Run **Compile & Repair** to read the latest Overleaf build log, locate undefined control sequences or broken LaTeX environments, and apply reviewed fixes; verify citation keys directly against your `.bib` files.
+- **Read and search compiled PDFs** by physical page in Codex and cite printed margin line numbers when available. Attach rendered Overleaf preview pages to a message to check layout, figures, and equations.
 - **Native Overleaf Fit**: Overleaf-matched dark and light themes, instant English / Simplified Chinese switching, a built-in **offline interactive walkthrough** (try the review flow even before configuring a model), and one-click update checks from the toolbar popup.
 
 ## Supported Engines & Models
@@ -63,11 +64,15 @@
 | `/paper-reviewer` | Generate structured, evidence-grounded peer reviews aligned with top-tier venue standards |
 | `/venue-compliance` | Audit LaTeX manuscripts against target conference or journal formatting guidelines |
 | `/mermaid` | Render flowcharts, sequence diagrams, and system architecture diagrams directly in chat |
+| `/academic-polish` | Polish, shorten, or translate academic prose while preserving its meaning and LaTeX commands |
+| `/latex-layout` | Check oversized tables and equations, floats, notation, and cross-references |
+| `/rebuttal` | Organize reviewer comments, verify manuscript edits, and draft point-by-point responses |
+| `/revision-audit` | Check changes and cited locations against the response letter and revised manuscript |
 
 ## Quick Start
 
-**Current Release: `v0.3.10` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Full Bundle (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip?build=55f743206b06)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/2455f369f39db1320276f1843d85d795/LeafPair-v0.3.10-windows-x64.zip)** · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.10) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current Release: `v0.3.11` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Full Bundle (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip?build=5b811728ceed)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/4d0921586064415bf1dde934f09b8d4c/LeafPair-v0.3.11-windows-x64.zip)** · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.11) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The full bundle includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
@@ -165,7 +170,7 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows launcher is currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.10). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows launcher is currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.11). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 

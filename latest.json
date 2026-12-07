@@ -1,16 +1,16 @@
 {
-  "version": "0.3.9",
-  "build": "01c600adde9a14f2",
-  "builtAt": "2026-12-06T16:22:32.254Z",
+  "version": "0.3.10",
+  "build": "539b672565cafcda",
+  "builtAt": "2026-12-07T08:32:27.003Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.9/LeafPair-v0.3.9-windows-x64.zip",
-  "zipSha256": "ee11b2f8ef9cb4e5f848bc081b02e4ad8a20a4ccc837d84a4a2ec2040a37acd7",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.10/LeafPair-v0.3.10-windows-x64.zip",
+  "zipSha256": "55f743206b0677ac67d8cd610609da78cafab841defbfc97d7a1cc169b2663ef",
   "notes": {
-    "zh": "- [新增] 点击当前对话标题即可切换本项目的对话，也可以从菜单打开完整历史。\n- [改进] 更新说明按版本分组。工具栏用书本图标打开使用指南，底部集中显示维护入口和当前扩展版本。\n- [修复] 窄栏活动摘要会完整换行。文件审阅浮条随编辑器宽度排版，极窄时可以从侧栏逐条审阅。",
-    "en": "- [Added] Click the conversation title to switch chats in the current project or open the full history.\n- [Improved] Release notes are grouped by version. The toolbar has a guide icon and a single row with maintenance controls and the extension version.\n- [Fixed] Activity summaries wrap in narrow panels. The file review bar adapts to the editor width, with per-change review in the sidebar at the narrowest widths."
+    "zh": "- [改进] 优化文件改动汇总、全屏差异和编辑器定位，并完善回合搜索及设置的键盘操作。\n- [修复] 行内接受使用当前编辑器。写入后如果渲染位置已变化，会只读核对一次。\n- [修复] 从首次引导进入 Overleaf 后，重开 LeafPair 会回到控制面板。自动配对确认窗会显示本机服务地址。\n- [修复] 等内嵌设置表单就绪后再同步主题和语言，避免打开设置时偶发的跨源通信报错。",
+    "en": "- [Improved] Refined the file change summary, full-screen diff and editor navigation, plus keyboard handling in turn search and settings.\n- [Fixed] Inline Accept uses the current editor. If the rendered lines shift after a write, LeafPair verifies the result with a read-only check.\n- [Fixed] Reopening LeafPair after going to Overleaf from onboarding now shows the control panel. The automatic pairing prompt shows the local service address.\n- [Fixed] Embedded settings wait until the form is ready before syncing the theme and language, preventing intermittent cross-origin errors."
   },
-  "publishedAt": "2026-12-06T16:28:10Z"
+  "publishedAt": "2026-12-07T08:51:25Z"
 }

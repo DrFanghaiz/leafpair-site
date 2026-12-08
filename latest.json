@@ -1,16 +1,16 @@
 {
-  "version": "0.3.11",
-  "build": "5cbbb6a4ed30f652",
-  "builtAt": "2026-12-07T16:13:57.985Z",
+  "version": "0.3.12",
+  "build": "4e79d4e83b7ea101",
+  "builtAt": "2026-12-08T03:32:31.020Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.11/LeafPair-v0.3.11-windows-x64.zip",
-  "zipSha256": "5b811728ceed4a154837682eb11a73e6b368c52d22bfd4068a9d037f39590ccc",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.12/LeafPair-v0.3.12-windows-x64.zip",
+  "zipSha256": "667dbbe25bfcb1408020d724dd6453f92673366a3eee15284d1bc6423e4f1d15",
   "notes": {
-    "zh": "- [新增] 十个内置技能提供中英文简介，可用中文检索，覆盖学术写作、润色、LaTeX 排版和返修。\n- [改进] Codex 按本轮任务补充指令，减少重复传入未变化的项目上下文和技能目录。\n- [改进] Codex 可提出精确的局部修改，沿用逐条审阅和接受写入流程。\n- [新增] Codex 可读取和搜索 Overleaf 编译后的 PDF，定位实际页码和文档中印出的边栏行号。\n- [新增] 可将当前预览中已渲染的 PDF 页作为图片附到消息里，用于检查排版、图表和公式。",
-    "en": "- [Added] Ten built-in skills have English and Chinese descriptions and support Chinese search. They cover academic writing, polishing, LaTeX layout, and revisions.\n- [Improved] Codex receives instructions tailored to the current task and reuses verified, unchanged project context and skill listings.\n- [Improved] Codex can propose precise local edits through the existing change review and acceptance workflow.\n- [Added] Codex can read and search compiled Overleaf PDFs using physical page numbers and printed margin line numbers where available.\n- [Added] Attach rendered PDF pages from the current preview to a message to check layout, figures, and equations."
+    "zh": "- [修复] 刚刷新 Overleaf 就发送消息时，LeafPair 会等待项目文件树就绪。\n- [修复] 同一轮生成的跨文件建议可批量接受，包括尚未打开的文件。\n- [修复] 刷新页面后仍可撤销通过版本核对的已接受修改。撤销会等待 Overleaf 确认同步。",
+    "en": "- [Fixed] When you send a message right after refreshing Overleaf, LeafPair waits for the project file tree to load.\n- [Fixed] You can accept suggestions for multiple files from the same response in one batch, including files you have not opened.\n- [Fixed] You can undo accepted edits after a page refresh when the saved version can be verified. LeafPair waits for Overleaf to confirm that the undo has synced."
   },
-  "publishedAt": "2026-12-07T16:27:43Z"
+  "publishedAt": "2026-12-08T06:21:44Z"
 }

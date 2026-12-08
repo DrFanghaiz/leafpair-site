@@ -1,16 +1,16 @@
 {
-  "version": "0.3.12",
-  "build": "4e79d4e83b7ea101",
-  "builtAt": "2026-12-08T03:32:31.020Z",
+  "version": "0.3.13",
+  "build": "a9673ffb8ea1cf8c",
+  "builtAt": "2026-12-08T08:14:28.746Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.12/LeafPair-v0.3.12-windows-x64.zip",
-  "zipSha256": "667dbbe25bfcb1408020d724dd6453f92673366a3eee15284d1bc6423e4f1d15",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.13/LeafPair-v0.3.13-windows-x64.zip",
+  "zipSha256": "8c7737bc29dd04003bf02bd491182b3c4e1afbe2fd856e89930e2e57575624a2",
   "notes": {
-    "zh": "- [修复] 刚刷新 Overleaf 就发送消息时，LeafPair 会等待项目文件树就绪。\n- [修复] 同一轮生成的跨文件建议可批量接受，包括尚未打开的文件。\n- [修复] 刷新页面后仍可撤销通过版本核对的已接受修改。撤销会等待 Overleaf 确认同步。",
-    "en": "- [Fixed] When you send a message right after refreshing Overleaf, LeafPair waits for the project file tree to load.\n- [Fixed] You can accept suggestions for multiple files from the same response in one batch, including files you have not opened.\n- [Fixed] You can undo accepted edits after a page refresh when the saved version can be verified. LeafPair waits for Overleaf to confirm that the undo has synced."
+    "zh": "- [修复] 单项或批量接受修改后，LeafPair 等 Overleaf 确认保存才显示「已写入」。暂未确认的修改可撤销或重新核对。\n- [修复] 撤销或重做时暂停对话区自动滚动，避免连续操作时下一个按钮移开。\n- [修复] 自动更新时为 Windows 核验本机服务进程留出更多时间。旧版若在自动更新时超时，请先用完整 Windows 包原地升级一次。",
+    "en": "- [Fixed] LeafPair waits for Overleaf to confirm the save before marking individual or batched edits as written. If the save is still unconfirmed, you can undo or recheck the edit.\n- [Fixed] Undo and Redo pause automatic scrolling in the conversation so the next review button stays in place.\n- [Fixed] Automatic updates allow more time for Windows to verify the local Host process. If an older version times out during an update, use the full Windows package for a one-time in-place upgrade."
   },
-  "publishedAt": "2026-12-08T06:21:44Z"
+  "publishedAt": "2026-12-08T08:36:05Z"
 }

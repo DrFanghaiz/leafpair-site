@@ -1,16 +1,16 @@
 {
-  "version": "0.3.13",
-  "build": "a9673ffb8ea1cf8c",
-  "builtAt": "2026-12-08T08:14:28.746Z",
+  "version": "0.3.14",
+  "build": "83c7eea3108de36c",
+  "builtAt": "2026-12-08T13:25:17.292Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.13/LeafPair-v0.3.13-windows-x64.zip",
-  "zipSha256": "8c7737bc29dd04003bf02bd491182b3c4e1afbe2fd856e89930e2e57575624a2",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.14/LeafPair-v0.3.14-windows-x64.zip",
+  "zipSha256": "cbbef56096c4290a7c60e91211e8c53ada9342cf20fb6aa6a65bc61b913a9c42",
   "notes": {
-    "zh": "- [修复] 单项或批量接受修改后，LeafPair 等 Overleaf 确认保存才显示「已写入」。暂未确认的修改可撤销或重新核对。\n- [修复] 撤销或重做时暂停对话区自动滚动，避免连续操作时下一个按钮移开。\n- [修复] 自动更新时为 Windows 核验本机服务进程留出更多时间。旧版若在自动更新时超时，请先用完整 Windows 包原地升级一次。",
-    "en": "- [Fixed] LeafPair waits for Overleaf to confirm the save before marking individual or batched edits as written. If the save is still unconfirmed, you can undo or recheck the edit.\n- [Fixed] Undo and Redo pause automatic scrolling in the conversation so the next review button stays in place.\n- [Fixed] Automatic updates allow more time for Windows to verify the local Host process. If an older version times out during an update, use the full Windows package for a one-time in-place upgrade."
+    "zh": "- [新增] API 直连内置服务商支持动态拉取最新模型目录并按密钥指纹缓存，侧栏和设置页可随时刷新，断网或异常时自动保留现有目录。\n- [新增] DeepSeek 升级支持 DeepSeek-V4.1-Flash（1M 上下文、原生图片输入）与 DeepSeek-V4-Pro，支持四档思考强度（关闭 / Low / High / Max）。\n- [新增] 内置服务商支持手动补充自定义模型 ID 并覆盖思考/图片能力；自定义兼容接口新增 6 种常用预设（含 DeepSeek、硅基流动、OpenRouter、通义千问、Ollama），并支持在侧栏设置中拉取、搜索勾选并导入多个模型。",
+    "en": "- [Added] Built-in direct API providers dynamically fetch live model catalogs with per-key caching, manual refresh in the sidebar and settings, and automatic fallback when offline.\n- [Added] DeepSeek supports DeepSeek-V4.1-Flash (1M context, native image input) and DeepSeek-V4-Pro with four thinking levels (Off / Low / High / Max).\n- [Added] Built-in providers support custom extra model IDs with optional thinking and image overrides; custom compatible endpoints add six quick presets (including DeepSeek, SiliconFlow, OpenRouter, DashScope, and local Ollama) plus searchable multi-model fetch and import in sidebar settings."
   },
-  "publishedAt": "2026-12-08T08:36:05Z"
+  "publishedAt": "2026-12-08T13:27:10Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "0.3.14",
-  "build": "83c7eea3108de36c",
-  "builtAt": "2026-12-08T13:25:17.292Z",
+  "version": "0.3.16",
+  "build": "1c901085a0f5ce01",
+  "builtAt": "2026-12-09T17:26:46.276Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.14/LeafPair-v0.3.14-windows-x64.zip",
-  "zipSha256": "cbbef56096c4290a7c60e91211e8c53ada9342cf20fb6aa6a65bc61b913a9c42",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64.zip",
+  "zipSha256": "8b50a8ad18a22298dda53ce6aafdce63c1218185305bec1e461d34b9e23cbc89",
   "notes": {
-    "zh": "- [新增] API 直连内置服务商支持动态拉取最新模型目录并按密钥指纹缓存，侧栏和设置页可随时刷新，断网或异常时自动保留现有目录。\n- [新增] DeepSeek 升级支持 DeepSeek-V4.1-Flash（1M 上下文、原生图片输入）与 DeepSeek-V4-Pro，支持四档思考强度（关闭 / Low / High / Max）。\n- [新增] 内置服务商支持手动补充自定义模型 ID 并覆盖思考/图片能力；自定义兼容接口新增 6 种常用预设（含 DeepSeek、硅基流动、OpenRouter、通义千问、Ollama），并支持在侧栏设置中拉取、搜索勾选并导入多个模型。",
-    "en": "- [Added] Built-in direct API providers dynamically fetch live model catalogs with per-key caching, manual refresh in the sidebar and settings, and automatic fallback when offline.\n- [Added] DeepSeek supports DeepSeek-V4.1-Flash (1M context, native image input) and DeepSeek-V4-Pro with four thinking levels (Off / Low / High / Max).\n- [Added] Built-in providers support custom extra model IDs with optional thinking and image overrides; custom compatible endpoints add six quick presets (including DeepSeek, SiliconFlow, OpenRouter, DashScope, and local Ollama) plus searchable multi-model fetch and import in sidebar settings."
+    "zh": "[新增] Windows 安装向导支持分步配置浏览器与本机 CLI 接入，完成后可复制扩展路径并引导配对。\n[改进] 安装与更新自动选择语言和 npm 源并显示实时进度；依赖未变时跳过重装，失败自动回滚旧依赖，并加维护锁防误唤醒；安装目录与卸载增加安全边界，升级保留已有 CLI 配置。\n[修复] 修复高 DPI 下安装向导缩放与确认窗变宽、空缓存下载超时与镜像回退、启动确认超时误报。\n[修复] 切换 Overleaf 文件时内联预览等待编辑器就绪，跨文件批量接受等待文件树解锁且不抢回焦点；慢保存撤销显示双语等待与只读「重新核对」，临时超时支持「重试接受」。\n[修复] 工具栏手动/自动配对不再被后台检测吞掉，已配对离线显示「启动服务」，补齐英文「自动」与 Ollama 免密钥文案。",
+    "en": "[Added] Guided Windows Setup wizard to choose browsers and opt in to detected local CLIs, with extension loading and pairing guidance.\n[Improved] Auto language & npm registry selection with live progress, skip redundant npm ci when unchanged, restore previous node_modules on failure, shared maintenance lock, safe install/uninstall boundaries, and CLI preference preservation on upgrade.\n[Fixed] High-DPI scaling for setup & confirmation dialogs, cold-cache download timeouts & mirror fallback, and false Windows startup timeout errors.\n[Fixed] Inline previews wait for target editor on file switch; cross-file bulk accept waits for file-tree unlock without stealing focus; slow-save undo shows localized Recheck; transient apply timeouts support Retry Apply.\n[Fixed] Toolbar pairing supersedes background polls, paired offline shows Start Service, and fixed English Auto & keyless Ollama copy."
   },
-  "publishedAt": "2026-12-08T13:27:10Z"
+  "publishedAt": "2026-12-10T02:06:30Z"
 }

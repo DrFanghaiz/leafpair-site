@@ -1,16 +1,16 @@
 {
-  "version": "0.3.16",
-  "build": "1c901085a0f5ce01",
-  "builtAt": "2026-12-09T17:26:46.276Z",
+  "version": "0.3.17",
+  "build": "0409aa2b70675684",
+  "builtAt": "2026-12-13T14:06:34.913Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64.zip",
-  "zipSha256": "8b50a8ad18a22298dda53ce6aafdce63c1218185305bec1e461d34b9e23cbc89",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64.zip",
+  "zipSha256": "e7d6bebbafbea7567658f253aad5862de382678a03983034f5e383b2372b2f97",
   "notes": {
-    "zh": "[新增] Windows 安装向导支持分步配置浏览器与本机 CLI 接入，完成后可复制扩展路径并引导配对。\n[改进] 安装与更新自动选择语言和 npm 源并显示实时进度；依赖未变时跳过重装，失败自动回滚旧依赖，并加维护锁防误唤醒；安装目录与卸载增加安全边界，升级保留已有 CLI 配置。\n[修复] 修复高 DPI 下安装向导缩放与确认窗变宽、空缓存下载超时与镜像回退、启动确认超时误报。\n[修复] 切换 Overleaf 文件时内联预览等待编辑器就绪，跨文件批量接受等待文件树解锁且不抢回焦点；慢保存撤销显示双语等待与只读「重新核对」，临时超时支持「重试接受」。\n[修复] 工具栏手动/自动配对不再被后台检测吞掉，已配对离线显示「启动服务」，补齐英文「自动」与 Ollama 免密钥文案。",
-    "en": "[Added] Guided Windows Setup wizard to choose browsers and opt in to detected local CLIs, with extension loading and pairing guidance.\n[Improved] Auto language & npm registry selection with live progress, skip redundant npm ci when unchanged, restore previous node_modules on failure, shared maintenance lock, safe install/uninstall boundaries, and CLI preference preservation on upgrade.\n[Fixed] High-DPI scaling for setup & confirmation dialogs, cold-cache download timeouts & mirror fallback, and false Windows startup timeout errors.\n[Fixed] Inline previews wait for target editor on file switch; cross-file bulk accept waits for file-tree unlock without stealing focus; slow-save undo shows localized Recheck; transient apply timeouts support Retry Apply.\n[Fixed] Toolbar pairing supersedes background polls, paired offline shows Start Service, and fixed English Auto & keyless Ollama copy."
+    "zh": "[新增] 支持 Antigravity CLI。用 agy 登录后，可在 Windows 安装向导或「设置 → 模型接入」中接入，再选择模型和推理强度。\n[改进] 输入框上方集中显示本次对话的上下文用量和可用的剩余额度。Antigravity 按当前模型显示对应周期，展开可查看各组额度和重置时间。\n[改进] 工具栏弹窗更紧凑，打开时更快显示常用操作。侧栏和设置页统一了浅色与深色主题，字号和工具审批可在设置中调整。\n[改进] 流式回复时减少历史消息和输入框的重复刷新，切到后台的标签页也会减少轮询。\n[改进] Codex、Claude 和 Antigravity 的工具请求可直接在对话里批准或拒绝。部分项目只读操作可按类型授权到本次会话结束。\n[修复] 快速切换对话时，旧请求不再覆盖当前对话的上下文用量。\n[修复] 取消卡住的 Antigravity 任务时，其他对话可继续运行。停用或移除接入会释放空闲进程，配置出错时会显示具体原因。\n[修复] Antigravity 读取项目文件时会遵循工具审批设置，连续对话也能读取最新内容。工具调用被拒绝或失败且没有返回结果时，面板会说明原因。\n[修复] 长对话中的审批按钮不再被输入区遮挡。命令优先展示，完整请求可展开查看。拒绝操作后，摘要不再将其算作已执行或失败。\n[修复] Windows 覆盖安装时自动清理不再使用的旧扩展脚本，保留手动修改过的旧脚本。",
+    "en": "[Added] Connect Antigravity CLI in Windows Setup or Settings → Model Access after signing in with agy. Choose a model and reasoning level in the sidebar.\n[Improved] The composer shows context usage and available quota together. Antigravity shows the limits for the selected model. Expand the details to see each group and its reset times.\n[Improved] The compact toolbar opens faster. The sidebar and settings now share light and dark themes. Adjust font size and tool approvals in Settings.\n[Improved] Streaming replies redraw the input and message history less often. Background tabs also poll less frequently.\n[Improved] Approve or deny Codex, Claude and Antigravity tool requests in chat. For supported read-only project tools, you can allow the same operation for the rest of the conversation.\n[Fixed] Switching conversations quickly no longer lets a late response overwrite the current context usage.\n[Fixed] Cancelling a stalled Antigravity task leaves other conversations running. Disabling or disconnecting the CLI releases idle processes. Configuration errors now show the reason.\n[Fixed] Antigravity follows your approval settings when reading project files and reads the latest content across turns. If a tool is denied or fails without returning a result, the sidebar explains why.\n[Fixed] Approval buttons stay visible in long chats. Commands appear first, with full details available on demand. Denied actions no longer count as completed or failed tools.\n[Fixed] Windows Setup removes obsolete extension scripts during upgrades and preserves locally modified copies of those scripts."
   },
-  "publishedAt": "2026-12-10T02:06:30Z"
+  "publishedAt": "2026-12-13T14:28:09Z"
 }

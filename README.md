@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.16](https://img.shields.io/badge/下载最新版-v0.3.16-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64-Setup.exe)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.16-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.16)
+[![下载 v0.3.17](https://img.shields.io/badge/下载最新版-v0.3.17-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64-Setup.exe)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.17-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.17)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -35,13 +35,14 @@
 - **选中即改，上下文精准**：可在编辑器中直接选中段落、用 `@` 引用 `.tex` / `.bib` 项目文件；对话历史与草稿按 Overleaf 账号与项目独立隔离。
 - **一键编译排错与引用核验**：通过**编译并修复**自动读取当次 Overleaf 编译日志，定位未定义控制序列、环境不匹配等报错并生成可审阅补丁；支持对照 `.bib` 核查引用键。
 - 用 Codex **读取和搜索编译 PDF**，可按实际页码定位，并引用文档中印出的边栏行号。也可把 Overleaf 预览中已渲染的页面附到消息中，用于检查排版、图表和公式。
+- **对话内审批**。直接批准或拒绝工具请求。对支持的项目只读操作，可以在当前对话里按类型授权。
 - **原生融入 Overleaf**：深浅色主题对齐 Overleaf 界面，中英双语实时切换；内置**离线沉浸式使用指南**，未配置模型也能先体验完整审阅流程，并支持在工具栏一键检查更新。
 
 ## 支持的引擎与模型
 
 | 接入方式 | 支持范围 | 特点 |
 | --- | --- | --- |
-| **本地 CLI** | `Codex CLI`、`Claude CLI` | 自动发现并复用本机已有登录态，无需额外导出 API Key |
+| **本地 CLI** | `Codex CLI`、`Claude CLI`、`Antigravity CLI` | 自动发现并复用本机已有登录态，无需额外导出 API Key |
 | **云端 API 直连** | `OpenAI`、`Anthropic`、`DeepSeek`、`Google Gemini`、`xAI` 及自定义兼容接口 | 直连服务商端点；支持跨引擎检索模型与原地滑轨调节推理强度 |
 | **本地离线推理** | `Ollama`（回环地址 `127.0.0.1:11434`） | 论文内容与推理全程留在本机，零外部网络传输 |
 
@@ -71,14 +72,14 @@
 
 ## 三步快速开始
 
-**当前版本：`v0.3.16` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/08075b85f09b25d2df43deb702454609/LeafPair-v0.3.16-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.16) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前版本：`v0.3.17` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/11cf419773a7c8e83e1e9e41f9ef33fe/LeafPair-v0.3.17-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.17) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 安装包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店、免管理员权限，无需预先安装 Node.js；首次安装会联网拉取锁定的运行依赖）。
 
 ### 第 1 步：运行 Windows 安装向导（或便携版 `Install.cmd`）
 
-双击 **`LeafPair-v0.3.16-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
+双击 **`LeafPair-v0.3.17-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
 
 <div align="center">
 
@@ -107,7 +108,7 @@
 
 ### 第 3 步：打开 Overleaf 一键配对并接入模型
 
-打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在弹出的独立确认窗点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude CLI，或添加 API Key / Ollama 即可开始使用。
+打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在弹出的独立确认窗点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude / Antigravity CLI，或添加 API Key / Ollama 即可开始使用。
 
 <div align="center">
 
@@ -156,7 +157,7 @@
 <details>
 <summary>LeafPair 免费吗？需要注册账号吗？</summary>
 
-扩展完全免费，也无需注册 LeafPair 账号。采用 BYOK 模式，你可以直接复用本机已登录的 Codex CLI / Claude CLI，或使用自己的模型服务商 API Key / 本机 Ollama，模型费用完全由你所选用的服务方决定。
+扩展完全免费，也无需注册 LeafPair 账号。采用 BYOK 模式，你可以直接复用本机已登录的 Codex CLI / Claude CLI / Antigravity CLI，或使用自己的模型服务商 API Key / 本机 Ollama，模型费用完全由你所选用的服务方决定。
 
 </details>
 
@@ -170,7 +171,7 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.16) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.17) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 

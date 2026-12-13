@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.16](https://img.shields.io/badge/download-v0.3.16-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64-Setup.exe)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.16-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.16)
+[![Download v0.3.17](https://img.shields.io/badge/download-v0.3.17-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64-Setup.exe)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.17-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.17)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -35,13 +35,14 @@
 - **Context-Aware Editing**: Select any passage in the editor, reference `.tex` or `.bib` files with `@`, and keep conversation histories and drafts isolated per Overleaf account and project.
 - **One-Click Compile & Repair + Citation Guard**: Run **Compile & Repair** to read the latest Overleaf build log, locate undefined control sequences or broken LaTeX environments, and apply reviewed fixes; verify citation keys directly against your `.bib` files.
 - **Read and search compiled PDFs** by physical page in Codex and cite printed margin line numbers when available. Attach rendered Overleaf preview pages to a message to check layout, figures, and equations.
+- **In-chat approvals**. Approve or deny a tool request without leaving the chat. For supported read-only project tools, you can allow that operation for the rest of the conversation.
 - **Native Overleaf Fit**: Overleaf-matched dark and light themes, instant English / Simplified Chinese switching, a built-in **offline interactive walkthrough** (try the review flow even before configuring a model), and one-click update checks from the toolbar popup.
 
 ## Supported Engines & Models
 
 | Access Mode | Supported Runtimes | Highlights |
 | --- | --- | --- |
-| **Local CLI** | `Codex CLI`, `Claude CLI` | Auto-discovers and reuses your existing local CLI sign-in — no extra API key export needed |
+| **Local CLI** | `Codex CLI`, `Claude CLI`, `Antigravity CLI` | Auto-discovers and reuses your existing local CLI sign-in — no extra API key export needed |
 | **Direct Cloud API** | `OpenAI`, `Anthropic`, `DeepSeek`, `Google Gemini`, `xAI`, or any compatible endpoint | Connects directly to your chosen provider with cross-engine model search and an inline reasoning slider |
 | **Local Offline** | `Ollama` (loopback `127.0.0.1:11434`) | Keeps manuscript content and inference 100% on your local machine |
 
@@ -71,14 +72,14 @@
 
 ## Quick Start
 
-**Current Release: `v0.3.16` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/08075b85f09b25d2df43deb702454609/LeafPair-v0.3.16-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.16/LeafPair-v0.3.16-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.16) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current Release: `v0.3.17` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/11cf419773a7c8e83e1e9e41f9ef33fe/LeafPair-v0.3.17-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.17/LeafPair-v0.3.17-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.17) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The installer includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install, admin rights, or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
 ### Step 1: Run the Windows Setup Wizard (or Portable `Install.cmd`)
 
-Double-click **`LeafPair-v0.3.16-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
+Double-click **`LeafPair-v0.3.17-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
 
 <div align="center">
 
@@ -107,7 +108,7 @@ In the folder picker, **select the inner `extension` subfolder** inside your ext
 
 ### Step 3: Open Overleaf, Pair & Connect Your Model
 
-Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and click **Connect** in the confirmation window. Then go to **Settings → Model Access** to enable your local Codex / Claude CLI or add an API key / Ollama.
+Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and click **Connect** in the confirmation window. Then go to **Settings → Model Access** to enable your local Codex / Claude / Antigravity CLI or add an API key / Ollama.
 
 <div align="center">
 
@@ -156,7 +157,7 @@ For offline environments, proxy issues, or releases that add browser permissions
 <details>
 <summary>Is LeafPair free? Do I need to create an account?</summary>
 
-Yes, the extension is free and requires no LeafPair account. It follows a BYOK model — use your existing local Codex CLI / Claude CLI sign-in, your own provider API keys, or local Ollama. Any model usage charges depend solely on the provider you choose.
+Yes, the extension is free and requires no LeafPair account. It follows a BYOK model — use your existing local Codex CLI / Claude CLI / Antigravity CLI sign-in, your own provider API keys, or local Ollama. Any model usage charges depend solely on the provider you choose.
 
 </details>
 
@@ -170,7 +171,7 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.16). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.17). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 

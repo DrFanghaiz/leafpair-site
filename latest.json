@@ -1,16 +1,16 @@
 {
-  "version": "0.3.18",
-  "build": "80033da88b528cac",
-  "builtAt": "2026-12-13T16:45:27.281Z",
+  "version": "0.3.19",
+  "build": "a23cc9d41ecf7078",
+  "builtAt": "2026-12-14T04:58:28.069Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.18/LeafPair-v0.3.18-windows-x64.zip",
-  "zipSha256": "ffcdb6761353e3bf74962be1778d0a44492ad217f6376166a01a87bfe4ff857a",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.19/LeafPair-v0.3.19-windows-x64.zip",
+  "zipSha256": "ea1f7359ff509638a5eff69d36e749ee1aa51e4f55847232941a50554b6a70fb",
   "notes": {
-    "zh": "[修复] 覆盖安装后，工具栏和设置页会核对正在运行的扩展后台。即使旧版没有记录构建号，也会在需要时提示「立即重载」。\n[修复] 使用 Antigravity 时，即使在默认模型加载完成前发出首条消息，回复成功后也会显示「最近成功」。",
-    "en": "[Fixed] After an upgrade, the toolbar and settings check the running extension and offer a one-click reload even when the previous build did not record its identity.\n[Fixed] Antigravity now shows a successful request even if you sent the first message before the default model finished loading."
+    "zh": "[修复] 工具栏中的更新说明默认收起。点击 × 关闭后，再次打开工具栏不会重复显示本次更新。\n[改进] 配对、模型接入、服务管理和更新弹窗更紧凑。窗口会随内容调整高度，长篇更新说明可按需展开。",
+    "en": "[Fixed] Release notes now start collapsed in the toolbar. Select × to dismiss them for the current build.\n[Improved] Pairing, model setup, service controls, and updates now use more compact windows that fit their contents. Expand long release notes when you need them."
   },
-  "publishedAt": "2026-12-13T17:09:00Z"
+  "publishedAt": "2026-12-14T05:19:05Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "0.3.19",
-  "build": "a23cc9d41ecf7078",
-  "builtAt": "2026-12-14T04:58:28.069Z",
+  "version": "0.3.20",
+  "build": "a8a0dbe848c59767",
+  "builtAt": "2026-12-14T06:26:38.500Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.19/LeafPair-v0.3.19-windows-x64.zip",
-  "zipSha256": "ea1f7359ff509638a5eff69d36e749ee1aa51e4f55847232941a50554b6a70fb",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64.zip",
+  "zipSha256": "2007c7f06cb278985c53b0e6f41347251a7c0799771a4c629b40efcf64c0bb40",
   "notes": {
-    "zh": "[修复] 工具栏中的更新说明默认收起。点击 × 关闭后，再次打开工具栏不会重复显示本次更新。\n[改进] 配对、模型接入、服务管理和更新弹窗更紧凑。窗口会随内容调整高度，长篇更新说明可按需展开。",
-    "en": "[Fixed] Release notes now start collapsed in the toolbar. Select × to dismiss them for the current build.\n[Improved] Pairing, model setup, service controls, and updates now use more compact windows that fit their contents. Expand long release notes when you need them."
+    "zh": "[修复] Windows 自动检测到的本机代理拒绝连接时，LeafPair 会尝试直连检查更新。手动指定的代理仍会保留。\n[改进] 慢速网络下，更新包下载最多可用 4 分钟。主下载源长时间无响应或连接中断时，会尝试备用源，并在安装前校验文件。\n[修复] 减少 Windows 首次配对时因系统查询本机服务进程过慢而导致的超时。",
+    "en": "[Fixed] If Windows detects a local proxy that refuses connections, LeafPair retries the update check directly. Explicit proxy settings are still respected.\n[Improved] Updates now allow up to four minutes for downloads on slow connections. If the primary source stalls or disconnects, LeafPair tries a mirror and verifies the file before installation.\n[Fixed] First-time pairing on Windows now allows more time to verify the local service when the system is slow to identify its process."
   },
-  "publishedAt": "2026-12-14T05:19:05Z"
+  "publishedAt": "2026-12-14T07:09:19Z"
 }

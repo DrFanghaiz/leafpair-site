@@ -1,16 +1,16 @@
 {
-  "version": "0.3.20",
-  "build": "a8a0dbe848c59767",
-  "builtAt": "2026-12-14T06:26:38.500Z",
+  "version": "0.3.21",
+  "build": "1380abdbad3549e4",
+  "builtAt": "2026-12-15T05:37:20.350Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64.zip",
-  "zipSha256": "2007c7f06cb278985c53b0e6f41347251a7c0799771a4c629b40efcf64c0bb40",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64.zip",
+  "zipSha256": "79a1400297a2839993587a0503deab36c5a10b20de1d7d5aa52db316ef830164",
   "notes": {
-    "zh": "[修复] Windows 自动检测到的本机代理拒绝连接时，LeafPair 会尝试直连检查更新。手动指定的代理仍会保留。\n[改进] 慢速网络下，更新包下载最多可用 4 分钟。主下载源长时间无响应或连接中断时，会尝试备用源，并在安装前校验文件。\n[修复] 减少 Windows 首次配对时因系统查询本机服务进程过慢而导致的超时。",
-    "en": "[Fixed] If Windows detects a local proxy that refuses connections, LeafPair retries the update check directly. Explicit proxy settings are still respected.\n[Improved] Updates now allow up to four minutes for downloads on slow connections. If the primary source stalls or disconnects, LeafPair tries a mirror and verifies the file before installation.\n[Fixed] First-time pairing on Windows now allows more time to verify the local service when the system is slow to identify its process."
+    "zh": "[改进] 配对、模型接入和本机服务操作可在当前界面直接确认，减少窗口切换。\n[改进] 新对话首页精简了顶栏，并根据当前项目、选区、公式、参考文献、编译错误或 PDF 预览提供三条建议。点击建议不会自动发送或覆盖已有草稿。\n[修复] 修复长表单中确认按钮偶尔无响应的问题。取消服务操作后，不再误提示已保留草稿。\n[修复] 即使生成了 PDF，也能根据 Overleaf 的错误提示显示排错建议。预览自动滚动不会切换建议，空对话不再显示“回到最新消息”。",
+    "en": "[Improved] Confirm pairing, model access, and local service actions directly in the current view with fewer window switches.\n[Improved] New chats have a simpler toolbar and three suggestions tailored to the project, selected text, equations, bibliography, compile errors, or PDF preview. Choosing a suggestion never sends a message or replaces a draft.\n[Fixed] Confirmation buttons now respond reliably in long forms. Canceling a service action no longer displays a misleading draft notice.\n[Fixed] LeafPair detects errors reported by Overleaf even when a PDF is generated. Automatic preview scrolling no longer changes suggestions, and empty chats no longer show a jump-to-latest button."
   },
-  "publishedAt": "2026-12-14T07:09:19Z"
+  "publishedAt": "2026-12-15T06:09:45Z"
 }

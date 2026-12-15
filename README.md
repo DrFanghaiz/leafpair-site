@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.20](https://img.shields.io/badge/下载最新版-v0.3.20-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64-Setup.exe)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.20-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.20)
+[![下载 v0.3.21](https://img.shields.io/badge/下载最新版-v0.3.21-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64-Setup.exe)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.21-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.21)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -72,14 +72,14 @@
 
 ## 三步快速开始
 
-**当前版本：`v0.3.20` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/6b50ee2ca1c138d33bb708f3ff72fd16/LeafPair-v0.3.20-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.20) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前版本：`v0.3.21` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/1e3beac7b37fc43b3fc4ec00d6ef4ac1/LeafPair-v0.3.21-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.21) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 安装包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店、免管理员权限，无需预先安装 Node.js；首次安装会联网拉取锁定的运行依赖）。
 
 ### 第 1 步：运行 Windows 安装向导（或便携版 `Install.cmd`）
 
-双击 **`LeafPair-v0.3.20-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
+双击 **`LeafPair-v0.3.21-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
 
 <div align="center">
 
@@ -108,13 +108,13 @@
 
 ### 第 3 步：打开 Overleaf 一键配对并接入模型
 
-打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在弹出的独立确认窗点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude / Antigravity CLI，或添加 API Key / Ollama 即可开始使用。
+打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在当前界面点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude / Antigravity CLI，或添加 API Key / Ollama 即可开始使用。
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/install-step3-dark.png">
-  <img src="./assets/readme/zh/install-step3-light.png" alt="第 3 步：在 Overleaf 侧栏点击启动并配对，并在确认窗点击批准" width="880">
+  <img src="./assets/readme/zh/install-step3-light.png" alt="第 3 步：在 Overleaf 侧栏点击启动并配对，并在当前界面确认连接" width="880">
 </picture>
 
 </div>
@@ -123,13 +123,13 @@
 
 ### 方式一：工具栏一键更新（推荐）
 
-日常版本升级无需重新下载压缩包：点击浏览器工具栏的 **LeafPair 图标** → 点击**检查更新**；发现新版本后，在弹出的独立确认窗核对更新内容并点击**确认更新**。LeafPair 会自动完成下载校验、重启本机服务并重载扩展，原有的配对、模型设置、对话历史与草稿均会保留。
+日常版本升级无需重新下载压缩包：点击浏览器工具栏的 **LeafPair 图标** → 点击**检查更新**；发现新版本后，在当前界面核对更新内容并点击**确认更新**。LeafPair 会自动完成下载校验、重启本机服务并重载扩展，原有的配对、模型设置、对话历史与草稿均会保留。
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/zh/update-guide-dark.png">
-  <img src="./assets/readme/zh/update-guide-light.png" alt="在工具栏弹窗点击检查更新并在独立确认窗点击确认更新" width="880">
+  <img src="./assets/readme/zh/update-guide-light.png" alt="在工具栏弹窗点击检查更新并在当前界面点击确认更新" width="880">
 </picture>
 
 </div>
@@ -171,7 +171,7 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.20) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.21) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 

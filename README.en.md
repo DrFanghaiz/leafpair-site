@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.20](https://img.shields.io/badge/download-v0.3.20-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64-Setup.exe)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.20-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.20)
+[![Download v0.3.21](https://img.shields.io/badge/download-v0.3.21-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64-Setup.exe)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.21-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.21)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -72,14 +72,14 @@
 
 ## Quick Start
 
-**Current Release: `v0.3.20` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/6b50ee2ca1c138d33bb708f3ff72fd16/LeafPair-v0.3.20-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.20/LeafPair-v0.3.20-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.20) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current Release: `v0.3.21` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/1e3beac7b37fc43b3fc4ec00d6ef4ac1/LeafPair-v0.3.21-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.21/LeafPair-v0.3.21-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.21) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The installer includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install, admin rights, or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
 ### Step 1: Run the Windows Setup Wizard (or Portable `Install.cmd`)
 
-Double-click **`LeafPair-v0.3.20-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
+Double-click **`LeafPair-v0.3.21-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
 
 <div align="center">
 
@@ -108,13 +108,13 @@ In the folder picker, **select the inner `extension` subfolder** inside your ext
 
 ### Step 3: Open Overleaf, Pair & Connect Your Model
 
-Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and click **Connect** in the confirmation window. Then go to **Settings → Model Access** to enable your local Codex / Claude / Antigravity CLI or add an API key / Ollama.
+Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and confirm the connection in place. Then go to **Settings → Model Access** to enable your local Codex / Claude / Antigravity CLI or add an API key / Ollama.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/install-step3-dark.png">
-  <img src="./assets/readme/install-step3-light.png" alt="Step 3: Click Start & Pair in the Overleaf sidebar and approve in the confirmation window" width="880">
+  <img src="./assets/readme/install-step3-light.png" alt="Step 3: Click Start & Pair in the Overleaf sidebar and confirm in place" width="880">
 </picture>
 
 </div>
@@ -123,13 +123,13 @@ Open any Overleaf project (refresh once if it was already open), click **Start &
 
 ### Option 1: One-Click Update from the Toolbar (Recommended)
 
-For routine releases, no manual download is needed: click the **LeafPair icon** in your browser toolbar → click **Check Updates**. When an update is available, review the changes in the confirmation window and click **Update**. LeafPair verifies the package checksum, updates and restarts the local Host, and reloads the extension automatically — preserving your pairing, settings, chat history, and drafts.
+For routine releases, no manual download is needed: click the **LeafPair icon** in your browser toolbar → click **Check Updates**. When an update is available, review the changes in place and click **Update**. LeafPair verifies the package checksum, updates and restarts the local Host, and reloads the extension automatically — preserving your pairing, settings, chat history, and drafts.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/update-guide-dark.png">
-  <img src="./assets/readme/update-guide-light.png" alt="Click Check Updates in the toolbar popup and approve in the confirmation window" width="880">
+  <img src="./assets/readme/update-guide-light.png" alt="Click Check Updates in the toolbar popup and confirm in place" width="880">
 </picture>
 
 </div>
@@ -171,7 +171,7 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.20). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.21). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 

@@ -19,7 +19,7 @@
   <main>
     <section id="zh" aria-labelledby="title-zh">
       <h1 id="title-zh">LeafPair 隐私政策</h1>
-      <p class="version">2026-12-14 更新 · 适用于 Chrome 和 Microsoft Edge 上的 LeafPair for Overleaf v0.3.21 及 Windows 本机服务（Host）。</p>
+      <p class="version">2026-12-16 更新 · 适用于 Chrome 和 Microsoft Edge 上的 LeafPair for Overleaf v0.3.22 及 Windows 本机服务（Host）。</p>
       <p>LeafPair 在 Overleaf 中提供 AI 辅助编辑、修改审阅和编译排错。扩展通过本机回环地址与配对的 Host 通信。<strong>发起模型请求时，论文内容及必要上下文可能发送给你选定的模型服务商。</strong></p>
 
       <h2>处理哪些数据</h2>
@@ -44,6 +44,7 @@
 
       <h2>本机存储与保留</h2>
       <ul>
+        <li>扩展使用 <code>unlimitedStorage</code> 减少浏览器存储配额错误。按项目启用本机历史库后，对话、项目记忆和审阅快照等由本机服务保存在 SQLite 数据库中，默认位置为 <code>%LOCALAPPDATA%\LeafPairData\History</code>。浏览器保留迁移备份。移回浏览器或卸载不会自动清空本机库，请在项目的存储管理中单独清理。</li>
         <li>浏览器配置中可保存偏好、配对令牌、历史、草稿、附件元数据、审阅检查点和可选项目记忆。项目记忆默认关闭。</li>
         <li>Host 默认在 <code>%USERPROFILE%\.leafpair\settings.json</code> 保存接入设置、保存过的 API Key 和技能勾选状态（<code>skillSync</code>）。该 JSON 文件没有应用层密钥加密。<code>pairing.json</code> 保存配对记录和令牌哈希。兼容运行目录 <code>%USERPROFILE%\.ageaf\</code> 和外部 CLI 目录可能保存工作副本、会话或诊断资料。</li>
         <li><code>%USERPROFILE%\.ageaf\compiled-pdf\</code> 按配对客户端、Overleaf 账号和项目分隔，保留最新版编译 PDF。单份最多 32 MiB，缓存总量最多 64 MiB，7 天后过期并由 Host 清理。扩展历史对所附 PDF 页图只保留名称等元数据。</li>
@@ -63,7 +64,7 @@
 
     <section id="en" lang="en" aria-labelledby="title-en">
       <h2 id="title-en" class="section-title">LeafPair Privacy Policy</h2>
-      <p class="version">Updated December 14, 2026 · Applies to LeafPair for Overleaf v0.3.21 on Chrome and Microsoft Edge and its local Windows Host.</p>
+      <p class="version">Updated December 16, 2026 · Applies to LeafPair for Overleaf v0.3.22 on Chrome and Microsoft Edge and its local Windows Host.</p>
       <p>LeafPair provides AI-assisted editing, edit review, and compilation troubleshooting in Overleaf. The extension communicates with the paired Host over your computer’s loopback address. <strong>When you request AI assistance, manuscript content and relevant context may be sent to the model provider you select.</strong></p>
 
       <h3>Data processed</h3>
@@ -88,6 +89,7 @@
 
       <h3>Local storage and retention</h3>
       <ul>
+        <li>The extension uses <code>unlimitedStorage</code> to reduce storage quota errors. If you opt in for a project, the local Host stores its conversations, project memory and review snapshots in SQLite under <code>%LOCALAPPDATA%\LeafPairData\History</code> by default. The browser keeps a migration backup. Moving back to the browser or uninstalling does not erase the local library. Manage copies in the project storage settings.</li>
         <li>Your browser profile may store preferences, pairing tokens, history, drafts, attachment metadata, edit checkpoints, and optional project memory. Project memory is off by default.</li>
         <li>The Host stores connection settings, saved API keys, and which skills are enabled (<code>skillSync</code>) by default in <code>%USERPROFILE%\.leafpair\settings.json</code>. The JSON file has no application-level key encryption. <code>pairing.json</code> stores pairing records and token hashes. The compatibility directory <code>%USERPROFILE%\.ageaf\</code> and your external CLI directories may retain working copies, session files, or diagnostics.</li>
         <li><code>%USERPROFILE%\.ageaf\compiled-pdf\</code> keeps the latest compiled PDF separately for each paired client, Overleaf account, and project. The cache is limited to 32 MiB per PDF and 64 MiB total. Entries expire after seven days and are cleaned up by the Host. Extension history keeps only metadata, such as filenames, for attached PDF page images.</li>

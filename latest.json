@@ -1,16 +1,16 @@
 {
-  "version": "0.3.22",
-  "build": "121cd8cd87842ec3",
-  "builtAt": "2026-12-16T09:18:34.494Z",
+  "version": "0.3.23",
+  "build": "9cf7dbf0bb97f516",
+  "builtAt": "2026-12-17T11:53:13.161Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.22/LeafPair-v0.3.22-windows-x64.zip",
-  "zipSha256": "6034538ebca69e61fab0d1f721a7d94c13be18e6e3f3dc62fe1b306e1bf6fb78",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.23/LeafPair-v0.3.23-windows-x64.zip",
+  "zipSha256": "9ce3bfb813b10430152fee9bbb491b54f0cde71e3f46178168dfb4fb0395fcb0",
   "notes": {
-    "zh": "[改进] v0.3.22 内测版新增 unlimitedStorage 权限，旧版需用 Windows 安装包升级到原目录。请保留原扩展，在扩展管理页重新加载 LeafPair，再刷新 Overleaf。\n[新增] 浏览器仍是默认存储。可在当前项目的历史记录里试用本机历史库，按需迁移、备份或移回浏览器。\n[修复] 减少历史保存失败和已处理建议刷新后再次出现的情况。写入未确认时请先核对原文。\n[修复] 拦截不完整或冲突的文件更新，避免误改公式。反馈会更新原建议，未生成新版本时会提示。\n[改进] 审批卡和工具记录更简洁，回复中的项目文件可通过短链接打开。",
-    "en": "[Improved] The v0.3.22 beta adds unlimitedStorage. Upgrade in place with Windows Setup. Keep the existing extension, reload it in your browser extension manager, then refresh Overleaf.\n[Added] Browser storage remains the default. Try the local history library per project, back up your chats or move them back to the browser.\n[Fixed] Fewer failed history saves and fewer resolved suggestions returning after refresh. Check the source if a write is unconfirmed.\n[Fixed] Incomplete or conflicting file updates are blocked to protect equations. Feedback revises the original suggestion or tells you when no revision was produced.\n[Improved] Shorter approval cards and tool summaries. Open project files from compact links in replies."
+    "zh": "[改进] v0.3.22 可在工具栏检查更新。v0.3.21 及更早版本请用 Windows 安装包覆盖原目录，保留并重新加载原扩展，再刷新 Overleaf。\n[改进] 多人批量修改时会重新核对各文件的内容。遇到重叠修改时，可查看冲突并决定如何处理。\n[修复] 减少批量应用期间短暂出现的预览异常，改进断线重连后的审阅恢复和撤销。\n[新增] 首次使用时可了解本机历史库，也可在存储管理中更改本机历史库位置。默认仍保存在浏览器。\n[改进] 精简用量与剩余额度面板，调整历史记录和设置页面布局。",
+    "en": "[Improved] On v0.3.22, check for updates in the toolbar. On v0.3.21 or earlier, run Windows Setup in the existing folder, keep and reload the original extension, then refresh Overleaf.\n[Improved] LeafPair rechecks each file during collaborative batch edits. Review overlapping changes before deciding how to resolve them.\n[Fixed] Reduced transient preview errors during batch edits and improved review recovery and undo after reconnecting.\n[Added] A brief introduction explains optional local history. Change its folder in storage settings. Browser storage remains the default.\n[Improved] A smaller usage and quota panel and clearer history and settings layouts."
   },
-  "publishedAt": "2026-12-16T09:23:21Z"
+  "publishedAt": "2026-12-17T11:57:04Z"
 }

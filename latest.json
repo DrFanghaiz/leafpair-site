@@ -1,16 +1,16 @@
 {
-  "version": "0.3.23",
-  "build": "9cf7dbf0bb97f516",
-  "builtAt": "2026-12-17T11:53:13.161Z",
+  "version": "0.3.24",
+  "build": "ea9b535898ccc499",
+  "builtAt": "2026-12-22T09:08:04.830Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.23/LeafPair-v0.3.23-windows-x64.zip",
-  "zipSha256": "9ce3bfb813b10430152fee9bbb491b54f0cde71e3f46178168dfb4fb0395fcb0",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64.zip",
+  "zipSha256": "f5707d4e4510bec2f28bf422bcf4338ac9d0110f8cb856c89c6f5b98056a84db",
   "notes": {
-    "zh": "[改进] v0.3.22 可在工具栏检查更新。v0.3.21 及更早版本请用 Windows 安装包覆盖原目录，保留并重新加载原扩展，再刷新 Overleaf。\n[改进] 多人批量修改时会重新核对各文件的内容。遇到重叠修改时，可查看冲突并决定如何处理。\n[修复] 减少批量应用期间短暂出现的预览异常，改进断线重连后的审阅恢复和撤销。\n[新增] 首次使用时可了解本机历史库，也可在存储管理中更改本机历史库位置。默认仍保存在浏览器。\n[改进] 精简用量与剩余额度面板，调整历史记录和设置页面布局。",
-    "en": "[Improved] On v0.3.22, check for updates in the toolbar. On v0.3.21 or earlier, run Windows Setup in the existing folder, keep and reload the original extension, then refresh Overleaf.\n[Improved] LeafPair rechecks each file during collaborative batch edits. Review overlapping changes before deciding how to resolve them.\n[Fixed] Reduced transient preview errors during batch edits and improved review recovery and undo after reconnecting.\n[Added] A brief introduction explains optional local history. Change its folder in storage settings. Browser storage remains the default.\n[Improved] A smaller usage and quota panel and clearer history and settings layouts."
+    "zh": "[改进] v0.3.22 和 v0.3.23 可在工具栏检查更新。更早版本请用 Windows 安装包覆盖原目录，重新加载原扩展并刷新 Overleaf。\n[新增] 点击回复中的项目文件可跳转，项目图片和表格可放大查看。润色对照在窄栏分条显示，引用紧跟对应段落。\n[新增] 在设置中拖动或输入正文字号，支持 12 至 18 px，步长 0.1 px。\n[改进] 侧栏显示排队、等待确认和回复等状态。展开过程可按用途查看操作，审阅恢复提示可定位到对应建议。\n[修复] 减少批量接受后的等待。暂时读取失败时可重新核对，遇到冲突仍会暂停写入。\n[改进] Windows 安装版在后台查找 Codex，减少切回页面时命令行窗口闪现。",
+    "en": "[Improved] On v0.3.22 or v0.3.23, check for updates in the toolbar. On earlier versions, run Windows Setup in the existing folder, reload the original extension and refresh Overleaf.\n[Added] Open project files from replies and enlarge project images and tables. Narrow sidebars stack writing comparisons and keep quotations with their paragraphs.\n[Added] Drag the slider or enter a text size from 12 to 18 px in 0.1 px steps.\n[Improved] See when a request is queued, awaiting approval or being answered. Expand activity by task and jump to affected suggestions from recovery notices.\n[Fixed] Shorter waits after batch acceptance. Retry temporary read failures without bypassing conflict checks.\n[Improved] Windows installations look for Codex in the background to reduce console flashes when returning to the page."
   },
-  "publishedAt": "2026-12-17T11:57:04Z"
+  "publishedAt": "2026-12-22T09:25:25Z"
 }

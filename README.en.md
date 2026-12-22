@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.23](https://img.shields.io/badge/download-v0.3.23-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.23/LeafPair-v0.3.23-windows-x64-Setup.exe)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.23-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.23)
+[![Download v0.3.24](https://img.shields.io/badge/download-v0.3.24-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.24-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.24)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -72,14 +72,14 @@
 
 ## Quick Start
 
-**Current beta `v0.3.23` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.23/LeafPair-v0.3.23-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/345776c3b8c76fc19a56272eded013ce/LeafPair-v0.3.23-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.23/LeafPair-v0.3.23-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.23) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current beta `v0.3.24` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/b63c751bd59c171952125f670408c952/LeafPair-v0.3.24-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The installer includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install, admin rights, or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
 ### Step 1: Run the Windows Setup Wizard (or Portable `Install.cmd`)
 
-Double-click **`LeafPair-v0.3.23-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
+Double-click **`LeafPair-v0.3.24-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
 
 <div align="center">
 
@@ -121,7 +121,7 @@ Open any Overleaf project (refresh once if it was already open), click **Start &
 
 ## Updating LeafPair
 
-> The v0.3.23 beta improves previews, conflict handling and undo for multi-file edits with collaborators. You can move your local history library in storage settings. On 0.3.22, check for updates from the toolbar. On 0.3.21 or earlier, run Setup in the existing folder. Reload the existing extension and refresh Overleaf after updating.
+> The v0.3.24 beta lets you open project files from replies, enlarge images and tables, and adjust sidebar text size. Recovery notices link to the affected suggestions. On 0.3.22 or 0.3.23, check for updates in the toolbar. For earlier versions, run Setup in the existing folder. Reload the original extension and refresh Overleaf after updating.
 
 ### Option 1: One-Click Update for Releases with Unchanged Permissions
 
@@ -173,7 +173,7 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.23). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 

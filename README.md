@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.24](https://img.shields.io/badge/下载最新版-v0.3.24-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.24-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.24)
+[![下载 v0.3.28](https://img.shields.io/badge/下载最新版-v0.3.28-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.28-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.28)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | **本地 CLI** | `Codex CLI`、`Claude CLI`、`Antigravity CLI` | 自动发现并复用本机已有登录态，无需额外导出 API Key |
 | **云端 API 直连** | `OpenAI`、`Anthropic`、`DeepSeek`、`Google Gemini`、`xAI` 及自定义兼容接口 | 直连服务商端点；支持跨引擎检索模型与原地滑轨调节推理强度 |
-| **本地离线推理** | `Ollama`（回环地址 `127.0.0.1:11434`） | 论文内容与推理全程留在本机，零外部网络传输 |
+| **本机推理** | 本机回环地址的 `Ollama` | 模型可在本机运行。经你允许的联网工具仍会访问外部服务 |
 
 <div align="center">
 
@@ -72,14 +72,14 @@
 
 ## 三步快速开始
 
-**当前内测版 `v0.3.24` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/b63c751bd59c171952125f670408c952/LeafPair-v0.3.24-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前公开 Beta 版 `v0.3.28` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/070b584c917f4f34c4a6d986142a977a/LeafPair-v0.3.28-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 安装包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店、免管理员权限，无需预先安装 Node.js；首次安装会联网拉取锁定的运行依赖）。
 
 ### 第 1 步：运行 Windows 安装向导（或便携版 `Install.cmd`）
 
-双击 **`LeafPair-v0.3.24-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
+双击 **`LeafPair-v0.3.28-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
 
 <div align="center">
 
@@ -106,9 +106,9 @@
 
 </div>
 
-### 第 3 步：打开 Overleaf 一键配对并接入模型
+### 第 3 步　连接本机服务并选择模型
 
-打开任意 Overleaf 项目（如安装前已打开请先刷新一次），点击右侧 LeafPair 侧栏中的**启动并配对**，在当前界面点击**确认连接**完成免码配对；随后进入**设置 → 模型接入**启用本机已登录的 Codex / Claude / Antigravity CLI，或添加 API Key / Ollama 即可开始使用。
+首次加载扩展时会打开引导页。点击**一键连接并配对**，再点击**确认连接**。在**设置 → 模型接入**启用本机 CLI 或添加 API 接入。打开 Overleaf 项目，已打开的页面请先刷新。发送前核对接收方和文件范围。
 
 <div align="center">
 
@@ -121,11 +121,13 @@
 
 ## 更新指南
 
-> v0.3.24 内测版支持从回复跳转到项目文件、放大图片和表格，也可以调整侧栏字号。审阅恢复提示可直接定位到对应建议。使用 0.3.22 或 0.3.23 可在工具栏检查更新。更早版本请运行安装包覆盖原目录。升级后请重新加载原扩展，再刷新 Overleaf。
+> v0.3.28 Beta 会在接受修改前核对引用、标签和公式。恢复待发消息时，如果文件范围变了，侧栏会先请你确认。局部文件试用默认关闭，普通请求仍可能包含多份源文件。
+>
+> 升级前，请先处理待发消息、核对结果未知的写入，等任务与同步完成。备份浏览器配置、本机设置和已启用的本机历史库。从 v0.3.24 可在工具栏检查更新，也可运行新版安装器并选择原安装目录。保留原扩展，更新后在扩展管理页重新加载它，再刷新 Overleaf。
 
 ### 方式一：工具栏一键更新（适用于权限未变的版本）
 
-日常版本升级无需重新下载压缩包：点击浏览器工具栏的 **LeafPair 图标** → 点击**检查更新**；发现新版本后，在当前界面核对更新内容并点击**确认更新**。LeafPair 会自动完成下载校验、重启本机服务并重载扩展，原有的配对、模型设置、对话历史与草稿均会保留。
+在浏览器工具栏打开 **LeafPair → 检查更新**，核对版本和更新内容后点击**确认更新**。安装完成后确认工具栏显示 v0.3.28，本机服务在线。
 
 <div align="center">
 
@@ -138,18 +140,18 @@
 
 ### 方式二：手动原目录覆盖更新
 
-若遇到网络受限、离线更新或涉及扩展权限变更的版本（详见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases) 说明），按以下三步原地更新即可：
+无法自动更新或扩展权限变更时，请使用原安装目录升级。首次安装需要联网下载依赖。回退前须完成同步并将已迁移的项目移回浏览器。如被拦截，请保留新版，切勿强制覆盖或单独换回旧扩展。
 
-1. 等待当前对话任务结束，在**原安装目录**双击运行 `Stop-LeafPair.cmd`。
-2. 下载最新完整 ZIP 并**覆盖解压到同一安装目录**，重新运行 `Install.cmd`。
-3. 打开 `edge://extensions` 或 `chrome://extensions`，对**原有的 LeafPair 条目**点击**重新加载**（无需删除重装，以保留原有配对、历史记录与草稿），最后打开工具栏，确认底部显示新版版本号，并确认本机服务在线。
+1. 等待任务和同步结束，保留原扩展。已通过安装向导安装的用户，请用新版安装器选择**原安装目录**升级。
+2. 如果原来用的是便携版，请先运行 `Stop-LeafPair.cmd`，再将新版完整 ZIP 解压到原目录，运行 `Install.cmd`。
+3. 在 `edge://extensions` 或 `chrome://extensions` 中，重新加载**原有的 LeafPair 条目**，再刷新 Overleaf，确认工具栏显示新版且本机服务在线。
 
 ## 本地优先与隐私边界
 
 | 环节 | 边界说明 |
 | --- | --- |
-| **浏览器 ↔ 本机** | 仅监听本机回环地址 `127.0.0.1`，通过扩展配对凭证通信；API Key 仅保存在本机用户配置中。 |
-| **本机 ↔ 模型端** | 使用远程 API 或 CLI 时，仅将当前请求所需的内容与日志发往你配置的服务商；使用本机 Ollama 则全程留在本机。 |
+| **浏览器 ↔ 本机** | 使用配对凭证连接本机服务。对话默认保存在扩展内，可按项目迁移至本机 SQLite 历史库。API 密钥保存在本机配置文件中，LeafPair 不另行加密。 |
+| **本机 ↔ 模型端** | 模型服务可能收到当前文件全文、其他项目文件、选区、附件、历史和编译日志。移除选区或不交接旧问答，不会排除当前文件中的文字。发送前请核对接收方和文件范围。 |
 | **正文修改控制** | 所有 LaTeX 修改均以快照级 diff 呈现，未经你点击接受不会写入 Overleaf 文档。 |
 
 [隐私政策](https://drfanghaiz.github.io/leafpair-site/privacy.html#zh) · [提交建议或 Bug](https://github.com/DrFanghaiz/leafpair-site/issues)
@@ -173,14 +175,14 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 
 <details>
 <summary>如何卸载或查看排障文档？</summary>
 
-在工具栏点击**卸载服务**，或运行安装目录下的 `Uninstall.cmd` 即可停止本机服务并撤销自启动登记（默认保留配置、API Key 与配对记录），最后在浏览器扩展页移除 LeafPair 即可。手动配对与日志排查见[完整安装与排障指南](https://drfanghaiz.github.io/leafpair-site/install.html#zh)。
+可通过 Windows「设置 → 应用」、工具栏的**卸载服务**或便携版的 `Uninstall.cmd` 卸载。卸载服务默认保留设置、密钥和配对，独立的本机历史库也会保留。检测到历史数据时，即使选择清除配置也会保留密钥。请先在设置中清除不再使用的密钥，再备份或导出需要的记录。移除扩展可能丢失未同步的数据。 详见[安装与排障指南](https://drfanghaiz.github.io/leafpair-site/install.html#zh)。
 
 </details>
 

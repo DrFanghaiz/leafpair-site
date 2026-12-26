@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.24](https://img.shields.io/badge/download-v0.3.24-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.24-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.24)
+[![Download v0.3.28](https://img.shields.io/badge/download-v0.3.28-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.28-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.28)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | **Local CLI** | `Codex CLI`, `Claude CLI`, `Antigravity CLI` | Auto-discovers and reuses your existing local CLI sign-in — no extra API key export needed |
 | **Direct Cloud API** | `OpenAI`, `Anthropic`, `DeepSeek`, `Google Gemini`, `xAI`, or any compatible endpoint | Connects directly to your chosen provider with cross-engine model search and an inline reasoning slider |
-| **Local Offline** | `Ollama` (loopback `127.0.0.1:11434`) | Keeps manuscript content and inference 100% on your local machine |
+| **Local inference** | `Ollama` on a loopback address | Inference can run locally. Online tools you authorize can still contact external services. |
 
 <div align="center">
 
@@ -72,14 +72,14 @@
 
 ## Quick Start
 
-**Current beta `v0.3.24` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/b63c751bd59c171952125f670408c952/LeafPair-v0.3.24-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current beta `v0.3.28` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/070b584c917f4f34c4a6d986142a977a/LeafPair-v0.3.28-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The installer includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install, admin rights, or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
 ### Step 1: Run the Windows Setup Wizard (or Portable `Install.cmd`)
 
-Double-click **`LeafPair-v0.3.24-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
+Double-click **`LeafPair-v0.3.28-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
 
 <div align="center">
 
@@ -106,9 +106,9 @@ In the folder picker, **select the inner `extension` subfolder** inside your ext
 
 </div>
 
-### Step 3: Open Overleaf, Pair & Connect Your Model
+### Step 3. Connect the local service and choose a model
 
-Open any Overleaf project (refresh once if it was already open), click **Start & Pair** in the right-hand LeafPair sidebar, and confirm the connection in place. Then go to **Settings → Model Access** to enable your local Codex / Claude / Antigravity CLI or add an API key / Ollama.
+When the onboarding tab opens, click **Connect & Pair** and confirm. Enable a local CLI or add an API provider in **Settings → Model Access**. Open your Overleaf project or refresh an existing tab. Check the recipient and file list before sending.
 
 <div align="center">
 
@@ -121,11 +121,13 @@ Open any Overleaf project (refresh once if it was already open), click **Start &
 
 ## Updating LeafPair
 
-> The v0.3.24 beta lets you open project files from replies, enlarge images and tables, and adjust sidebar text size. Recovery notices link to the affected suggestions. On 0.3.22 or 0.3.23, check for updates in the toolbar. For earlier versions, run Setup in the existing folder. Reload the original extension and refresh Overleaf after updating.
+> The v0.3.28 Beta checks citations, labels and equations before you accept edits. When you resume a queued message, LeafPair asks you to confirm any change in file scope. Limited file scope is off by default. A regular request may include several source files.
+>
+> Before updating, review queued messages and unconfirmed edits. Finish active jobs and sync, then back up your browser profile, settings and any local history library. On v0.3.24, check for updates in the toolbar or run Setup in the original folder. Keep your existing extension entry, reload it on the extensions page, and refresh Overleaf.
 
 ### Option 1: One-Click Update for Releases with Unchanged Permissions
 
-For routine releases, no manual download is needed: click the **LeafPair icon** in your browser toolbar → click **Check Updates**. When an update is available, review the changes in place and click **Update**. LeafPair verifies the package checksum, updates and restarts the local Host, and reloads the extension automatically — preserving your pairing, settings, chat history, and drafts.
+Open **LeafPair** in your browser toolbar and select **Check for updates**. Review the version and changes, then confirm. Check that the toolbar shows v0.3.28 and the local service is online.
 
 <div align="center">
 
@@ -138,18 +140,18 @@ For routine releases, no manual download is needed: click the **LeafPair icon** 
 
 ### Option 2: Manual In-Place Update
 
-For offline environments, proxy issues, or releases that add browser permissions (noted in [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)), update in place without losing local data:
+If automatic updates are unavailable or extension permissions change, update in the original folder. First installation needs network access to download dependencies. Before a rollback, finish sync and move migrated projects back to the browser. If blocked, keep the newer version and do not overwrite the installation or swap only the extension back to the old version.
 
-1. Wait for active tasks to finish, then run `Stop-LeafPair.cmd` inside your **existing installation folder**.
-2. Download the latest full Windows ZIP, extract it **over the same folder**, and rerun `Install.cmd`.
-3. Open `edge://extensions` or `chrome://extensions` and click **Reload** on your **existing LeafPair entry** (do not remove it, so your pairing, chat history, and drafts stay intact), then check that the toolbar footer shows the new version and the local service is online.
+1. Finish active tasks and sync. Keep your existing extension entry. If you installed with Setup, run the new installer in the **same folder**.
+2. For a portable installation, run `Stop-LeafPair.cmd`, extract the new full ZIP into the existing folder and run `Install.cmd`.
+3. In `edge://extensions` or `chrome://extensions`, reload the **existing LeafPair entry**, then refresh Overleaf. Check that the toolbar shows the new version and that the local service is online.
 
 ## Local-First & Privacy
 
 | Boundary | Behavior |
 | --- | --- |
-| **Browser ↔ Local Host** | Listens exclusively on loopback `127.0.0.1` with paired credentials; API keys stay in your local Windows user config. |
-| **Local Host ↔ Model** | Remote APIs/CLIs receive only the context and logs needed for your prompt; loopback Ollama stays 100% local. |
+| **Browser ↔ Local Host** | The extension uses paired credentials. History is stored in the browser by default, with an optional local SQLite library for each project. LeafPair stores API keys in a local settings file without additional encryption. |
+| **Local Host ↔ Model** | A provider may receive the full open file, other project files, selected text, attachments, conversation history and compile logs. Removing a selection or declining to share old messages does not exclude text in the current file. Check the recipient and file list before sending. |
 | **Document Edits** | Every LaTeX patch appears as a snapshot-guarded diff and is never written to Overleaf until you explicitly accept it. |
 
 [Privacy Policy](https://drfanghaiz.github.io/leafpair-site/privacy.html#en) · [Report an Issue](https://github.com/DrFanghaiz/leafpair-site/issues)
@@ -173,14 +175,14 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.24). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 
 <details>
 <summary>How do I uninstall or troubleshoot setup issues?</summary>
 
-Choose **Uninstall service** in the toolbar popup or run `Uninstall.cmd` from your installation folder to stop the Host and remove auto-start registration (settings, API keys, and pairings are preserved by default), then remove LeafPair from your browser extensions page. For manual pairing and log diagnostics, see the [full setup & troubleshooting guide](https://drfanghaiz.github.io/leafpair-site/install.html#en).
+Use Windows Settings → Apps, **Uninstall service** in the toolbar or the portable package’s `Uninstall.cmd`. Uninstalling the service keeps settings, keys and pairings by default. The separate local history library remains. If history data is detected, keys are kept even when clearing configuration is selected. Remove unwanted keys in Settings first. Back up or export your records before removing the extension, which can erase unsynced data. See the [setup and troubleshooting guide](https://drfanghaiz.github.io/leafpair-site/install.html#en).
 
 </details>
 

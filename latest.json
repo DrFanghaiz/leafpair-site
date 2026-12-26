@@ -1,16 +1,16 @@
 {
-  "version": "0.3.24",
-  "build": "ea9b535898ccc499",
-  "builtAt": "2026-12-22T09:08:04.830Z",
+  "version": "0.3.28",
+  "build": "c85fd3c350981f5c",
+  "builtAt": "2026-12-26T18:22:00.389Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.24/LeafPair-v0.3.24-windows-x64.zip",
-  "zipSha256": "f5707d4e4510bec2f28bf422bcf4338ac9d0110f8cb856c89c6f5b98056a84db",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64.zip",
+  "zipSha256": "7587a76122173d01418b0e5d715103ac77c17a6717c884b28b77ba77e4a7a6b6",
   "notes": {
-    "zh": "[改进] v0.3.22 和 v0.3.23 可在工具栏检查更新。更早版本请用 Windows 安装包覆盖原目录，重新加载原扩展并刷新 Overleaf。\n[新增] 点击回复中的项目文件可跳转，项目图片和表格可放大查看。润色对照在窄栏分条显示，引用紧跟对应段落。\n[新增] 在设置中拖动或输入正文字号，支持 12 至 18 px，步长 0.1 px。\n[改进] 侧栏显示排队、等待确认和回复等状态。展开过程可按用途查看操作，审阅恢复提示可定位到对应建议。\n[修复] 减少批量接受后的等待。暂时读取失败时可重新核对，遇到冲突仍会暂停写入。\n[改进] Windows 安装版在后台查找 Codex，减少切回页面时命令行窗口闪现。",
-    "en": "[Improved] On v0.3.22 or v0.3.23, check for updates in the toolbar. On earlier versions, run Windows Setup in the existing folder, reload the original extension and refresh Overleaf.\n[Added] Open project files from replies and enlarge project images and tables. Narrow sidebars stack writing comparisons and keep quotations with their paragraphs.\n[Added] Drag the slider or enter a text size from 12 to 18 px in 0.1 px steps.\n[Improved] See when a request is queued, awaiting approval or being answered. Expand activity by task and jump to affected suggestions from recovery notices.\n[Fixed] Shorter waits after batch acceptance. Retry temporary read failures without bypassing conflict checks.\n[Improved] Windows installations look for Codex in the background to reduce console flashes when returning to the page."
+    "zh": "[改进] 升级前先核对待处理写入，备份浏览器配置、设置和本机历史库。保留原扩展，升级后重载扩展，再刷新 Overleaf。\n[新增] 接受修改前，在本机核对引用、标签和公式。发现可能遗漏或变更时，先显示差异供你确认。\n[改进] 追问时可再次附上选区。同名文件显示区分路径。局部文件试用默认关闭。\n[修复] API 直连核对文献和宏时，区分正文引用、文献条目和宏定义。未找到条目时，不再把指定库当成命中来源。\n[修复] 编译修复认准本次构建，引用旧 PDF 页时会提示。断线重连后会提示实际的协作冲突。\n[新增] 切换服务时默认询问分享哪些问答，也可选择始终隔离或自动续聊。当前论文内容另按本轮范围发送。\n[修复] 未发出的提问不自动进入后续对话。待发消息和草稿分开保存，重启后手动继续，范围变化时先确认。\n[改进] 写入结果未知时暂停后续写入，可重开后对照原文。快捷批准仅限项目只读操作，外部检索和技能写入需单次授权。",
+    "en": "[Improved] Check pending writes and back up your browser profile, settings and local history before upgrading. Keep and reload the original extension, then refresh Overleaf.\n[Added] Review local checks for citations, labels and equations before accepting an edit. Inspect possible losses or changes before confirming.\n[Improved] Reattach a selection when following up. Distinguish files with the same name by their paths. Limited file scope remains off by default.\n[Fixed] Direct API checks distinguish citations, bibliography entries and macro definitions. A declared library no longer counts as a match for a missing key.\n[Fixed] Compile fixes use the relevant build. Older PDF pages are flagged. After reconnecting, review the actual editing conflict.\n[Added] Choose what to share when switching services, keep chats separate or opt into automatic continuation. The current request may still include manuscript files.\n[Fixed] Unsent prompts stay out of later conversations. Queued messages and drafts are saved separately. Resume manually after restart and confirm any change in file scope.\n[Improved] Unconfirmed edits pause further writes until you can check the source. Quick approval covers read-only project actions. External searches and skill writes need individual approval."
   },
-  "publishedAt": "2026-12-22T09:25:25Z"
+  "publishedAt": "2026-12-26T18:36:55Z"
 }

@@ -9,8 +9,8 @@
 
 <p><em>Review-first AI academic writing, inline LaTeX diffing, and compilation repair inside Overleaf.</em></p>
 
-[![Download v0.3.28](https://img.shields.io/badge/download-v0.3.28-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)
-[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.28-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.28)
+[![Download v0.3.29](https://img.shields.io/badge/download-v0.3.29-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.29/LeafPair-v0.3.29-windows-x64-Setup.exe)
+[![JihuLab Mirror](https://img.shields.io/badge/mirror-JihuLab_v0.3.29-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.29)
 ![Windows x64](https://img.shields.io/badge/platform-Windows_x64-52606d)
 ![Chrome and Edge](https://img.shields.io/badge/browsers-Chrome_%26_Edge-52606d)
 ![Free BYOK](https://img.shields.io/badge/model-Free_·_BYOK-52606d)
@@ -72,14 +72,14 @@
 
 ## Quick Start
 
-**Current beta `v0.3.28` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/070b584c917f4f34c4a6d986142a977a/LeafPair-v0.3.28-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
+**Current beta `v0.3.29` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[Download Windows Setup.exe (GitHub)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.29/LeafPair-v0.3.29-windows-x64-Setup.exe)** · **[JihuLab Mirror](https://jihulab.com/-/project/392481/uploads/64c12e4a3001bd43ad19515455602be8/LeafPair-v0.3.29-windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.29/LeafPair-v0.3.29-windows-x64.zip) · [Release Notes & Checksums](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.29) · [Full Setup Guide](https://drfanghaiz.github.io/leafpair-site/install.html#en)
 
 > The installer includes the browser extension, local Host, Windows on-demand launcher, and portable Node.js (no store install, admin rights, or pre-installed Node.js required; first-time setup downloads locked dependencies online).
 
 ### Step 1: Run the Windows Setup Wizard (or Portable `Install.cmd`)
 
-Double-click **`LeafPair-v0.3.28-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
+Double-click **`LeafPair-v0.3.29-windows-x64-Setup.exe`**, choose your browsers (Edge / Chrome) and any installed local CLIs to connect (Codex / Claude / Antigravity; skip if using direct APIs), and click Install. Setup automatically picks a fast npm registry and registers Chrome & Edge. For the portable ZIP, extract to a permanent folder (such as `D:\Apps\LeafPair`) and double-click **`Install.cmd`** (follows your OS language automatically).
 
 <div align="center">
 
@@ -121,13 +121,13 @@ When the onboarding tab opens, click **Connect & Pair** and confirm. Enable a lo
 
 ## Updating LeafPair
 
-> The v0.3.28 Beta checks citations, labels and equations before you accept edits. When you resume a queued message, LeafPair asks you to confirm any change in file scope. Limited file scope is off by default. A regular request may include several source files.
+> In v0.3.29 Beta, you can accept an edit once you see the changes. Long lines wrap in narrow sidebars. After a refresh, return to the original file to resume a queued message. If an older message has no file information, move the text back to the composer and review it before sending.
 >
-> Before updating, review queued messages and unconfirmed edits. Finish active jobs and sync, then back up your browser profile, settings and any local history library. On v0.3.24, check for updates in the toolbar or run Setup in the original folder. Keep your existing extension entry, reload it on the extensions page, and refresh Overleaf.
+> Before updating, review queued messages and unconfirmed edits. Finish active jobs and sync, then back up your browser profile, settings and any local history library. On v0.3.28, check for updates in the toolbar or run Setup in the original folder. Keep your existing extension entry, reload it on the extensions page, and refresh Overleaf.
 
 ### Option 1: One-Click Update for Releases with Unchanged Permissions
 
-Open **LeafPair** in your browser toolbar and select **Check for updates**. Review the version and changes, then confirm. Check that the toolbar shows v0.3.28 and the local service is online.
+Open **LeafPair** in your browser toolbar and select **Check for updates**. Review the version and changes, then confirm. Check that the toolbar shows v0.3.29 and the local service is online.
 
 <div align="center">
 
@@ -175,7 +175,7 @@ Both `www.overleaf.com` and `cn.overleaf.com` are supported. Official bundles cu
 <details>
 <summary>Why is there a local Host, and why is the Windows launcher unsigned? How do I verify or update?</summary>
 
-The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.28). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
+The local Host bridges local CLIs, runs the portable runtime, and keeps API keys on your machine. The Windows installer and launcher are currently Authenticode-unsigned; please verify downloads against the SHA-256 checksums published on the [Release page](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.29). Routine updates can be checked and applied from **Check Updates** in the toolbar popup; release-specific notes are listed under [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases).
 
 </details>
 

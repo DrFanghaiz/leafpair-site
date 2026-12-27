@@ -1,16 +1,16 @@
 {
-  "version": "0.3.28",
-  "build": "c85fd3c350981f5c",
-  "builtAt": "2026-12-26T18:22:00.389Z",
+  "version": "0.3.29",
+  "build": "d3163cececb544bd",
+  "builtAt": "2026-12-27T08:02:19.090Z",
   "platform": "win32-x64",
   "transport": "http",
   "nodeVersion": "24.15.0",
   "packageLockSha256": "2dfaf6e9c4c4eb07ddea8a15dd3e75b7073f2c8962a09f0b3179c493f155c2ae",
-  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.28/LeafPair-v0.3.28-windows-x64.zip",
-  "zipSha256": "7587a76122173d01418b0e5d715103ac77c17a6717c884b28b77ba77e4a7a6b6",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.29/LeafPair-v0.3.29-windows-x64.zip",
+  "zipSha256": "9e22520a9fbfaff52ad6a5b5fd4c0e7b39ad123723ed7f47bb57d460f520992b",
   "notes": {
-    "zh": "[改进] 升级前先核对待处理写入，备份浏览器配置、设置和本机历史库。保留原扩展，升级后重载扩展，再刷新 Overleaf。\n[新增] 接受修改前，在本机核对引用、标签和公式。发现可能遗漏或变更时，先显示差异供你确认。\n[改进] 追问时可再次附上选区。同名文件显示区分路径。局部文件试用默认关闭。\n[修复] API 直连核对文献和宏时，区分正文引用、文献条目和宏定义。未找到条目时，不再把指定库当成命中来源。\n[修复] 编译修复认准本次构建，引用旧 PDF 页时会提示。断线重连后会提示实际的协作冲突。\n[新增] 切换服务时默认询问分享哪些问答，也可选择始终隔离或自动续聊。当前论文内容另按本轮范围发送。\n[修复] 未发出的提问不自动进入后续对话。待发消息和草稿分开保存，重启后手动继续，范围变化时先确认。\n[改进] 写入结果未知时暂停后续写入，可重开后对照原文。快捷批准仅限项目只读操作，外部检索和技能写入需单次授权。",
-    "en": "[Improved] Check pending writes and back up your browser profile, settings and local history before upgrading. Keep and reload the original extension, then refresh Overleaf.\n[Added] Review local checks for citations, labels and equations before accepting an edit. Inspect possible losses or changes before confirming.\n[Improved] Reattach a selection when following up. Distinguish files with the same name by their paths. Limited file scope remains off by default.\n[Fixed] Direct API checks distinguish citations, bibliography entries and macro definitions. A declared library no longer counts as a match for a missing key.\n[Fixed] Compile fixes use the relevant build. Older PDF pages are flagged. After reconnecting, review the actual editing conflict.\n[Added] Choose what to share when switching services, keep chats separate or opt into automatic continuation. The current request may still include manuscript files.\n[Fixed] Unsent prompts stay out of later conversations. Queued messages and drafts are saved separately. Resume manually after restart and confirm any change in file scope.\n[Improved] Unconfirmed edits pause further writes until you can check the source. Quick approval covers read-only project actions. External searches and skill writes need individual approval."
+    "zh": "[修复] 修改卡先显示差异，再启用「接受」。整份文件或整批接受会等待所有相关差异显示成功。\n[修复] 每条纯文字待发消息记住原文件。刷新后若打开了别的文件，切回原文件再手动继续。遇到同名替换或改名，请撤回核对。\n[改进] 窄侧栏的长行自动换行，方便核对数字和命令。正在上翻阅读时，新建议不会把你拉回底部。\n[改进] 升级前先处理待发消息和待核对写入。旧队列若缺少原文件信息，请撤回文字再发送。升级后重载原扩展并刷新 Overleaf。",
+    "en": "[Fixed] Accept becomes available after the diff is displayed. File and batch actions wait for all affected diffs to render.\n[Fixed] Each queued plain-text message remembers its source file. After a reload, reopen the original file and resume manually. Withdraw and review the message if the file was renamed or replaced.\n[Improved] Long lines wrap in narrow sidebars so you can see changes to numbers and commands. New suggestions keep your place while you read earlier messages.\n[Improved] Check queued messages and unconfirmed edits before upgrading. Withdraw older messages with no source file and review them before resending. Reload the existing extension and refresh Overleaf."
   },
-  "publishedAt": "2026-12-26T18:36:55Z"
+  "publishedAt": "2026-12-27T08:14:45Z"
 }

@@ -9,8 +9,8 @@
 
 <p><em>内嵌于 Overleaf 的审阅优先 AI 学术写作、行内补丁对比与 LaTeX 编译排错工作台。</em></p>
 
-[![下载 v0.3.30](https://img.shields.io/badge/下载最新版-v0.3.30-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.30/LeafPair-v0.3.30-windows-x64-Setup.exe)
-[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.30-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.30)
+[![下载 v0.3.31](https://img.shields.io/badge/下载最新版-v0.3.31-167e69)](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.31/LeafPair-v0.3.31-windows-x64-Setup.exe)
+[![极狐镜像](https://img.shields.io/badge/国内镜像-极狐_v0.3.31-0f766e)](https://jihulab.com/DrFanghaiz/leafpair-downloads/-/releases/v0.3.31)
 ![Windows x64](https://img.shields.io/badge/平台-Windows_x64-52606d)
 ![Chrome 与 Edge](https://img.shields.io/badge/浏览器-Chrome_%26_Edge-52606d)
 ![免费 BYOK](https://img.shields.io/badge/模式-免费_·_BYOK-52606d)
@@ -72,14 +72,14 @@
 
 ## 三步快速开始
 
-**当前公开 Beta 版 `v0.3.30` · Windows x64 · Chrome / Microsoft Edge**  
-👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.30/LeafPair-v0.3.30-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/06171b2eeee2aff061986b0fa8451b42/LeafPair-v0.3.30-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.30/LeafPair-v0.3.30-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.30) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
+**当前公开 Beta 版 `v0.3.31` · Windows x64 · Chrome / Microsoft Edge**  
+👉 **[下载 Windows 安装程序 Setup.exe（GitHub）](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.31/LeafPair-v0.3.31-windows-x64-Setup.exe)** · **[极狐镜像下载（国内推荐）](https://jihulab.com/-/project/392481/uploads/067bdd49c02300683fbf46de15a25296/LeafPair-v0.3.31-windows-x64-Setup.exe)** · [便携完整 ZIP](https://github.com/DrFanghaiz/leafpair-site/releases/download/v0.3.31/LeafPair-v0.3.31-windows-x64.zip) · [更新日志与校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.31) · [完整安装文档](https://drfanghaiz.github.io/leafpair-site/install.html#zh)
 
 > 安装包已内置浏览器扩展、本机服务、Windows 按需启动组件与便携版 Node.js（免商店、免管理员权限，无需预先安装 Node.js；首次安装会联网拉取锁定的运行依赖）。
 
 ### 第 1 步：运行 Windows 安装向导（或便携版 `Install.cmd`）
 
-双击 **`LeafPair-v0.3.30-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
+双击 **`LeafPair-v0.3.31-windows-x64-Setup.exe`**，在向导中选择需要关联的浏览器（Edge / Chrome）以及本机已安装的 CLI（Codex / Claude / Antigravity，如使用 API 直连可不开启），点击安装即可自动测速选源并完成登记。如使用便携 ZIP，完整解压到固定目录（如 `D:\Apps\LeafPair`）后双击 **`Install.cmd`**（自动跟随系统语言）。
 
 <div align="center">
 
@@ -121,13 +121,15 @@
 
 ## 更新指南
 
-> v0.3.30 Beta 对界面动效做了 17 轮调整。安装更新时能看到进度，审阅修改和撤回待发消息时也能看到状态变化。中文行距更宽松，窄侧栏里的放大按钮不再遮住表头，放大页面后也能看到行内审阅按钮。
+> v0.3.31 Beta 支持在同一话题切换模型，切回时可以接着原来的对话。你可以不附问答、只附上一轮，或附上全部可分享问答。长对话也可以只选最近几轮。论文文件和项目记忆另按本轮设置处理。
 >
-> 升级前，请先处理待发消息、核对结果未知的写入，等任务与同步完成。备份浏览器配置、本机设置和已启用的本机历史库。从 v0.3.29 可在工具栏检查更新，也可运行新版安装器并选择原安装目录。保留原扩展，更新后在扩展管理页重新加载它，再刷新 Overleaf。
+> 本次构建为 243e832a3b817be8。已使用该构建无需重装。旧内测构建 56d544fc09f32a32 需用本页安装器覆盖升级。若提示「没有发送」，请在更新后恢复草稿，核对接收方再发送。
+>
+> 升级前，请先处理待发消息、核对结果未知的写入，等任务与同步完成。备份浏览器配置、本机设置和已启用的本机历史库。从 v0.3.30 可在工具栏检查更新，也可运行新版安装器并选择原安装目录。保留原扩展，更新后在扩展管理页重新加载它，再刷新 Overleaf。
 
 ### 方式一：工具栏一键更新（适用于权限未变的版本）
 
-在浏览器工具栏打开 **LeafPair → 检查更新**，核对版本和更新内容后点击**确认更新**。安装完成后确认工具栏显示 v0.3.30，本机服务在线。
+在浏览器工具栏打开 **LeafPair → 检查更新**，核对版本和更新内容后点击**确认更新**。安装完成后确认工具栏显示 v0.3.31，本机服务在线。
 
 <div align="center">
 
@@ -175,7 +177,7 @@
 <details>
 <summary>为什么需要本机服务，且 Windows 启动器未签名？如何校验与更新？</summary>
 
-本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.30) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
+本机服务用于桥接本地 CLI、托管便携运行时并将 API Key 留在本地。当前 Windows 安装程序与启动器尚未做 Authenticode 代码签名，下载后可对照 [Release 校验文件](https://github.com/DrFanghaiz/leafpair-site/releases/tag/v0.3.31) 核验 SHA-256。安装完成后，常规更新可直接在工具栏点击**检查更新**完成；涉及权限变更的版本说明见 [GitHub Releases](https://github.com/DrFanghaiz/leafpair-site/releases)。
 
 </details>
 
